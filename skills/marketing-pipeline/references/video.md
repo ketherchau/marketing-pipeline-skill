@@ -31,6 +31,9 @@ Shot list: … · Alternative hooks: 2 …
 - Write as the brand speaks; read it aloud. Roughly 2.5 English words or 4 Chinese characters a second, so check the script against its length.
 - Edit out machine-sounding writing before showing it: "not X, but Y" more than once, strings of long sentences, lists of three everywhere, hype with no fact behind it.
 - It should make sense muted: on-screen text carries the point.
+- **To explain a feature with several parts**, ask one question and let each part answer it in the same shape and length, with a small progress mark, then join them in one result. End by asking which one the viewer would pick.
+- **Check each line against the product itself**, its code, screens or manual, not only the sales text. Put conditions that do not fit on screen in the caption, and never show a sample score or result that could pass for a real one.
+- **To loop:** make the last picture the same as the first. If the opening shot changes as it plays, end on its first frame, held still.
 - One call to action, and only one the user can honour. "Comment X and I'll send it" means someone must really send it.
 
 Offer up to three scripts, name your pick, and wait for the choice.

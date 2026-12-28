@@ -51,8 +51,9 @@ Write these down. Missing ones are the usual cause of a bad take:
 
 - the face, hands and objects, at full size
 - no stray print, such as a newspaper, menu or sign; it tends to come out garbled, so edit it out. The product's own label must match the photos
-- a phone shows its back, never its screen; add a real screen capture in the edit, or a drawn one marked as an illustration
+- a phone shows its back, never its screen; add a real screen capture in the edit, or a drawn one that shows only what the product really does
 - the top 40% is plain wall or sky, and heads start below it, so captions never cover a face
+- it reads as what you meant to someone who has not seen the prompt. Two streams of green tea looked like plant stalks; a new idea at the still stage cost nothing
 
 Animate the **same still** for every shot of that person in that place. Face, clothes and room then match.
 
@@ -78,6 +79,17 @@ No text, no logos, no speech. Sound: [two real room sounds].
 - **Ask for more seconds than you need.** Put two or three small actions in one 8-second clip, timed, and cut it into two or three shots.
 - **Longer than one clip:** same reference photos and the same PLACE, PRODUCT and PERSON lines in every prompt. If the tool takes a first frame, give it the last frame of the shot before. Cut on movement, and put a real close-up between two generated shots to hide a mismatch.
 
+### No people: objects that stand for an idea
+
+Good for a feature nobody can film, such as a score or a comparison. Seven clips made this way needed no retakes, against one in five for the film with people. That is one film, not a rule.
+
+- **One object, one small event with an ending**, such as a flame put out or blocks clicking into line. Say what happens in each second, and end with "and nothing moves" so there is a clean place to cut.
+- **State counts in both prompts**, still and motion: "exactly nine blocks", then "always exactly nine blocks, none leaves the tray". Objects otherwise tend to multiply or vanish.
+- **Lock the rest:** camera completely still; table, wall and every other object stay exactly the same.
+- **Make them a set:** same table, wall, light and camera angle in every still, so separate clips look like one film.
+- **Buy the shortest clip that holds the event.** A 4-second clip gives a 2.4-second shot and room to skip a bad second; here one block looked bent in the first.
+- The object is a picture of the idea, not proof of it. Do not let it look like a real result, reading or test.
+
 ## 5. Check every take
 
 Take 8 to 10 frames with `pipeline.py video take.mp4 --at ...`, then look closely at hands, faces and the product. Reject it if:
@@ -88,11 +100,12 @@ Take 8 to 10 frames with `pipeline.py video take.mp4 --at ...`, then look closel
 - [ ] a person passes through an object, or liquid and cloth move oddly
 - [ ] garbled writing or a stray logo shows, or skin looks like plastic
 - [ ] it promises something the product does not do
+- [ ] the number of objects changes between the first and last frame
 - [ ] steam, smoke, hair or cloth draws the eye more than the subject
 
 **Export at the clips' own frame rate.** Generated clips are often 24 frames a second; exporting them at 30 repeats every fifth frame and the motion stutters. Check with `ffprobe`, and use the highest resolution the tool includes.
 
-Check again after the edit, since a caption can cover a forehead that was clear in the take. If a tool prepares the download, stay on the page until the file has arrived.
+Check again after the edit, since a caption can cover a forehead that was clear in the take. If a tool prepares the download, stay on the page until the file has arrived. If later downloads silently do nothing, reload the page before each one; Chrome did this with Flow after the first file.
 
 After two or three retakes of one idea, stop. Show the best one, name its fault, and offer route A for that shot.
 
@@ -105,6 +118,8 @@ After two or three retakes of one idea, stop. Show the best one, name its fault,
 - Never a celebrity, a lookalike, a real person without consent, a minor, or another brand's ad, character or shop.
 - Record in `notes.md` which shots are filmed, which are generated and with what, plus each consent.
 
-## Worked example
+## Worked examples
 
 [matcha-flow](https://github.com/ketherchau/marketing-pipeline-skill/tree/main/examples/matcha-flow): four clips cut into eight shots, 27.6 seconds, with the prompts, the cost and the one retake.
+
+[matcha-five](https://github.com/ketherchau/marketing-pipeline-skill/tree/main/examples/matcha-five): seven clips of objects, no people, 23.4 seconds, looping, with the prompts and the cost.
