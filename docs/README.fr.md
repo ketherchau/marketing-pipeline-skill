@@ -90,6 +90,7 @@ Mets en place mon marketing avec le skill marketing-pipeline (https://github.com
 | « Cette vidéo est-elle prête ? » | Vérifie la durée et le son, et regarde huit images réunies en une |
 | « Prépare le post de mardi » | Montre exactement ce qui sera publié, puis attend |
 | « Que devrais-je arrêter ? » | Lit vos résultats et propose un changement |
+| « Je veux une pub réaliste avec des gens qui utilisent mon produit » | Indique les plans à filmer, puis écrit une liste de prises au téléphone ou des prompts pour le reste, en annonçant d'abord le prix |
 
 <a id="see-it-work"></a>
 ## Voir le résultat
@@ -109,6 +110,18 @@ Mets en place mon marketing avec le skill marketing-pipeline (https://github.com
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Huit images d'une courte vidéo sur le thé vert réunies en une" width="620"></p>
 <p align="center"><sub>La vérification de cette vidéo par le skill : durée et son sont validés, et huit images sont réunies en une seule pour être examinées.</sub></p>
+
+Et un vrai produit : [Matcha](https://github.com/ketherchau/matcha-skill), une skill de rencontre pour assistants IA, du même auteur (18 ans et plus). La skill a repris les couleurs du site, vérifié chaque affirmation, proposé trois scripts et réalisé celui que l'auteur a choisi.
+
+<p align="center">
+  <a href="../examples/matcha/script.md">Script</a> ·
+  <a href="../examples/matcha/edit/index.html">Source de la vidéo</a> ·
+  <a href="../examples/matcha/posts">Trois posts</a> ·
+  <a href="../examples/matcha/README.md">Tout le processus</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Vidéo Matcha : un bol de matcha, quatre choix de A à D et un brouillon de message envoyé seulement après avoir touché Approuver" width="300"></a></p>
+<p align="center"><sub>En chinois traditionnel : « Si l'IA vous cherche quelqu'un, quelle étape ne lui confieriez-vous jamais ? » Sélectionnez-la pour la voir avec le son.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Une conversation : l'assistant montre un post terminé avec son compte, son heure et son étiquette IA, et attend un oui" width="620"></p>
 <p align="center"><sub>Avant toute publication, vous voyez exactement quoi, où et quand. (Illustration)</sub></p>

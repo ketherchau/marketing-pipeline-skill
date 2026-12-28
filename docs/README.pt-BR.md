@@ -90,6 +90,7 @@ Configure meu marketing com a skill marketing-pipeline (https://github.com/kethe
 | "Este vídeo está pronto?" | Confere a duração e o som, e olha oito quadros em uma imagem |
 | "Prepare o post de terça" | Mostra exatamente o que vai ao ar e espera |
 | "O que eu devo parar de fazer?" | Lê seus resultados e sugere uma mudança |
+| "Quero um anúncio realista com pessoas usando meu produto" | Diz quais cenas precisam ser filmadas e, para o resto, escreve uma lista de tomadas para o celular ou os prompts, com o preço antes |
 
 <a id="see-it-work"></a>
 ## Veja funcionando
@@ -109,6 +110,18 @@ Configure meu marketing com a skill marketing-pipeline (https://github.com/kethe
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Oito quadros de um vídeo curto sobre chá verde em uma imagem" width="620"></p>
 <p align="center"><sub>A verificação da própria skill nesse vídeo: duração e som aprovados, e oito quadros reunidos em uma imagem para conferir.</sub></p>
+
+E um produto real: [Matcha](https://github.com/ketherchau/matcha-skill), uma skill de namoro para assistentes de IA, do mesmo autor (maiores de 18). A skill pegou as cores do site, conferiu cada afirmação, propôs três roteiros e produziu o que o autor escolheu.
+
+<p align="center">
+  <a href="../examples/matcha/script.md">Roteiro</a> ·
+  <a href="../examples/matcha/edit/index.html">Código do vídeo</a> ·
+  <a href="../examples/matcha/posts">Três posts</a> ·
+  <a href="../examples/matcha/README.md">O processo inteiro</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Vídeo do Matcha: uma tigela de matcha, quatro opções de A a D e um rascunho de mensagem enviado só depois do toque em Aprovar" width="300"></a></p>
+<p align="center"><sub>Em chinês tradicional: "Se a IA procurar alguém para você, qual etapa você nunca entregaria a ela?" Clique para ver com som.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Uma conversa: o assistente mostra um post pronto com conta, horário e etiqueta de IA, e espera um sim" width="620"></p>
 <p align="center"><sub>Antes de publicar, você vê exatamente o quê, onde e quando. (Ilustração)</sub></p>

@@ -90,6 +90,7 @@ Thiết lập marketing cho tôi bằng skill marketing-pipeline (https://github
 | "Video này xong chưa?" | Kiểm tra thời lượng, âm thanh và xem tám khung hình trong một ảnh |
 | "Chuẩn bị bài cho thứ Ba" | Cho xem chính xác nội dung sẽ đăng, rồi chờ |
 | "Tôi nên dừng việc gì?" | Đọc kết quả và đề xuất một thay đổi |
+| "Tôi muốn quảng cáo chân thực có người dùng sản phẩm của tôi" | Nói rõ cảnh nào phải quay thật, rồi viết danh sách cảnh quay bằng điện thoại hoặc prompt cho phần còn lại, báo giá trước |
 
 <a id="see-it-work"></a>
 ## Xem thực tế
@@ -109,6 +110,18 @@ Thiết lập marketing cho tôi bằng skill marketing-pipeline (https://github
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Tám khung hình của một video trà xanh ngắn trong một ảnh" width="620"></p>
 <p align="center"><sub>Skill tự kiểm tra video đó: thời lượng và âm thanh đều đạt, tám khung hình được gộp vào một ảnh để xem lại.</sub></p>
+
+Và một sản phẩm thật: [Matcha](https://github.com/ketherchau/matcha-skill), skill hẹn hò cho trợ lý AI của cùng tác giả (từ 18 tuổi). Skill lấy màu từ trang web, kiểm tra từng tuyên bố, đưa ra ba kịch bản rồi làm kịch bản mà tác giả chọn.
+
+<p align="center">
+  <a href="../examples/matcha/script.md">Kịch bản</a> ·
+  <a href="../examples/matcha/edit/index.html">Mã nguồn video</a> ·
+  <a href="../examples/matcha/posts">Ba bài đăng</a> ·
+  <a href="../examples/matcha/README.md">Toàn bộ quá trình</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" width="300"></a></p>
+<p align="center"><sub>Bằng tiếng Trung phồn thể: "Nếu AI tìm người yêu cho bạn, bước nào bạn sẽ không bao giờ giao cho nó?" Nhấn để xem có âm thanh.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Cuộc trò chuyện: trợ lý cho xem bài đã xong cùng tài khoản, giờ đăng, nhãn AI và chờ đồng ý" width="620"></p>
 <p align="center"><sub>Trước khi đăng, bạn thấy rõ đăng gì, ở đâu và khi nào. (Minh họa)</sub></p>

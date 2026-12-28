@@ -28,6 +28,7 @@ TOOLS = [("HyperFrames", "https://github.com/heygen-com/hyperframes"), ("video-u
          ("Klint", "https://tryklint.ai"), ("Vitapia", "https://www.vitapia.app")]
 RUN = ["design.md", "content/burnt-green-tea/script.md", "content/burnt-green-tea/edit/index.html",
        "content/burnt-green-tea/posts", "README.md"]
+REAL_RUN = ["script.md", "edit/index.html", "posts", "README.md"]
 TUTORIAL_IDS = ["brand", "research", "week", "video", "publish", "muse"]
 ZIP = f"https://github.com/{REPO}/archive/refs/heads/main.zip"
 
@@ -69,6 +70,8 @@ def build(code: str, t: dict) -> str:
     example = f"{base}examples/kettle-and-fog/"
     film = ".zh-TW" if code == "zh-TW" else ""  # the sample run exists in English and 繁體中文
     run = " ·\n  ".join(f'<a href="{example}{u}">{n}</a>' for n, u in zip(t["run"], RUN))
+    real = f"{base}examples/matcha/"
+    real_run = " ·\n  ".join(f'<a href="{real}{u}">{n}</a>' for n, u in zip(t["run"][1:], REAL_RUN))
     if film:
         run = run.replace("index.html", "index.zh-TW.html").replace("/posts\"", "/posts/zh-TW\"")
     text = f'''<p align="center"><img src="{docs}banner.jpg" alt="{t["alt_banner"]}" width="860"></p>
@@ -136,6 +139,15 @@ def build(code: str, t: dict) -> str:
 
 <p align="center"><img src="{example}content/burnt-green-tea/edit/sheet{film}.jpg" alt="{t["alt_check"]}" width="620"></p>
 <p align="center"><sub>{t["cap_check"]}</sub></p>
+
+{t["real_note"]}
+
+<p align="center">
+  {real_run}
+</p>
+
+<p align="center"><a href="{real}final.mp4"><img src="{docs}matcha.gif" alt="{t["alt_real"]}" width="300"></a></p>
+<p align="center"><sub>{t["cap_real"]}</sub></p>
 
 <p align="center"><img src="{docs}images/approval.png" alt="{t["alt_ok"]}" width="620"></p>
 <p align="center"><sub>{t["cap_ok"]}</sub></p>

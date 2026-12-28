@@ -1,0 +1,90 @@
+# Realistic video: people, places and products
+
+Read this when the user wants something that looks filmed. Decide **what has to be real** first, then how to make the rest.
+
+## 1. Pick the route, shot by shot
+
+A 20-second ad can mix all three. The usual best mix is a real product close-up plus a generated scene around it.
+
+| Route | Use it for | Cost |
+|---|---|---|
+| **A. Film it** with a phone | the product, hands using it, the owner, the shop, real customers | an hour of the user's time |
+| **B. Real photo, generated motion** | the product in a room, a season or a place the user cannot get to | credits; one or two retakes a shot |
+| **C. Fully generated** | mood shots, extras in the background, a scene with no product in it | credits; most likely to look fake |
+
+**Always real (route A, or real photos shown as photos):**
+
+- Anything the buyer judges the purchase by: food as served, the hotel room, the flat, fit, colour, size, screen contents.
+- Results: before and after, tests, demonstrations.
+- Reviews and customers. A generated person may appear in a scene; they may not say they bought it, used it or liked it.
+- A named place presented as itself.
+
+If the user has no camera, no photo and only route C is left for one of these, say so and offer to write the shot list instead.
+
+## 2. Route A: a phone shot list that works
+
+Give the user this, filled in for their product. Vertical, rear camera, 4K or 1080p at 30 fps, lens wiped, one window to the side, room lights off. Hold each shot 5 seconds.
+
+1. **Hook:** the product already moving or being used, close, no intro.
+2. **Texture:** as near as it stays sharp, sliding slowly sideways.
+3. **Hands:** one real action, start to finish.
+4. **Scale:** next to something everyone knows, such as a mug, a hand or keys.
+5. **Place:** two steps back, the product where it lives.
+6. **Person:** the owner or a consenting customer saying one true sentence.
+7. **End:** the product still, with empty space above it for text.
+
+Then edit as in [video.md](video.md).
+
+## 3. Routes B and C: before generating
+
+Write these down. Missing ones are the usual cause of a bad take:
+
+- **Reference photos** the user owns: front, side and in a hand, on a plain background, sharp.
+- **True facts:** size in cm, colour, material, what is written on it, and parts it does **not** have.
+- **Size anchor:** a known object that stays beside it in frame.
+- **Place:** one specific, ordinary place, with two or three bits of real clutter.
+- **People:** age range, clothes, what their hands do. Adults, invented, resembling nobody. A real person only with their written consent for this use.
+
+**Gate:** name the tool, the number of clips and retakes, and the price from the vendor's own page today; wait for a yes. Models and prices change monthly, so do not quote one from memory. Use a tool the user already has. If you have none you can run, hand over the finished prompts and reference photos.
+
+## 4. Prompt for "filmed", not "generated"
+
+Generated video gives itself away by being too perfect. One shot per prompt, 4 to 8 seconds, one action:
+
+```text
+Vertical phone video, [N] seconds, handheld at eye level, slight shake, framing a little off-centre.
+Ordinary [window / kitchen] light, true colours, light grain. No slow motion, no lens flare, no blur-heavy background.
+PLACE: [specific room or street], with [clutter 1], [clutter 2].
+PRODUCT: exactly the object in the reference photos, about [N] cm, always beside [anchor]. It has no [parts it lacks].
+PERSON: [age range, clothes], natural skin with pores, five fingers on each hand, not looking at the camera.
+ACTION: 0-2 s [cause and effect]. 2-5 s [cause and effect]. Nothing moves unless someone or something moves it.
+No text, no logos, no speech. Sound: [two real room sounds].
+```
+
+- Leave out *cinematic, epic, perfect, 8K, hyper-detailed*: they pull towards the glossy look.
+- Avoid talking. Generated speech is weakest outside English. Put words on screen, or have a real person speak.
+- Fewer things, fewer faults: no people is safest, then hands, then one person. Crowds and two people touching are the hardest.
+- Generate without text, then add the name, price and captions in the edit, where they can be exact.
+- **Longer than one clip:** same reference photos and the same PLACE, PRODUCT and PERSON lines in every prompt. If the tool takes a first frame, give it the last frame of the shot before. Cut on movement, and put a real close-up between two generated shots to hide a mismatch.
+
+## 5. Check every take
+
+Take 8 to 10 frames with `pipeline.py video take.mp4 --at ...`, then look closely at hands, faces and the product. Reject it if:
+
+- [ ] the product's size, shape, colour, label or parts differ from the photos in any frame
+- [ ] something moves, opens or appears with no cause
+- [ ] hands, teeth, eyes, ears or reflections are wrong, or a face changes between shots
+- [ ] a person passes through an object, or liquid and cloth move oddly
+- [ ] garbled writing or a stray logo shows, or skin looks like plastic
+- [ ] it promises something the product does not do
+
+After two or three retakes of one idea, stop. Show the best one, name its fault, and offer route A for that shot.
+
+## 6. Honesty and law
+
+- **Label it.** Realistic generated media is what the platforms' AI labels are for; the switches are in [publish.md](publish.md). An invented person in an ad needs a clear note as well, such as "Includes an AI-generated person".
+- **New York** has required ads to disclose "synthetic performers" clearly since 9 June 2026, and that can cover ads shown there by advertisers elsewhere ([summary by Cooley](https://www.cooley.com/news/insight/2026/2026-01-29-new-york-enacts-synthetic-performer-disclosure-law-for-advertisements-including-those-using-generative-ai)).
+- **United States:** FTC rules ban reviews and testimonials from people who do not exist, which covers AI-generated ones ([16 CFR 465.2](https://www.law.cornell.edu/cfr/text/16/465.2)).
+- Other places have their own rules. This is a reminder to check, not legal advice.
+- Never a celebrity, a lookalike, a real person without consent, a minor, or another brand's ad, character or shop.
+- Record in `notes.md` which shots are filmed, which are generated and with what, plus each consent.

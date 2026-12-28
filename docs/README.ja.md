@@ -90,6 +90,7 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 | 「この動画、もう出せる？」 | 長さと音を調べ、八コマを一枚の画像で確認します |
 | 「火曜の投稿を準備して」 | 公開される内容をそのまま見せて、待ちます |
 | 「やめたほうがいいことは？」 | 結果を読み、変えることを一つ提案します |
+| 「人が商品を使っているリアルな広告がほしい」 | 実写が必要なカットを示し、残りはスマホ用の撮影リストか生成プロンプトにして、先に料金を伝える |
 
 <a id="see-it-work"></a>
 ## 実例
@@ -109,6 +110,18 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="緑茶の短い動画の八コマを一枚にまとめた画像" width="620"></p>
 <p align="center"><sub>この動画に対するスキルの確認結果です。長さと音は合格。八コマを一枚にまとめて見直せます。</sub></p>
+
+実在の製品の例もあります。[Matcha](https://github.com/ketherchau/matcha-skill) は、同じ作者による AI アシスタント向けの出会いスキルです（18 歳以上）。サイトから配色を取り、うたい文句を一つずつ確かめ、台本を三つ出し、作者が選んだものを動画にしました。
+
+<p align="center">
+  <a href="../examples/matcha/script.md">台本</a> ·
+  <a href="../examples/matcha/edit/index.html">動画のソース</a> ·
+  <a href="../examples/matcha/posts">三つの投稿</a> ·
+  <a href="../examples/matcha/README.md">全体の流れ</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" width="300"></a></p>
+<p align="center"><sub>繁体字中国語の動画です。「AI が相手を探すなら、絶対に任せないのはどの段階？」選ぶと音付きで見られます。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="チャット：完成した投稿、アカウント、時刻、AI ラベルを見せて承認を待つアシスタント" width="620"></p>
 <p align="center"><sub>公開の前に、何を、どこに、いつ出すかを確認できます。（イメージ）</sub></p>

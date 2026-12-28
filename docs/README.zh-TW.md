@@ -90,6 +90,7 @@
 | 「這條片可以了嗎？」 | 檢查片長和聲音，並用一張圖看八格畫面 |
 | 「準備好星期二的貼文」 | 展示將會發出的確切內容，然後等你 |
 | 「我應該停止做什麼？」 | 閱讀你的成效，建議一項改變 |
+| 「我想要一支真人使用我產品的寫實廣告」 | 先說明哪些鏡頭必須實拍，其餘的寫成手機拍攝清單或生成提示，並先告訴你價錢 |
 
 <a id="see-it-work"></a>
 ## 實際效果
@@ -109,6 +110,18 @@
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.zh-TW.jpg" alt="一條綠茶短片的八格畫面合成一張圖" width="620"></p>
 <p align="center"><sub>技能對這條片的檢查：片長和聲音都通過，並把八格畫面放進一張圖供查看。</sub></p>
+
+再看一個真實產品：[Matcha](https://github.com/ketherchau/matcha-skill)，同一位作者為 AI 助理做的交友技能（限 18 歲以上）。技能從網站取得配色、逐項核對宣稱、提出三個腳本，再把作者選中的那個做成影片。
+
+<p align="center">
+  <a href="../examples/matcha/script.md">腳本</a> ·
+  <a href="../examples/matcha/edit/index.html">短片原始檔</a> ·
+  <a href="../examples/matcha/posts">三則貼文</a> ·
+  <a href="../examples/matcha/README.md">整個過程</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha 短片：一碗抹茶、A 至 D 四個選項，以及一則按下「批准」才會送出的訊息草稿" width="300"></a></p>
+<p align="center"><sub>「AI 幫你找對象，哪一步你不會交給它？」點一下可觀看有聲版本。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="對話：助理展示完成的貼文、帳號、時間和 AI 標籤，等待同意" width="620"></p>
 <p align="center"><sub>發出之前，你會清楚看到內容、地點和時間。（示意圖）</sub></p>

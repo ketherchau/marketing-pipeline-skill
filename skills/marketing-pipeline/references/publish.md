@@ -47,6 +47,8 @@ Tell the user when a piece needs one and which switch to use. A caption line doe
 - **YouTube:** "altered or synthetic" for realistic content; API field `containsSyntheticMedia`.
 - **X:** API field `made_with_ai`.
 
+An invented person in an ad may also need a visible note by law: see [realistic.md](realistic.md).
+
 Paid partnerships and gifts are disclosed with the platform's tool as well.
 
 ## After publishing

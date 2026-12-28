@@ -90,6 +90,7 @@ Richte mein Marketing mit dem Skill marketing-pipeline (https://github.com/kethe
 | „Ist das Video fertig?“ | Prüft Länge und Ton und sieht sich acht Bilder auf einmal an |
 | „Bereite den Beitrag für Dienstag vor“ | Zeigt genau, was online geht, und wartet |
 | „Womit sollte ich aufhören?“ | Liest deine Ergebnisse und schlägt eine Änderung vor |
+| „Ich will eine realistische Werbung mit Menschen, die mein Produkt nutzen“ | Sagt, was gefilmt werden muss, und schreibt für den Rest eine Aufnahmeliste fürs Handy oder Prompts, mit dem Preis vorab |
 
 <a id="see-it-work"></a>
 ## So sieht es aus
@@ -109,6 +110,18 @@ Richte mein Marketing mit dem Skill marketing-pipeline (https://github.com/kethe
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Acht Bilder eines kurzen Grüntee-Videos in einer Übersicht" width="620"></p>
 <p align="center"><sub>So hat der Skill das Video geprüft: Länge und Ton sind in Ordnung, und acht Bilder kommen zum Ansehen in eine Übersicht.</sub></p>
+
+Und ein echtes Produkt: [Matcha](https://github.com/ketherchau/matcha-skill), ein Dating-Skill für KI-Assistenten vom selben Autor (ab 18). Der Skill übernahm die Farben der Website, prüfte jede Aussage, schlug drei Skripte vor und setzte das um, das der Autor wählte.
+
+<p align="center">
+  <a href="../examples/matcha/script.md">Skript</a> ·
+  <a href="../examples/matcha/edit/index.html">Quelle des Videos</a> ·
+  <a href="../examples/matcha/posts">Drei Beiträge</a> ·
+  <a href="../examples/matcha/README.md">Der ganze Durchlauf</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha-Video: eine Schale Matcha, vier Antworten von A bis D und ein Nachrichtenentwurf, der erst nach dem Tippen auf Genehmigen gesendet wird" width="300"></a></p>
+<p align="center"><sub>Auf traditionellem Chinesisch: „Wenn KI dir ein Date sucht, welchen Schritt gibst du nie ab?“ Klick darauf, um es mit Ton zu sehen.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Ein Chat: Der Assistent zeigt einen fertigen Beitrag mit Konto, Uhrzeit und KI-Kennzeichnung und wartet auf ein Ja" width="620"></p>
 <p align="center"><sub>Bevor etwas online geht, siehst du genau, was, wo und wann. (Illustration)</sub></p>

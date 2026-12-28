@@ -90,6 +90,7 @@ Configura mi marketing con la skill marketing-pipeline (https://github.com/kethe
 | «¿Está listo este vídeo?» | Revisa la duración y el sonido, y mira ocho fotogramas en una imagen |
 | «Prepara la publicación del martes» | Muestra exactamente lo que saldrá y espera |
 | «¿Qué debería dejar de hacer?» | Lee tus resultados y propone un cambio |
+| «Quiero un anuncio realista con gente usando mi producto» | Dice qué planos hay que grabar y, para el resto, escribe una lista de tomas para el móvil o los prompts, con el precio por delante |
 
 <a id="see-it-work"></a>
 ## Míralo en acción
@@ -109,6 +110,18 @@ Configura mi marketing con la skill marketing-pipeline (https://github.com/kethe
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Ocho fotogramas de un vídeo corto sobre té verde en una imagen" width="620"></p>
 <p align="center"><sub>La revisión que hizo la skill de ese vídeo: la duración y el sonido pasan, y ocho fotogramas se reúnen en una imagen para verlos.</sub></p>
+
+Y un producto real: [Matcha](https://github.com/ketherchau/matcha-skill), una skill de citas para asistentes de IA, del mismo autor (mayores de 18). La skill tomó los colores del sitio, comprobó cada afirmación, propuso tres guiones e hizo el que eligió el autor.
+
+<p align="center">
+  <a href="../examples/matcha/script.md">Guion</a> ·
+  <a href="../examples/matcha/edit/index.html">Código del vídeo</a> ·
+  <a href="../examples/matcha/posts">Tres publicaciones</a> ·
+  <a href="../examples/matcha/README.md">Todo el proceso</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Vídeo de Matcha: un cuenco de matcha, cuatro opciones de la A a la D y un borrador de mensaje que solo se envía al pulsar Aprobar" width="300"></a></p>
+<p align="center"><sub>En chino tradicional: «Si la IA te busca pareja, ¿qué paso no le dejarías nunca?». Selecciónalo para verlo con sonido.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Un chat: el asistente muestra una publicación terminada con su cuenta, hora y etiqueta de IA, y espera un sí" width="620"></p>
 <p align="center"><sub>Antes de publicar ves exactamente qué, dónde y cuándo. (Ilustración)</sub></p>

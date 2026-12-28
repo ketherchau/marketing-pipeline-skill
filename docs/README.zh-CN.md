@@ -90,6 +90,7 @@
 | “这个视频可以了吗？” | 检查时长和声音，并用一张图看八帧画面 |
 | “准备好星期二的帖子” | 展示将要发出的确切内容，然后等你 |
 | “我应该停止做什么？” | 阅读你的数据，建议一项改变 |
+| “我想要一条真人使用我产品的写实广告” | 先说明哪些镜头必须实拍，其余的写成手机拍摄清单或生成提示词，并先告诉你价格 |
 
 <a id="see-it-work"></a>
 ## 实际效果
@@ -109,6 +110,18 @@
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="一个绿茶短视频的八帧画面合成一张图" width="620"></p>
 <p align="center"><sub>技能对这个视频的检查：时长和声音都通过，并把八帧画面放进一张图供查看。</sub></p>
+
+再看一个真实产品：[Matcha](https://github.com/ketherchau/matcha-skill)，同一位作者为 AI 助手做的交友技能（限 18 岁以上）。技能从网站取得配色、逐项核对宣传说法、提出三个脚本，再把作者选中的那个做成视频。
+
+<p align="center">
+  <a href="../examples/matcha/script.md">脚本</a> ·
+  <a href="../examples/matcha/edit/index.html">视频源文件</a> ·
+  <a href="../examples/matcha/posts">三条帖子</a> ·
+  <a href="../examples/matcha/README.md">整个过程</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha 短视频：一碗抹茶、A 到 D 四个选项，以及一条按下“批准”才会发出的消息草稿" width="300"></a></p>
+<p align="center"><sub>繁体中文视频：“AI 帮你找对象，哪一步你不会交给它？”点一下可观看有声版本。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="对话：助理展示完成的帖子、账号、时间和 AI 标签，等待同意" width="620"></p>
 <p align="center"><sub>发出之前，你会清楚看到内容、位置和时间。（示意图）</sub></p>

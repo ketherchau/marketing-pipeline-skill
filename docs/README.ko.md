@@ -90,6 +90,7 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 | "이 영상 올려도 돼?" | 길이와 소리를 확인하고 여덟 장면을 한 장으로 봅니다 |
 | "화요일 게시물 준비해 줘" | 올라갈 내용을 그대로 보여 주고 기다립니다 |
 | "무엇을 그만둬야 할까?" | 결과를 읽고 바꿀 점 하나를 제안합니다 |
+| "사람이 우리 제품을 쓰는 사실적인 광고를 원해" | 꼭 촬영해야 할 장면을 알려 주고, 나머지는 휴대폰 촬영 목록이나 생성 프롬프트로 쓰며 가격부터 알려 줌 |
 
 <a id="see-it-work"></a>
 ## 실제 모습
@@ -109,6 +110,18 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="짧은 녹차 영상의 여덟 장면을 모은 이미지" width="620"></p>
 <p align="center"><sub>이 영상을 스킬로 점검한 결과입니다. 길이와 소리는 통과했고, 여덟 장면을 한 장에 모아 살펴볼 수 있습니다.</sub></p>
+
+실제 제품의 예도 있습니다. [Matcha](https://github.com/ketherchau/matcha-skill)는 같은 제작자가 만든 AI 어시스턴트용 데이팅 스킬입니다(만 18세 이상). 사이트에서 색을 가져오고, 모든 주장을 확인하고, 대본 세 개를 제안한 뒤 제작자가 고른 것을 영상으로 만들었습니다.
+
+<p align="center">
+  <a href="../examples/matcha/script.md">대본</a> ·
+  <a href="../examples/matcha/edit/index.html">영상 소스</a> ·
+  <a href="../examples/matcha/posts">게시물 세 개</a> ·
+  <a href="../examples/matcha/README.md">전체 과정</a>
+</p>
+
+<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha 영상: 말차 한 그릇, A부터 D까지의 선택지, 승인을 눌러야만 전송되는 메시지 초안" width="300"></a></p>
+<p align="center"><sub>번체 중국어 영상입니다. "AI가 상대를 찾아 준다면, 절대 맡기지 않을 단계는?" 누르면 소리와 함께 볼 수 있습니다.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="대화: 어시스턴트가 완성된 게시물과 계정, 시간, AI 라벨을 보여 주고 승인을 기다린다" width="620"></p>
 <p align="center"><sub>올리기 전에 무엇을, 어디에, 언제 올리는지 그대로 보여 줍니다. (예시 그림)</sub></p>

@@ -41,7 +41,7 @@ Offer up to three scripts, name your pick, and wait for the choice.
 |---|---|
 | User films | Give them the shot list and script; wait for the files; edit |
 | Existing long video or podcast | Pick moments, then edit (stage 5 decides which pieces) |
-| Product, no camera | `viral-commercial-video` for realistic clips; needs a true-size reference picture |
+| Realistic people, a real-looking place, product shots | [realistic.md](realistic.md): what must be filmed, what may be generated, prompts and checks |
 | Explainer, app or data | `hyperframes`, with real screens rather than drawn ones |
 | Simple text-and-picture video, no framework | `scripts/simple_video.py`: copy it into `edit/`, fill in its shot table (needs ffmpeg and Pillow) |
 

@@ -90,6 +90,7 @@ Set up my marketing with the marketing-pipeline skill (https://github.com/kether
 | "Is this video ready?" | Checks length and sound, and looks at eight frames in one picture |
 | "Get Tuesday's post ready" | Shows exactly what will go out, then waits |
 | "What should I stop doing?" | Reads your results and suggests one change |
+| "I want a realistic ad with people using my product" | Says which shots must be filmed, then writes a phone shot list or prompts for the rest, with the price first |
 
 <a id="see-it-work"></a>
 ## See it work
@@ -109,6 +110,18 @@ Set up my marketing with the marketing-pipeline skill (https://github.com/kether
 
 <p align="center"><img src="examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Eight frames of a short green tea video in one picture" width="620"></p>
 <p align="center"><sub>The skill's own check of that video: length and sound pass, and eight frames go into one picture to look over.</sub></p>
+
+And a real product: [Matcha](https://github.com/ketherchau/matcha-skill), a dating skill for AI assistants by the same author (18+). The skill took its colours from the site, checked every claim, offered three scripts and made the one the owner chose.
+
+<p align="center">
+  <a href="examples/matcha/script.md">Script</a> ·
+  <a href="examples/matcha/edit/index.html">Video source</a> ·
+  <a href="examples/matcha/posts">Three posts</a> ·
+  <a href="examples/matcha/README.md">The whole run</a>
+</p>
+
+<p align="center"><a href="examples/matcha/final.mp4"><img src="docs/matcha.gif" alt="Matcha video: a bowl of matcha, four choices A to D, and a drafted message that is sent only after a tap on Approve" width="300"></a></p>
+<p align="center"><sub>In Traditional Chinese: "If AI finds you a date, which step would you never hand over?" Select it to watch with sound.</sub></p>
 
 <p align="center"><img src="docs/images/approval.png" alt="A chat: the assistant shows a finished post with its account, time and AI label, and waits for a yes" width="620"></p>
 <p align="center"><sub>Before anything goes out, you see exactly what, where and when. (Illustration)</sub></p>
