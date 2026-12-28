@@ -27,7 +27,7 @@
   <a href="#limits">正直な限界</a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#stages"><img src="hero.gif" alt="短い動画：お茶の試飲会を一週間分の投稿にする依頼が七つの段階を通り、最後に公開 OK のスタンプが押される" width="720"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#stages"><img src="hero.gif" alt="短い動画：お茶の試飲会を一週間分の投稿にする依頼が七つの段階を通り、最後に公開 OK のスタンプが押される" width="720"></a></p>
 
 ## 使う理由
 
@@ -105,7 +105,7 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
   <a href="../examples/kettle-and-fog/README.md">全体の流れ</a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#tea"><img src="sample.gif" alt="見本動画：熱湯で緑茶が台無しになり、ケトルを切って三分待ち、おいしい一杯を注ぐ" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#tea"><img src="sample.gif" alt="見本動画：熱湯で緑茶が台無しになり、ケトルを切って三分待ち、おいしい一杯を注ぐ" width="300"></a></p>
 <p align="center"><sub>選ぶと、音付きの動画全体を見られます。</sub></p>
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="緑茶の短い動画の八コマを一枚にまとめた画像" width="620"></p>
@@ -120,7 +120,7 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
   <a href="../examples/matcha/README.md">全体の流れ</a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" width="300"></a></p>
 <p align="center"><sub>繁体字中国語の動画です。「AI が相手を探すなら、絶対に任せないのはどの段階？」選ぶと音付きで見られます。</sub></p>
 
 同じ問いを、今度は Google Flow で生成した実写風の映像で作りました。生成は 5 回、120 クレジットです。うち 1 回は、湯気が煙のように見えたための作り直しです。人物と場所は AI 生成で、動画の中でもそう示しています。
@@ -132,7 +132,7 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
   <a href="../examples/matcha-flow/README.md">全体の流れ</a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow"><img src="matcha-flow.webp" alt="実写風の Matcha 動画：食卓でスマートフォンを前に迷う女性、A から D の選択肢、二つの湯のみの前の空いた椅子に座る男性" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-flow"><img src="matcha-flow.webp" alt="実写風の Matcha 動画：食卓でスマートフォンを前に迷う女性、A から D の選択肢、二つの湯のみの前の空いた椅子に座る男性" width="300"></a></p>
 <p align="center"><sub>27 秒、繁体字中国語。文字は編集で加えたので、文字化けはありません。クリックすると音声付きで再生できます。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="チャット：完成した投稿、アカウント、時刻、AI ラベルを見せて承認を待つアシスタント" width="620"></p>

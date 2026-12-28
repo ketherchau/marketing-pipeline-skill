@@ -87,7 +87,7 @@
 - **アシスタントがコードで作る。** [HyperFrames](https://github.com/heygen-com/hyperframes) との組み合わせが最適です。
 - **文字と画像だけ。** スキルに小さな予備ツールが入っています。`ffmpeg` と Python パッケージの Pillow が必要です。
 
-[見本動画を見る](https://ketherchau.github.io/marketing-pipeline-skill/#backup)（11 秒、音なし）。予備ツールに次の四行を渡して作りました。
+[見本動画を見る](https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#backup)（11 秒、音なし）。予備ツールに次の四行を渡して作りました。
 
 ```python
 SHOTS = [                         # 秒数、見出し、小さい行、画像または None

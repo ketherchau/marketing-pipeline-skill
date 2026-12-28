@@ -27,7 +27,7 @@
   <a href="#limits">Limites reais</a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#stages"><img src="hero.gif" alt="Vídeo curto: o pedido de transformar uma degustação de chá em uma semana de posts passa pelas sete etapas e recebe o carimbo de aprovação" width="720"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/pt-BR.html#stages"><img src="hero.gif" alt="Vídeo curto: o pedido de transformar uma degustação de chá em uma semana de posts passa pelas sete etapas e recebe o carimbo de aprovação" width="720"></a></p>
 
 ## Por que usar?
 
@@ -105,7 +105,7 @@ Configure meu marketing com a skill marketing-pipeline (https://github.com/kethe
   <a href="../examples/kettle-and-fog/README.md">O processo inteiro</a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#tea"><img src="sample.gif" alt="Vídeo de exemplo: água fervendo estraga um chá verde, a chaleira é desligada, um timer de três minutos corre e uma boa xícara é servida" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/pt-BR.html#tea"><img src="sample.gif" alt="Vídeo de exemplo: água fervendo estraga um chá verde, a chaleira é desligada, um timer de três minutos corre e uma boa xícara é servida" width="300"></a></p>
 <p align="center"><sub>Clique para ver o vídeo completo, com som.</sub></p>
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Oito quadros de um vídeo curto sobre chá verde em uma imagem" width="620"></p>
@@ -120,7 +120,7 @@ E um produto real: [Matcha](https://github.com/ketherchau/matcha-skill), uma ski
   <a href="../examples/matcha/README.md">O processo inteiro</a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha"><img src="matcha.gif" alt="Vídeo do Matcha: uma tigela de matcha, quatro opções de A a D e um rascunho de mensagem enviado só depois do toque em Aprovar" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/pt-BR.html#matcha"><img src="matcha.gif" alt="Vídeo do Matcha: uma tigela de matcha, quatro opções de A a D e um rascunho de mensagem enviado só depois do toque em Aprovar" width="300"></a></p>
 <p align="center"><sub>Em chinês tradicional: "Se a IA procurar alguém para você, qual etapa você nunca entregaria a ela?" Clique para ver com som.</sub></p>
 
 A mesma pergunta, agora com imagens realistas do Google Flow. Foram cinco clipes e 120 créditos, um deles refeito porque o vapor parecia fumaça. As pessoas e os lugares são gerados por IA, e o vídeo avisa isso.
@@ -132,7 +132,7 @@ A mesma pergunta, agora com imagens realistas do Google Flow. Foram cinco clipes
   <a href="../examples/matcha-flow/README.md">O processo inteiro</a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow"><img src="matcha-flow.webp" alt="Vídeo realista do Matcha: uma mulher hesita diante do celular à mesa, aparecem quatro opções de A a D e um homem se senta na cadeira vazia diante de duas xícaras" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/pt-BR.html#matcha-flow"><img src="matcha-flow.webp" alt="Vídeo realista do Matcha: uma mulher hesita diante do celular à mesa, aparecem quatro opções de A a D e um homem se senta na cadeira vazia diante de duas xícaras" width="300"></a></p>
 <p align="center"><sub>27 segundos, em chinês tradicional. O texto foi incluído na edição, então não há letras deformadas. Clique para ouvir.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Uma conversa: o assistente mostra um post pronto com conta, horário e etiqueta de IA, e espera um sim" width="620"></p>

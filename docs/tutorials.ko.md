@@ -87,7 +87,7 @@
 - **어시스턴트가 코드로 만듭니다.** [HyperFrames](https://github.com/heygen-com/hyperframes)와 함께 쓰면 가장 좋습니다.
 - **글자와 이미지만 씁니다.** 스킬에 작은 예비 도구가 들어 있습니다. `ffmpeg`와 Python 패키지 Pillow가 필요합니다.
 
-[예시 영상 보기](https://ketherchau.github.io/marketing-pipeline-skill/#backup)(11초, 소리 없음). 예비 도구에 다음 네 줄을 넣어 만들었습니다.
+[예시 영상 보기](https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#backup)(11초, 소리 없음). 예비 도구에 다음 네 줄을 넣어 만들었습니다.
 
 ```python
 SHOTS = [                         # 초, 제목, 작은 줄, 이미지 또는 None

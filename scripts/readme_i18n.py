@@ -1,6 +1,7 @@
-"""Builds README.md and docs/README.<lang>.md from one layout and the words in readme_strings.py.
+"""Builds README.md and docs/README.<lang>.md from one layout and the words in readme_strings.py,
+and the watch pages (index.html, watch/<lang>.html) from watch_page.py.
 
-    python3 scripts/readme_i18n.py          # write all ten files
+    python3 scripts/readme_i18n.py          # write all twenty files
     python3 scripts/readme_i18n.py --check  # exit 1 if a file differs from what would be written
 
 To change the README, edit "en" in readme_strings.py, make the same change in every other
@@ -15,10 +16,10 @@ import sys
 from pathlib import Path
 
 from readme_strings import T
+from watch_page import SITE, W, build_watch, watch_file, watch_url
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "ketherchau/marketing-pipeline-skill"
-WATCH = "https://ketherchau.github.io/marketing-pipeline-skill/"  # index.html; GitHub's own file page does not play these films
 LANGS = [("en", "English"), ("zh-TW", "繁體中文"), ("zh-CN", "简体中文"), ("ja", "日本語"), ("ko", "한국어"),
          ("es", "Español"), ("fr", "Français"), ("de", "Deutsch"), ("pt-BR", "Português (Brasil)"), ("vi", "Tiếng Việt")]
 REFS = [("Aaron Chew, Ai Made Simple", "https://www.facebook.com/reel/2817508855312720"),
@@ -44,11 +45,13 @@ def tutorial_file(code: str) -> str:
 
 def outline(text: str) -> list[str]:
     """The parts of a tutorial page that every language must share, in order."""
+    text = re.sub(re.escape(SITE) + r"watch/[\w-]+\.html", SITE, text)
     found = re.findall(r'^#+ |^\d+\. |^- |^\||^> |^ *```\w*|<a id="\w+">|src="[^"]+"|`[^`\n]+`|\]\([^)]+\)', text, re.MULTILINE)
     return [re.sub(r"README\.[\w-]+\.md", "../README.md", x) for x in found if "](tutorials." not in x]
 
 
 def build(code: str, t: dict) -> str:
+    watch = watch_url(code)  # GitHub's own file page does not play the films
     docs, base = ("docs/", "") if code == "en" else ("", "../")
     tutorials = f"{docs}{tutorial_file(code)}"
 
@@ -93,7 +96,7 @@ def build(code: str, t: dict) -> str:
   {nav}
 </p>
 
-<p align="center"><a href="{WATCH}#stages"><img src="{docs}hero.gif" alt="{t["alt_film"]}" width="720"></a></p>
+<p align="center"><a href="{watch}#stages"><img src="{docs}hero.gif" alt="{t["alt_film"]}" width="720"></a></p>
 
 ## {t["h_why"]}
 
@@ -137,7 +140,7 @@ def build(code: str, t: dict) -> str:
   {run}
 </p>
 
-<p align="center"><a href="{WATCH}#tea{film.replace(".", "-")}"><img src="{docs}sample{film}.gif" alt="{t["alt_sample"]}" width="300"></a></p>
+<p align="center"><a href="{watch}#tea{film.replace(".", "-")}"><img src="{docs}sample{film}.gif" alt="{t["alt_sample"]}" width="300"></a></p>
 <p align="center"><sub>{t["cap_sample"]}</sub></p>
 
 <p align="center"><img src="{example}content/burnt-green-tea/edit/sheet{film}.jpg" alt="{t["alt_check"]}" width="620"></p>
@@ -149,7 +152,7 @@ def build(code: str, t: dict) -> str:
   {real_run}
 </p>
 
-<p align="center"><a href="{WATCH}#matcha"><img src="{docs}matcha.gif" alt="{t["alt_real"]}" width="300"></a></p>
+<p align="center"><a href="{watch}#matcha"><img src="{docs}matcha.gif" alt="{t["alt_real"]}" width="300"></a></p>
 <p align="center"><sub>{t["cap_real"]}</sub></p>
 
 {t["flow_note"]}
@@ -158,7 +161,7 @@ def build(code: str, t: dict) -> str:
   {flow_run}
 </p>
 
-<p align="center"><a href="{WATCH}#matcha-flow"><img src="{docs}matcha-flow.webp" alt="{t["alt_flow"]}" width="300"></a></p>
+<p align="center"><a href="{watch}#matcha-flow"><img src="{docs}matcha-flow.webp" alt="{t["alt_flow"]}" width="300"></a></p>
 <p align="center"><sub>{t["cap_flow"]}</sub></p>
 
 <p align="center"><img src="{docs}images/approval.png" alt="{t["alt_ok"]}" width="620"></p>
@@ -216,14 +219,13 @@ def main() -> int:
             if want.get(k) != got.get(k):
                 print(f"{code}: '{k}' does not match English")
                 bad = True
+        if W[code].keys() != W["en"].keys() or any(
+                shape(v) != shape(W["en"][k]) for k, v in W[code].items() if v is not None and W["en"][k] is not None):
+            print(f"{code}: watch page words do not match English")
+            bad = True
     if bad:
         return 1
     english = outline((ROOT / "docs/tutorials.md").read_text(encoding="utf-8"))
-    watch = (ROOT / "index.html").read_text(encoding="utf-8")
-    for film in re.findall(r'<video[^>]* src="([^"#]+)', watch):
-        if not (ROOT / film).exists():
-            print(f"index.html: missing {film}")
-            bad = True
     for code, _ in LANGS:
         page = ROOT / "docs" / tutorial_file(code)
         if not page.exists() or outline(page.read_text(encoding="utf-8")) != english:
@@ -236,16 +238,22 @@ def main() -> int:
             if not (path.parent / target).exists() and not target.startswith(("README.", "../README.")) and "docs/README." not in target:
                 print(f"{path.name}: missing {target}")
                 bad = True
-        for anchor in re.findall(re.escape(WATCH) + r"#([\w-]+)", text + page.read_text(encoding="utf-8")):
-            if f'id="{anchor}"' not in watch:
-                print(f"index.html: no film called {anchor}")
+        watch_path, watch = ROOT / watch_file(code), build_watch(code, LANGS)
+        watch_path.parent.mkdir(exist_ok=True)  # the ../ links below resolve only if it exists
+        for film in re.findall(r'<video[^>]* src="([^"#]+)', watch):
+            if not (watch_path.parent / film).exists():
+                print(f"{watch_path.name}: missing {film}")
                 bad = True
-        if "--check" in sys.argv:
-            if not path.exists() or path.read_text(encoding="utf-8") != text:
-                print(f"{path.name} is out of date")
+        for url, anchor in re.findall(re.escape(SITE) + r"([^#\s\"]*)#([\w-]+)", text + page.read_text(encoding="utf-8")):
+            if SITE + url != watch_url(code) or f'id="{anchor}"' not in watch:
+                print(f"{code}: wrong film link {url}#{anchor}")
                 bad = True
-        else:
-            path.write_text(text, encoding="utf-8")
+        for out, content in ((path, text), (watch_path, watch)):
+            if "--check" not in sys.argv:
+                out.write_text(content, encoding="utf-8")
+            elif not out.exists() or out.read_text(encoding="utf-8") != content:
+                print(f"{out.name} is out of date")
+                bad = True
     print("problems found" if bad else "ok")
     return int(bad)
 
