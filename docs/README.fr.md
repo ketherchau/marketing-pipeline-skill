@@ -94,13 +94,24 @@ Mets en place mon marketing avec le skill marketing-pipeline (https://github.com
 <a id="see-it-work"></a>
 ## Voir le résultat
 
-« Kettle & Fog » est une boutique de thé fictive. Les chiffres sont des exemples.
+« Kettle & Fog » est une boutique de thé fictive. Les chiffres sont des exemples. Cette vidéo de 15 secondes vient d'une vraie exécution du skill dans Claude Code, réalisée avec HyperFrames. Rien n'a été publié. Tous les fichiers produits peuvent être ouverts :
+
+<p align="center">
+  <a href="../examples/kettle-and-fog/design.md">Règles de marque</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">Script</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">Source de la vidéo</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">Trois posts</a> ·
+  <a href="../examples/kettle-and-fog/README.md">Tout le processus</a>
+</p>
+
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="Vidéo d'exemple : l'eau bouillante gâche un thé vert, on éteint la bouilloire, un minuteur de trois minutes défile et une bonne tasse est servie" width="300"></a></p>
+<p align="center"><sub>Sélectionnez-la pour voir la vidéo entière, avec le son.</sub></p>
+
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Huit images d'une courte vidéo sur le thé vert réunies en une" width="620"></p>
+<p align="center"><sub>La vérification de cette vidéo par le skill : durée et son sont validés, et huit images sont réunies en une seule pour être examinées.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Une conversation : l'assistant montre un post terminé avec son compte, son heure et son étiquette IA, et attend un oui" width="620"></p>
 <p align="center"><sub>Avant toute publication, vous voyez exactement quoi, où et quand. (Illustration)</sub></p>
-
-<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="Huit images d'une courte vidéo sur le thé vert réunies en une" width="620"></a></p>
-<p align="center"><sub>Un vrai résultat : la vérification réunit huit images en une seule. Sélectionnez-la pour ouvrir l'exemple de 11 secondes.</sub></p>
 
 <p align="center"><img src="images/space.png" alt="Deux écrans de téléphone : la liste de la semaine et un post avec son texte, sa longueur et ses boutons" width="620"></p>
 <p align="center"><sub>Le Space que le skill demande à Meta Muse de créer. (Esquisse ; le vôtre sera différent)</sub></p>

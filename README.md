@@ -94,13 +94,24 @@ Set up my marketing with the marketing-pipeline skill (https://github.com/kether
 <a id="see-it-work"></a>
 ## See it work
 
-"Kettle & Fog" is a made-up tea shop. The numbers are samples.
+"Kettle & Fog" is a made-up tea shop. The numbers are samples. This 15-second video came out of a real run of the skill in Claude Code, made with HyperFrames. Nothing was posted. Every file from the run is here to open:
+
+<p align="center">
+  <a href="examples/kettle-and-fog/design.md">Brand rules</a> ·
+  <a href="examples/kettle-and-fog/content/burnt-green-tea/script.md">Script</a> ·
+  <a href="examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">Video source</a> ·
+  <a href="examples/kettle-and-fog/content/burnt-green-tea/posts">Three posts</a> ·
+  <a href="examples/kettle-and-fog/README.md">The whole run</a>
+</p>
+
+<p align="center"><a href="examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="docs/sample.gif" alt="Sample video: boiling water ruins a cup of green tea, the kettle is switched off, a three-minute timer runs and a good cup is poured" width="300"></a></p>
+<p align="center"><sub>Select it to watch the full video, with sound.</sub></p>
+
+<p align="center"><img src="examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Eight frames of a short green tea video in one picture" width="620"></p>
+<p align="center"><sub>The skill's own check of that video: length and sound pass, and eight frames go into one picture to look over.</sub></p>
 
 <p align="center"><img src="docs/images/approval.png" alt="A chat: the assistant shows a finished post with its account, time and AI label, and waits for a yes" width="620"></p>
 <p align="center"><sub>Before anything goes out, you see exactly what, where and when. (Illustration)</sub></p>
-
-<p align="center"><a href="docs/example-video.mp4"><img src="docs/images/video-check.jpg" alt="Eight frames of a short green tea video in one picture" width="620"></a></p>
-<p align="center"><sub>A real result: the skill's video check puts eight frames in one picture. Select it to open the 11-second example.</sub></p>
 
 <p align="center"><img src="docs/images/space.png" alt="Two phone screens: a list for the week, and one post with its text, length and buttons" width="620"></p>
 <p align="center"><sub>The Space that the skill asks Meta Muse to build. (Design sketch; yours will look different)</sub></p>

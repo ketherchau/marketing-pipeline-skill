@@ -94,13 +94,24 @@ Configure meu marketing com a skill marketing-pipeline (https://github.com/kethe
 <a id="see-it-work"></a>
 ## Veja funcionando
 
-"Kettle & Fog" é uma loja de chá fictícia. Os números são exemplos.
+"Kettle & Fog" é uma loja de chá fictícia. Os números são exemplos. Este vídeo de 15 segundos saiu de uma execução real da skill no Claude Code, feito com HyperFrames. Nada foi publicado. Todos os arquivos do processo podem ser abertos:
+
+<p align="center">
+  <a href="../examples/kettle-and-fog/design.md">Regras da marca</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">Roteiro</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">Código do vídeo</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">Três posts</a> ·
+  <a href="../examples/kettle-and-fog/README.md">O processo inteiro</a>
+</p>
+
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="Vídeo de exemplo: água fervendo estraga um chá verde, a chaleira é desligada, um timer de três minutos corre e uma boa xícara é servida" width="300"></a></p>
+<p align="center"><sub>Clique para ver o vídeo completo, com som.</sub></p>
+
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Oito quadros de um vídeo curto sobre chá verde em uma imagem" width="620"></p>
+<p align="center"><sub>A verificação da própria skill nesse vídeo: duração e som aprovados, e oito quadros reunidos em uma imagem para conferir.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Uma conversa: o assistente mostra um post pronto com conta, horário e etiqueta de IA, e espera um sim" width="620"></p>
 <p align="center"><sub>Antes de publicar, você vê exatamente o quê, onde e quando. (Ilustração)</sub></p>
-
-<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="Oito quadros de um vídeo curto sobre chá verde em uma imagem" width="620"></a></p>
-<p align="center"><sub>Um resultado real: a verificação junta oito quadros em uma imagem. Clique para abrir o exemplo de 11 segundos.</sub></p>
 
 <p align="center"><img src="images/space.png" alt="Duas telas de celular: a lista da semana e um post com texto, tamanho e botões" width="620"></p>
 <p align="center"><sub>O Space que a skill pede para o Meta Muse criar. (Esboço; o seu vai ficar diferente)</sub></p>

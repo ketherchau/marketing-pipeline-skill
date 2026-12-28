@@ -26,6 +26,8 @@ REFS = [("Aaron Chew, Ai Made Simple", "https://www.facebook.com/reel/2817508855
         ("Oil, My Pure AI Video Workflow", "https://book.oiloil.org/en/blog/ai-video-automation-framework")]
 TOOLS = [("HyperFrames", "https://github.com/heygen-com/hyperframes"), ("video-use", "https://github.com/browser-use/video-use"),
          ("Klint", "https://tryklint.ai"), ("Vitapia", "https://www.vitapia.app")]
+RUN = ["design.md", "content/burnt-green-tea/script.md", "content/burnt-green-tea/edit/index.html",
+       "content/burnt-green-tea/posts", "README.md"]
 TUTORIAL_IDS = ["brand", "research", "week", "video", "publish", "muse"]
 ZIP = f"https://github.com/{REPO}/archive/refs/heads/main.zip"
 
@@ -64,6 +66,8 @@ def build(code: str, t: dict) -> str:
     tuts = "\n".join(f"{i}. [{n}]({tutorials}#{a})" for i, (n, a) in enumerate(zip(t["tutorials"], TUTORIAL_IDS), 1))
     refs = "\n".join(f"- [{n}]({u}): {d}" for (n, u), d in zip(REFS, t["refs"]))
     tools = "\n".join(f"- [{n}]({u}): {d}" for (n, u), d in zip(TOOLS, t["tools"]))
+    example = f"{base}examples/kettle-and-fog/"
+    run = " ·\n  ".join(f'<a href="{example}{u}">{n}</a>' for n, u in zip(t["run"], RUN))
     text = f'''<p align="center"><img src="{docs}banner.jpg" alt="{t["alt_banner"]}" width="860"></p>
 
 <h1 align="center">Marketing Pipeline</h1>
@@ -118,13 +122,20 @@ def build(code: str, t: dict) -> str:
 <a id="see-it-work"></a>
 ## {t["h_see"]}
 
-{t["see_note"]}
+{t["see_note"]} {t["run_note"]}
+
+<p align="center">
+  {run}
+</p>
+
+<p align="center"><a href="{example}content/burnt-green-tea/final.mp4"><img src="{docs}sample.gif" alt="{t["alt_sample"]}" width="300"></a></p>
+<p align="center"><sub>{t["cap_sample"]}</sub></p>
+
+<p align="center"><img src="{example}content/burnt-green-tea/edit/sheet.jpg" alt="{t["alt_check"]}" width="620"></p>
+<p align="center"><sub>{t["cap_check"]}</sub></p>
 
 <p align="center"><img src="{docs}images/approval.png" alt="{t["alt_ok"]}" width="620"></p>
 <p align="center"><sub>{t["cap_ok"]}</sub></p>
-
-<p align="center"><a href="{docs}example-video.mp4"><img src="{docs}images/video-check.jpg" alt="{t["alt_check"]}" width="620"></a></p>
-<p align="center"><sub>{t["cap_check"]}</sub></p>
 
 <p align="center"><img src="{docs}images/space.png" alt="{t["alt_space"]}" width="620"></p>
 <p align="center"><sub>{t["cap_space"]}</sub></p>

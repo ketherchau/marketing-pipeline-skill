@@ -94,13 +94,24 @@ Configura mi marketing con la skill marketing-pipeline (https://github.com/kethe
 <a id="see-it-work"></a>
 ## Míralo en acción
 
-«Kettle & Fog» es una tienda de té inventada. Las cifras son de ejemplo.
+«Kettle & Fog» es una tienda de té inventada. Las cifras son de ejemplo. Este vídeo de 15 segundos salió de una ejecución real de la skill en Claude Code, hecho con HyperFrames. No se publicó nada. Puedes abrir todos los archivos del proceso:
+
+<p align="center">
+  <a href="../examples/kettle-and-fog/design.md">Reglas de marca</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">Guion</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">Código del vídeo</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">Tres publicaciones</a> ·
+  <a href="../examples/kettle-and-fog/README.md">Todo el proceso</a>
+</p>
+
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="Vídeo de ejemplo: el agua hirviendo estropea un té verde, se apaga el hervidor, corre un temporizador de tres minutos y se sirve una buena taza" width="300"></a></p>
+<p align="center"><sub>Selecciónalo para ver el vídeo completo, con sonido.</sub></p>
+
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Ocho fotogramas de un vídeo corto sobre té verde en una imagen" width="620"></p>
+<p align="center"><sub>La revisión que hizo la skill de ese vídeo: la duración y el sonido pasan, y ocho fotogramas se reúnen en una imagen para verlos.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Un chat: el asistente muestra una publicación terminada con su cuenta, hora y etiqueta de IA, y espera un sí" width="620"></p>
 <p align="center"><sub>Antes de publicar ves exactamente qué, dónde y cuándo. (Ilustración)</sub></p>
-
-<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="Ocho fotogramas de un vídeo corto sobre té verde en una imagen" width="620"></a></p>
-<p align="center"><sub>Un resultado real: la revisión reúne ocho fotogramas en una imagen. Selecciónala para abrir el ejemplo de 11 segundos.</sub></p>
 
 <p align="center"><img src="images/space.png" alt="Dos pantallas de móvil: la lista de la semana y una publicación con su texto, longitud y botones" width="620"></p>
 <p align="center"><sub>El Space que la skill pide crear a Meta Muse. (Boceto; el tuyo será distinto)</sub></p>

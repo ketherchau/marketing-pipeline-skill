@@ -94,13 +94,24 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 <a id="see-it-work"></a>
 ## 実例
 
-「Kettle & Fog」は架空のお茶屋で、数字は見本です。
+「Kettle & Fog」は架空のお茶屋で、数字は見本です。 この 15 秒の動画は、Claude Code で実際にスキルを動かして HyperFrames で作ったものです。どこにも投稿していません。途中でできたファイルはすべて開けます。
+
+<p align="center">
+  <a href="../examples/kettle-and-fog/design.md">ブランドルール</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">台本</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">動画のソース</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">三つの投稿</a> ·
+  <a href="../examples/kettle-and-fog/README.md">全体の流れ</a>
+</p>
+
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="見本動画：熱湯で緑茶が台無しになり、ケトルを切って三分待ち、おいしい一杯を注ぐ" width="300"></a></p>
+<p align="center"><sub>選ぶと、音付きの動画全体を見られます。</sub></p>
+
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="緑茶の短い動画の八コマを一枚にまとめた画像" width="620"></p>
+<p align="center"><sub>この動画に対するスキルの確認結果です。長さと音は合格。八コマを一枚にまとめて見直せます。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="チャット：完成した投稿、アカウント、時刻、AI ラベルを見せて承認を待つアシスタント" width="620"></p>
 <p align="center"><sub>公開の前に、何を、どこに、いつ出すかを確認できます。（イメージ）</sub></p>
-
-<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="緑茶の短い動画の八コマを一枚にまとめた画像" width="620"></a></p>
-<p align="center"><sub>実際の結果です。動画チェックが八コマを一枚にまとめます。選ぶと 11 秒の見本動画が開きます。</sub></p>
 
 <p align="center"><img src="images/space.png" alt="スマホ画面二つ：今週のリストと、文章、長さ、ボタンのある投稿画面" width="620"></p>
 <p align="center"><sub>スキルが Meta Muse に作成を頼む Space。（デザイン案。実際の見た目は異なります）</sub></p>

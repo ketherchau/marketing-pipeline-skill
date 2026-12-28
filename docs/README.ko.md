@@ -94,13 +94,24 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 <a id="see-it-work"></a>
 ## 실제 모습
 
-"Kettle & Fog"는 가상의 찻집이며 수치는 예시입니다.
+"Kettle & Fog"는 가상의 찻집이며 수치는 예시입니다. 이 15초 영상은 Claude Code에서 스킬을 실제로 실행해 HyperFrames로 만든 결과입니다. 어디에도 게시하지 않았습니다. 과정에서 나온 파일을 모두 열어 볼 수 있습니다.
+
+<p align="center">
+  <a href="../examples/kettle-and-fog/design.md">브랜드 규칙</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">대본</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">영상 소스</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">게시물 세 개</a> ·
+  <a href="../examples/kettle-and-fog/README.md">전체 과정</a>
+</p>
+
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="예시 영상: 끓는 물이 녹차를 망치고, 주전자를 끄고 3분을 기다린 뒤 좋은 차를 따른다" width="300"></a></p>
+<p align="center"><sub>누르면 소리가 있는 전체 영상을 볼 수 있습니다.</sub></p>
+
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="짧은 녹차 영상의 여덟 장면을 모은 이미지" width="620"></p>
+<p align="center"><sub>이 영상을 스킬로 점검한 결과입니다. 길이와 소리는 통과했고, 여덟 장면을 한 장에 모아 살펴볼 수 있습니다.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="대화: 어시스턴트가 완성된 게시물과 계정, 시간, AI 라벨을 보여 주고 승인을 기다린다" width="620"></p>
 <p align="center"><sub>올리기 전에 무엇을, 어디에, 언제 올리는지 그대로 보여 줍니다. (예시 그림)</sub></p>
-
-<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="짧은 녹차 영상의 여덟 장면을 모은 이미지" width="620"></a></p>
-<p align="center"><sub>실제 결과입니다. 영상 점검이 여덟 장면을 한 장에 모아 줍니다. 누르면 11초 예시 영상이 열립니다.</sub></p>
 
 <p align="center"><img src="images/space.png" alt="휴대폰 화면 두 개: 이번 주 목록, 그리고 글과 길이와 버튼이 있는 게시물" width="620"></p>
 <p align="center"><sub>스킬이 Meta Muse에 만들어 달라고 하는 Space. (디자인 스케치이며 실제 모습은 다릅니다)</sub></p>

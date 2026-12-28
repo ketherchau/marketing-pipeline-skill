@@ -94,13 +94,24 @@
 <a id="see-it-work"></a>
 ## 实际效果
 
-“Kettle & Fog”是虚构的茶店，数字只是示范。
+“Kettle & Fog”是虚构的茶店，数字只是示范。 这个 15 秒短视频是在 Claude Code 实际运行技能的成果，用 HyperFrames 制作，没有发布到任何地方。过程中的每个文件都可以打开看：
+
+<p align="center">
+  <a href="../examples/kettle-and-fog/design.md">品牌规则</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">脚本</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">视频源文件</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">三条帖子</a> ·
+  <a href="../examples/kettle-and-fog/README.md">整个过程</a>
+</p>
+
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="示范短视频：滚水毁了一杯绿茶，然后关掉水壶，倒数三分钟，再泡出一杯好茶" width="300"></a></p>
+<p align="center"><sub>点一下可观看有声的完整视频。</sub></p>
+
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="一个绿茶短视频的八帧画面合成一张图" width="620"></p>
+<p align="center"><sub>技能对这个视频的检查：时长和声音都通过，并把八帧画面放进一张图供查看。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="对话：助理展示完成的帖子、账号、时间和 AI 标签，等待同意" width="620"></p>
 <p align="center"><sub>发出之前，你会清楚看到内容、位置和时间。（示意图）</sub></p>
-
-<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="一个绿茶短视频的八帧画面合成一张图" width="620"></a></p>
-<p align="center"><sub>真实结果：技能的视频检查把八帧画面放进一张图。点一下可打开 11 秒示范视频。</sub></p>
 
 <p align="center"><img src="images/space.png" alt="两个手机画面：本周清单，以及一条帖子的文字、长度和按钮" width="620"></p>
 <p align="center"><sub>技能请 Meta Muse 创建的 Space。（设计草图，你的会有所不同）</sub></p>

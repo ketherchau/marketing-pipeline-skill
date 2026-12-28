@@ -94,13 +94,24 @@ Richte mein Marketing mit dem Skill marketing-pipeline (https://github.com/kethe
 <a id="see-it-work"></a>
 ## So sieht es aus
 
-„Kettle & Fog“ ist ein erfundener Teeladen. Die Zahlen sind Beispiele.
+„Kettle & Fog“ ist ein erfundener Teeladen. Die Zahlen sind Beispiele. Dieses 15-Sekunden-Video stammt aus einem echten Durchlauf des Skills in Claude Code und wurde mit HyperFrames erstellt. Nichts davon wurde veröffentlicht. Alle Dateien aus dem Durchlauf kannst du öffnen:
+
+<p align="center">
+  <a href="../examples/kettle-and-fog/design.md">Markenregeln</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">Skript</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">Quelle des Videos</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">Drei Beiträge</a> ·
+  <a href="../examples/kettle-and-fog/README.md">Der ganze Durchlauf</a>
+</p>
+
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="Beispielvideo: Kochendes Wasser verdirbt grünen Tee, der Wasserkocher wird ausgeschaltet, ein Drei-Minuten-Timer läuft, dann wird eine gute Tasse eingegossen" width="300"></a></p>
+<p align="center"><sub>Klick darauf, um das ganze Video mit Ton zu sehen.</sub></p>
+
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Acht Bilder eines kurzen Grüntee-Videos in einer Übersicht" width="620"></p>
+<p align="center"><sub>So hat der Skill das Video geprüft: Länge und Ton sind in Ordnung, und acht Bilder kommen zum Ansehen in eine Übersicht.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Ein Chat: Der Assistent zeigt einen fertigen Beitrag mit Konto, Uhrzeit und KI-Kennzeichnung und wartet auf ein Ja" width="620"></p>
 <p align="center"><sub>Bevor etwas online geht, siehst du genau, was, wo und wann. (Illustration)</sub></p>
-
-<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="Acht Bilder eines kurzen Grüntee-Videos in einer Übersicht" width="620"></a></p>
-<p align="center"><sub>Ein echtes Ergebnis: Die Videoprüfung fasst acht Bilder in einem zusammen. Klick darauf, um das 11-Sekunden-Beispiel zu öffnen.</sub></p>
 
 <p align="center"><img src="images/space.png" alt="Zwei Handybildschirme: die Wochenliste und ein Beitrag mit Text, Länge und Schaltflächen" width="620"></p>
 <p align="center"><sub>Der Space, den Meta Muse für dich bauen soll. (Entwurf; deiner wird anders aussehen)</sub></p>

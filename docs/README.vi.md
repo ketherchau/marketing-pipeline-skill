@@ -94,13 +94,24 @@ Thiết lập marketing cho tôi bằng skill marketing-pipeline (https://github
 <a id="see-it-work"></a>
 ## Xem thực tế
 
-"Kettle & Fog" là tiệm trà hư cấu. Các con số chỉ là ví dụ.
+"Kettle & Fog" là tiệm trà hư cấu. Các con số chỉ là ví dụ. Video 15 giây này là kết quả của một lần chạy skill thật trong Claude Code, làm bằng HyperFrames. Không có gì được đăng lên. Bạn có thể mở mọi file của lần chạy:
+
+<p align="center">
+  <a href="../examples/kettle-and-fog/design.md">Quy tắc thương hiệu</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">Kịch bản</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">Mã nguồn video</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">Ba bài đăng</a> ·
+  <a href="../examples/kettle-and-fog/README.md">Toàn bộ quá trình</a>
+</p>
+
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="Video mẫu: nước sôi làm hỏng tách trà xanh, ấm được tắt, đồng hồ đếm ngược ba phút, rồi rót một tách trà ngon" width="300"></a></p>
+<p align="center"><sub>Nhấn để xem toàn bộ video, có âm thanh.</sub></p>
+
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Tám khung hình của một video trà xanh ngắn trong một ảnh" width="620"></p>
+<p align="center"><sub>Skill tự kiểm tra video đó: thời lượng và âm thanh đều đạt, tám khung hình được gộp vào một ảnh để xem lại.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Cuộc trò chuyện: trợ lý cho xem bài đã xong cùng tài khoản, giờ đăng, nhãn AI và chờ đồng ý" width="620"></p>
 <p align="center"><sub>Trước khi đăng, bạn thấy rõ đăng gì, ở đâu và khi nào. (Minh họa)</sub></p>
-
-<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="Tám khung hình của một video trà xanh ngắn trong một ảnh" width="620"></a></p>
-<p align="center"><sub>Kết quả thật: bước kiểm tra video gộp tám khung hình vào một ảnh. Nhấn để mở ví dụ 11 giây.</sub></p>
 
 <p align="center"><img src="images/space.png" alt="Hai màn hình điện thoại: danh sách trong tuần và một bài đăng với nội dung, độ dài và các nút" width="620"></p>
 <p align="center"><sub>Space mà skill nhờ Meta Muse tạo. (Bản phác thảo; của bạn sẽ khác)</sub></p>
