@@ -123,6 +123,18 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 <p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" width="300"></a></p>
 <p align="center"><sub>繁体字中国語の動画です。「AI が相手を探すなら、絶対に任せないのはどの段階？」選ぶと音付きで見られます。</sub></p>
 
+同じ問いを、今度は Google Flow で生成した実写風の映像で作りました。生成は 5 回、120 クレジットです。うち 1 回は、湯気が煙のように見えたための作り直しです。人物と場所は AI 生成で、動画の中でもそう示しています。
+
+<p align="center">
+  <a href="../examples/matcha-flow/script.md">台本</a> ·
+  <a href="../examples/matcha-flow/edit/index.html">動画のソース</a> ·
+  <a href="../examples/matcha-flow/posts">三つの投稿</a> ·
+  <a href="../examples/matcha-flow/README.md">全体の流れ</a>
+</p>
+
+<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="実写風の Matcha 動画：食卓でスマートフォンを前に迷う女性、A から D の選択肢、二つの湯のみの前の空いた椅子に座る男性" width="300"></a></p>
+<p align="center"><sub>27 秒、繁体字中国語。文字は編集で加えたので、文字化けはありません。クリックすると音声付きで再生できます。</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="チャット：完成した投稿、アカウント、時刻、AI ラベルを見せて承認を待つアシスタント" width="620"></p>
 <p align="center"><sub>公開の前に、何を、どこに、いつ出すかを確認できます。（イメージ）</sub></p>
 

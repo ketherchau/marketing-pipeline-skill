@@ -123,6 +123,18 @@ E um produto real: [Matcha](https://github.com/ketherchau/matcha-skill), uma ski
 <p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Vídeo do Matcha: uma tigela de matcha, quatro opções de A a D e um rascunho de mensagem enviado só depois do toque em Aprovar" width="300"></a></p>
 <p align="center"><sub>Em chinês tradicional: "Se a IA procurar alguém para você, qual etapa você nunca entregaria a ela?" Clique para ver com som.</sub></p>
 
+A mesma pergunta, agora com imagens realistas do Google Flow. Foram cinco clipes e 120 créditos, um deles refeito porque o vapor parecia fumaça. As pessoas e os lugares são gerados por IA, e o vídeo avisa isso.
+
+<p align="center">
+  <a href="../examples/matcha-flow/script.md">Roteiro</a> ·
+  <a href="../examples/matcha-flow/edit/index.html">Código do vídeo</a> ·
+  <a href="../examples/matcha-flow/posts">Três posts</a> ·
+  <a href="../examples/matcha-flow/README.md">O processo inteiro</a>
+</p>
+
+<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="Vídeo realista do Matcha: uma mulher hesita diante do celular à mesa, aparecem quatro opções de A a D e um homem se senta na cadeira vazia diante de duas xícaras" width="300"></a></p>
+<p align="center"><sub>27 segundos, em chinês tradicional. O texto foi incluído na edição, então não há letras deformadas. Clique para ouvir.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="Uma conversa: o assistente mostra um post pronto com conta, horário e etiqueta de IA, e espera um sim" width="620"></p>
 <p align="center"><sub>Antes de publicar, você vê exatamente o quê, onde e quando. (Ilustração)</sub></p>
 

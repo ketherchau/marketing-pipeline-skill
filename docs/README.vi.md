@@ -123,6 +123,18 @@ Và một sản phẩm thật: [Matcha](https://github.com/ketherchau/matcha-ski
 <p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" width="300"></a></p>
 <p align="center"><sub>Bằng tiếng Trung phồn thể: "Nếu AI tìm người yêu cho bạn, bước nào bạn sẽ không bao giờ giao cho nó?" Nhấn để xem có âm thanh.</sub></p>
 
+Vẫn câu hỏi đó, lần này với hình ảnh như thật từ Google Flow. Cần năm clip và 120 tín dụng, trong đó một clip phải làm lại vì hơi nước trông như khói. Người và bối cảnh đều do AI tạo, và video có ghi rõ điều đó.
+
+<p align="center">
+  <a href="../examples/matcha-flow/script.md">Kịch bản</a> ·
+  <a href="../examples/matcha-flow/edit/index.html">Mã nguồn video</a> ·
+  <a href="../examples/matcha-flow/posts">Ba bài đăng</a> ·
+  <a href="../examples/matcha-flow/README.md">Toàn bộ quá trình</a>
+</p>
+
+<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="Video Matcha như thật: một phụ nữ ngập ngừng trước điện thoại ở bàn ăn, bốn lựa chọn từ A đến D hiện ra, rồi một người đàn ông ngồi xuống chiếc ghế trống trước hai tách trà" width="300"></a></p>
+<p align="center"><sub>27 giây, tiếng Trung phồn thể. Chữ được thêm khi dựng nên không bị méo. Nhấp để nghe tiếng.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="Cuộc trò chuyện: trợ lý cho xem bài đã xong cùng tài khoản, giờ đăng, nhãn AI và chờ đồng ý" width="620"></p>
 <p align="center"><sub>Trước khi đăng, bạn thấy rõ đăng gì, ở đâu và khi nào. (Minh họa)</sub></p>
 

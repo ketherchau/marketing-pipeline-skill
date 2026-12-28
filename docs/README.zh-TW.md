@@ -123,6 +123,18 @@
 <p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha 短片：一碗抹茶、A 至 D 四個選項，以及一則按下「批准」才會送出的訊息草稿" width="300"></a></p>
 <p align="center"><sub>「AI 幫你找對象，哪一步你不會交給它？」點一下可觀看有聲版本。</sub></p>
 
+同一個問題，這次改用 Google Flow 生成的寫實畫面：共生成五段，用了 120 點，其中一段是重做，因為第一次的蒸氣像煙。人物及場景都由 AI 生成，片中也有註明。
+
+<p align="center">
+  <a href="../examples/matcha-flow/script.md">腳本</a> ·
+  <a href="../examples/matcha-flow/edit/index.html">短片原始檔</a> ·
+  <a href="../examples/matcha-flow/posts">三則貼文</a> ·
+  <a href="../examples/matcha-flow/README.md">整個過程</a>
+</p>
+
+<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="寫實版 Matcha 短片：一位女士在餐桌前看著手機猶豫，出現 A 至 D 四個選項，最後一位男士在兩杯茶前的空椅坐下" width="300"></a></p>
+<p align="center"><sub>27 秒，繁體中文。文字是剪接時才加上的，所以沒有亂碼。點一下可聽聲音。</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="對話：助理展示完成的貼文、帳號、時間和 AI 標籤，等待同意" width="620"></p>
 <p align="center"><sub>發出之前，你會清楚看到內容、地點和時間。（示意圖）</sub></p>
 

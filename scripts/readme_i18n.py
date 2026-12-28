@@ -72,6 +72,8 @@ def build(code: str, t: dict) -> str:
     run = " ·\n  ".join(f'<a href="{example}{u}">{n}</a>' for n, u in zip(t["run"], RUN))
     real = f"{base}examples/matcha/"
     real_run = " ·\n  ".join(f'<a href="{real}{u}">{n}</a>' for n, u in zip(t["run"][1:], REAL_RUN))
+    flow = f"{base}examples/matcha-flow/"
+    flow_run = real_run.replace(real, flow)
     if film:
         run = run.replace("index.html", "index.zh-TW.html").replace("/posts\"", "/posts/zh-TW\"")
     text = f'''<p align="center"><img src="{docs}banner.jpg" alt="{t["alt_banner"]}" width="860"></p>
@@ -148,6 +150,15 @@ def build(code: str, t: dict) -> str:
 
 <p align="center"><a href="{real}final.mp4"><img src="{docs}matcha.gif" alt="{t["alt_real"]}" width="300"></a></p>
 <p align="center"><sub>{t["cap_real"]}</sub></p>
+
+{t["flow_note"]}
+
+<p align="center">
+  {flow_run}
+</p>
+
+<p align="center"><a href="{flow}final.mp4"><img src="{docs}matcha-flow.webp" alt="{t["alt_flow"]}" width="300"></a></p>
+<p align="center"><sub>{t["cap_flow"]}</sub></p>
 
 <p align="center"><img src="{docs}images/approval.png" alt="{t["alt_ok"]}" width="620"></p>
 <p align="center"><sub>{t["cap_ok"]}</sub></p>

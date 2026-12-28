@@ -123,6 +123,18 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 <p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha 영상: 말차 한 그릇, A부터 D까지의 선택지, 승인을 눌러야만 전송되는 메시지 초안" width="300"></a></p>
 <p align="center"><sub>번체 중국어 영상입니다. "AI가 상대를 찾아 준다면, 절대 맡기지 않을 단계는?" 누르면 소리와 함께 볼 수 있습니다.</sub></p>
 
+같은 질문을 이번에는 Google Flow로 생성한 실사풍 영상으로 만들었습니다. 다섯 번 생성해 120크레딧을 썼고, 그중 한 번은 김이 연기처럼 보여 다시 만든 것입니다. 인물과 장소는 AI가 생성했으며, 영상에도 그렇게 표시했습니다.
+
+<p align="center">
+  <a href="../examples/matcha-flow/script.md">대본</a> ·
+  <a href="../examples/matcha-flow/edit/index.html">영상 소스</a> ·
+  <a href="../examples/matcha-flow/posts">게시물 세 개</a> ·
+  <a href="../examples/matcha-flow/README.md">전체 과정</a>
+</p>
+
+<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="실사풍 Matcha 영상: 식탁에서 휴대폰을 보며 망설이는 여성, A부터 D까지의 선택지, 찻잔 두 개 앞 빈 의자에 앉는 남성" width="300"></a></p>
+<p align="center"><sub>27초, 번체 중국어. 글자는 편집할 때 넣어 깨진 글자가 없습니다. 클릭하면 소리와 함께 볼 수 있습니다.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="대화: 어시스턴트가 완성된 게시물과 계정, 시간, AI 라벨을 보여 주고 승인을 기다린다" width="620"></p>
 <p align="center"><sub>올리기 전에 무엇을, 어디에, 언제 올리는지 그대로 보여 줍니다. (예시 그림)</sub></p>
 

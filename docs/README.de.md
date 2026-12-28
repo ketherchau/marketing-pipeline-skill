@@ -123,6 +123,18 @@ Und ein echtes Produkt: [Matcha](https://github.com/ketherchau/matcha-skill), ei
 <p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha-Video: eine Schale Matcha, vier Antworten von A bis D und ein Nachrichtenentwurf, der erst nach dem Tippen auf Genehmigen gesendet wird" width="300"></a></p>
 <p align="center"><sub>Auf traditionellem Chinesisch: „Wenn KI dir ein Date sucht, welchen Schritt gibst du nie ab?“ Klick darauf, um es mit Ton zu sehen.</sub></p>
 
+Dieselbe Frage, diesmal mit realistischen Aufnahmen aus Google Flow. Nötig waren fünf Clips und 120 Credits, einer davon als Wiederholung, weil der Dampf wie Rauch aussah. Menschen und Orte sind KI-generiert, und das steht auch im Film.
+
+<p align="center">
+  <a href="../examples/matcha-flow/script.md">Skript</a> ·
+  <a href="../examples/matcha-flow/edit/index.html">Quelle des Videos</a> ·
+  <a href="../examples/matcha-flow/posts">Drei Beiträge</a> ·
+  <a href="../examples/matcha-flow/README.md">Der ganze Durchlauf</a>
+</p>
+
+<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="Realistisches Matcha-Video: Eine Frau zögert am Esstisch vor ihrem Handy, vier Antworten von A bis D erscheinen, und ein Mann setzt sich auf den leeren Stuhl vor zwei Tassen" width="300"></a></p>
+<p align="center"><sub>27 Sekunden, in traditionellem Chinesisch. Der Text kam erst im Schnitt dazu, daher gibt es keine verzerrten Zeichen. Für den Ton anklicken.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="Ein Chat: Der Assistent zeigt einen fertigen Beitrag mit Konto, Uhrzeit und KI-Kennzeichnung und wartet auf ein Ja" width="620"></p>
 <p align="center"><sub>Bevor etwas online geht, siehst du genau, was, wo und wann. (Illustration)</sub></p>
 

@@ -123,6 +123,18 @@ And a real product: [Matcha](https://github.com/ketherchau/matcha-skill), a dati
 <p align="center"><a href="examples/matcha/final.mp4"><img src="docs/matcha.gif" alt="Matcha video: a bowl of matcha, four choices A to D, and a drafted message that is sent only after a tap on Approve" width="300"></a></p>
 <p align="center"><sub>In Traditional Chinese: "If AI finds you a date, which step would you never hand over?" Select it to watch with sound.</sub></p>
 
+The same question again, this time with realistic footage from Google Flow. It took five clips and 120 credits, one of them a retake because the steam looked like smoke. The people and places are AI-generated, and the film says so.
+
+<p align="center">
+  <a href="examples/matcha-flow/script.md">Script</a> ·
+  <a href="examples/matcha-flow/edit/index.html">Video source</a> ·
+  <a href="examples/matcha-flow/posts">Three posts</a> ·
+  <a href="examples/matcha-flow/README.md">The whole run</a>
+</p>
+
+<p align="center"><a href="examples/matcha-flow/final.mp4"><img src="docs/matcha-flow.webp" alt="Realistic Matcha video: a woman hesitates over her phone at a kitchen table, four choices A to D appear, and a man sits down in the empty chair opposite two cups" width="300"></a></p>
+<p align="center"><sub>27 seconds, in Traditional Chinese. The words were added in the edit, so none are garbled. Click for sound.</sub></p>
+
 <p align="center"><img src="docs/images/approval.png" alt="A chat: the assistant shows a finished post with its account, time and AI label, and waits for a yes" width="620"></p>
 <p align="center"><sub>Before anything goes out, you see exactly what, where and when. (Illustration)</sub></p>
 

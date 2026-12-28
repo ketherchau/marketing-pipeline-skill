@@ -123,6 +123,18 @@ Y un producto real: [Matcha](https://github.com/ketherchau/matcha-skill), una sk
 <p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Vídeo de Matcha: un cuenco de matcha, cuatro opciones de la A a la D y un borrador de mensaje que solo se envía al pulsar Aprobar" width="300"></a></p>
 <p align="center"><sub>En chino tradicional: «Si la IA te busca pareja, ¿qué paso no le dejarías nunca?». Selecciónalo para verlo con sonido.</sub></p>
 
+La misma pregunta, ahora con imágenes realistas de Google Flow. Hicieron falta cinco clips y 120 créditos; uno fue una repetición porque el vapor parecía humo. Las personas y los lugares están generados con IA, y el vídeo lo dice.
+
+<p align="center">
+  <a href="../examples/matcha-flow/script.md">Guion</a> ·
+  <a href="../examples/matcha-flow/edit/index.html">Código del vídeo</a> ·
+  <a href="../examples/matcha-flow/posts">Tres publicaciones</a> ·
+  <a href="../examples/matcha-flow/README.md">Todo el proceso</a>
+</p>
+
+<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="Vídeo realista de Matcha: una mujer duda ante el móvil en la mesa, aparecen cuatro opciones de la A a la D y un hombre se sienta en la silla vacía frente a dos tazas" width="300"></a></p>
+<p align="center"><sub>27 segundos, en chino tradicional. El texto se añadió en la edición, así que no hay letras deformadas. Haz clic para oírlo.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="Un chat: el asistente muestra una publicación terminada con su cuenta, hora y etiqueta de IA, y espera un sí" width="620"></p>
 <p align="center"><sub>Antes de publicar ves exactamente qué, dónde y cuándo. (Ilustración)</sub></p>
 
