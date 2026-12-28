@@ -123,7 +123,7 @@ Und ein echtes Produkt: [Matcha](https://github.com/ketherchau/matcha-skill), ei
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/de.html#matcha"><img src="matcha.gif" alt="Matcha-Video: eine Schale Matcha, vier Antworten von A bis D und ein Nachrichtenentwurf, der erst nach dem Tippen auf Genehmigen gesendet wird" width="300"></a></p>
 <p align="center"><sub>Auf traditionellem Chinesisch: „Wenn KI dir ein Date sucht, welchen Schritt gibst du nie ab?“ Klick darauf, um es mit Ton zu sehen.</sub></p>
 
-Dieselbe Frage, diesmal mit realistischen Aufnahmen aus Google Flow. Nötig waren fünf Clips und 120 Credits, einer davon als Wiederholung, weil der Dampf wie Rauch aussah. Menschen und Orte sind KI-generiert, und das steht auch im Film.
+Dieselbe Frage, diesmal mit realistischen Aufnahmen aus Google Flow. Nötig waren fünf Clips und 120 Credits, einer davon als Wiederholung, weil der Dampf wie Rauch aussah.
 
 <p align="center">
   <a href="../examples/matcha-flow/script.md">Skript</a> ·
@@ -157,7 +157,7 @@ Kurze Anleitungen: was du sagst und was du bekommst.
 - **Jeder Beitrag braucht ein eigenes Ja.** Ändern sich Text, Medien, Konto oder Uhrzeit, wirst du erneut gefragt.
 - **Er übernimmt Muster, nie Inhalte.** Keine kopierten Sätze, Aufnahmen, Gesichter, Stimmen oder Musik.
 - **Nichts wird erfunden.** Keine Bewertungen, Ergebnisse, Preise oder künstliche Knappheit.
-- **KI-Medien werden gekennzeichnet,** wo die Plattform es verlangt.
+- **Die KI-Kennzeichnung setzt du.** Der Skill sagt dir, wann eine Plattform sie verlangt und wo der Schalter ist.
 - **Er klickt nicht für dich durch soziale Netzwerke.** Dafür werden Konten eingeschränkt. Du veröffentlichst von Hand oder über eine offizielle Verbindung.
 
 <a id="limits"></a>

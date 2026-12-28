@@ -123,7 +123,7 @@ And a real product: [Matcha](https://github.com/ketherchau/matcha-skill), a dati
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha"><img src="docs/matcha.gif" alt="Matcha video: a bowl of matcha, four choices A to D, and a drafted message that is sent only after a tap on Approve" width="300"></a></p>
 <p align="center"><sub>In Traditional Chinese: "If AI finds you a date, which step would you never hand over?" Select it to watch with sound.</sub></p>
 
-The same question again, this time with realistic footage from Google Flow. It took five clips and 120 credits, one of them a retake because the steam looked like smoke. The people and places are AI-generated, and the film says so.
+The same question again, this time with realistic footage from Google Flow. It took five clips and 120 credits, one of them a retake because the steam looked like smoke.
 
 <p align="center">
   <a href="examples/matcha-flow/script.md">Script</a> ·
@@ -157,7 +157,7 @@ Short walkthroughs, with what to say and what you get:
 - **Every post needs its own yes.** If the text, media, account or time changes, you are asked again.
 - **It borrows patterns, never content.** No copied sentences, footage, faces, voices or music.
 - **Nothing is made up.** No invented reviews, results, prices or scarcity.
-- **AI media gets labelled** where the platform asks for it.
+- **You add the AI label.** The skill tells you when a platform wants one and where the switch is.
 - **No clicking through social sites for you.** Accounts get restricted for that. You post by hand or through an official connection.
 
 <a id="limits"></a>

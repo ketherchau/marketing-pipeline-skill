@@ -123,7 +123,7 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" width="300"></a></p>
 <p align="center"><sub>繁体字中国語の動画です。「AI が相手を探すなら、絶対に任せないのはどの段階？」選ぶと音付きで見られます。</sub></p>
 
-同じ問いを、今度は Google Flow で生成した実写風の映像で作りました。生成は 5 回、120 クレジットです。うち 1 回は、湯気が煙のように見えたための作り直しです。人物と場所は AI 生成で、動画の中でもそう示しています。
+同じ問いを、今度は Google Flow で生成した実写風の映像で作りました。生成は 5 回、120 クレジットです。うち 1 回は、湯気が煙のように見えたための作り直しです。
 
 <p align="center">
   <a href="../examples/matcha-flow/script.md">台本</a> ·
@@ -157,7 +157,7 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 - **投稿ごとに承認が必要です。** 文章、メディア、アカウント、時刻が変われば、もう一度確認します。
 - **借りるのは型だけで、中身は借りません。** 文章、映像、顔、声、音楽はコピーしません。
 - **作り話はしません。** 架空のレビュー、成果、価格、品薄感は使いません。
-- **AI で作ったメディアには、** プラットフォームが求める場合にラベルを付けます。
+- **AI ラベルはあなたが付けます。** 必要なときは、スキルが設定の場所をお知らせします。
 - **SNS を代わりにクリック操作しません。** アカウントが制限される原因になるためです。手動か、公式の連携で公開します。
 
 <a id="limits"></a>

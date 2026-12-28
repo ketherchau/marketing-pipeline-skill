@@ -123,7 +123,7 @@ Y un producto real: [Matcha](https://github.com/ketherchau/matcha-skill), una sk
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/es.html#matcha"><img src="matcha.gif" alt="Vídeo de Matcha: un cuenco de matcha, cuatro opciones de la A a la D y un borrador de mensaje que solo se envía al pulsar Aprobar" width="300"></a></p>
 <p align="center"><sub>En chino tradicional: «Si la IA te busca pareja, ¿qué paso no le dejarías nunca?». Selecciónalo para verlo con sonido.</sub></p>
 
-La misma pregunta, ahora con imágenes realistas de Google Flow. Hicieron falta cinco clips y 120 créditos; uno fue una repetición porque el vapor parecía humo. Las personas y los lugares están generados con IA, y el vídeo lo dice.
+La misma pregunta, ahora con imágenes realistas de Google Flow. Hicieron falta cinco clips y 120 créditos; uno fue una repetición porque el vapor parecía humo.
 
 <p align="center">
   <a href="../examples/matcha-flow/script.md">Guion</a> ·
@@ -157,7 +157,7 @@ Guías cortas con lo que debes decir y lo que obtienes:
 - **Cada publicación necesita su propio sí.** Si cambia el texto, el archivo, la cuenta o la hora, te vuelve a preguntar.
 - **Toma patrones, nunca contenido.** No copia frases, imágenes, caras, voces ni música.
 - **No inventa nada.** Ni reseñas, ni resultados, ni precios, ni falsa escasez.
-- **El contenido hecho con IA se etiqueta** cuando la plataforma lo pide.
+- **La etiqueta de IA la pones tú.** La skill te avisa cuando una plataforma la pide y dónde activarla.
 - **No hace clics por ti en las redes.** Las cuentas pueden quedar restringidas por eso. Publicas a mano o con una conexión oficial.
 
 <a id="limits"></a>

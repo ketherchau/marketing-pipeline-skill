@@ -4,7 +4,7 @@
 
 Before anything goes out, show one block per post and wait for a clear yes in the chat:
 
-> **Threads · @account · Tue 20:00 HKT** · media: `clip-2.mp4` · AI label: yes
+> **Threads · @account · Tue 20:00 HKT** · media: `clip-2.mp4` · AI label: needed, you switch it on
 > (the exact text)
 
 - The yes covers that text, media, account and time. If any of them changes, ask again.
@@ -40,14 +40,14 @@ Not confirmed on that date, from general knowledge: Instagram captions 2,200 cha
 
 ## AI labels
 
-Tell the user when a piece needs one and which switch to use. A caption line does not replace the platform's own label where that is required.
+The user adds these by hand when posting. Leave AI notes out of the video, caption and alt text unless they ask, and tell them in the packet when a piece needs the label and which switch to use. If you publish through an API or connector, ask how to set it.
 
-- **Meta:** may require a label for photorealistic video or realistic-sounding audio made or altered with AI ([help page](https://help.instagram.com/761121959519495)). December 2026 press reports say unlabelled photorealistic images lose recommendations too, so label those as well.
+- **Meta:** may require a label for photorealistic video or realistic-sounding audio made or altered with AI ([help page](https://help.instagram.com/761121959519495)). December 2026 press reports say unlabelled photorealistic images lose recommendations too, so remind the user for those as well.
 - **TikTok:** required for realistic AI images, audio and video ([help page](https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content)).
 - **YouTube:** "altered or synthetic" for realistic content; API field `containsSyntheticMedia`.
 - **X:** API field `made_with_ai`.
 
-An invented person in an ad may also need a visible note by law: see [realistic.md](realistic.md).
+An invented person in an ad may need a visible note by law in some places. Mention it once and let the user decide: see [realistic.md](realistic.md).
 
 Paid partnerships and gifts are disclosed with the platform's tool as well.
 

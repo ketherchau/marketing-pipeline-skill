@@ -98,7 +98,7 @@ After two or three retakes of one idea, stop. Show the best one, name its fault,
 
 ## 6. Honesty and law
 
-- **Label it.** Realistic generated media is what the platforms' AI labels are for; the switches are in [publish.md](publish.md). An invented person in an ad needs a clear note as well, such as "Includes an AI-generated person".
+- **Labels are the user's to add.** Put no AI note in the film or caption unless they ask. Realistic generated media is what the platforms' AI labels are for, so remind them at the publish step; the switches are in [publish.md](publish.md). If it is a paid ad with an invented person, mention the New York rule below.
 - **New York** has required ads to disclose "synthetic performers" clearly since 9 June 2026, and that can cover ads shown there by advertisers elsewhere ([summary by Cooley](https://www.cooley.com/news/insight/2026/2026-01-29-new-york-enacts-synthetic-performer-disclosure-law-for-advertisements-including-those-using-generative-ai)).
 - **United States:** FTC rules ban reviews and testimonials from people who do not exist, which covers AI-generated ones ([16 CFR 465.2](https://www.law.cornell.edu/cfr/text/16/465.2)).
 - Other places have their own rules. This is a reminder to check, not legal advice.

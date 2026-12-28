@@ -123,7 +123,7 @@
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-TW.html#matcha"><img src="matcha.gif" alt="Matcha 短片：一碗抹茶、A 至 D 四個選項，以及一則按下「批准」才會送出的訊息草稿" width="300"></a></p>
 <p align="center"><sub>「AI 幫你找對象，哪一步你不會交給它？」點一下可觀看有聲版本。</sub></p>
 
-同一個問題，這次改用 Google Flow 生成的寫實畫面：共生成五段，用了 120 點，其中一段是重做，因為第一次的蒸氣像煙。人物及場景都由 AI 生成，片中也有註明。
+同一個問題，這次改用 Google Flow 生成的寫實畫面：共生成五段，用了 120 點，其中一段是重做，因為第一次的蒸氣像煙。
 
 <p align="center">
   <a href="../examples/matcha-flow/script.md">腳本</a> ·
@@ -157,7 +157,7 @@
 - **每則貼文都要你逐一同意。** 文字、媒體、帳號或時間有改動，就會再問你。
 - **只借結構，不抄內容。** 不抄句子、片段、樣貌、聲音或音樂。
 - **絕不虛構。** 不作假評價、成效、價錢或限量。
-- **AI 製作的媒體會加標籤，** 只要平台有要求。
+- **AI 標籤由你來加。** 平台有要求時，技能會提醒你在哪裏開啟。
 - **不會替你在社交網站自動點按。** 帳號會因此受限。你可以自己發佈，或使用官方連接。
 
 <a id="limits"></a>

@@ -123,7 +123,7 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha"><img src="matcha.gif" alt="Matcha 영상: 말차 한 그릇, A부터 D까지의 선택지, 승인을 눌러야만 전송되는 메시지 초안" width="300"></a></p>
 <p align="center"><sub>번체 중국어 영상입니다. "AI가 상대를 찾아 준다면, 절대 맡기지 않을 단계는?" 누르면 소리와 함께 볼 수 있습니다.</sub></p>
 
-같은 질문을 이번에는 Google Flow로 생성한 실사풍 영상으로 만들었습니다. 다섯 번 생성해 120크레딧을 썼고, 그중 한 번은 김이 연기처럼 보여 다시 만든 것입니다. 인물과 장소는 AI가 생성했으며, 영상에도 그렇게 표시했습니다.
+같은 질문을 이번에는 Google Flow로 생성한 실사풍 영상으로 만들었습니다. 다섯 번 생성해 120크레딧을 썼고, 그중 한 번은 김이 연기처럼 보여 다시 만든 것입니다.
 
 <p align="center">
   <a href="../examples/matcha-flow/script.md">대본</a> ·
@@ -157,7 +157,7 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 - **게시물마다 승인이 필요합니다.** 글, 미디어, 계정, 시간이 바뀌면 다시 묻습니다.
 - **패턴만 빌리고 내용은 베끼지 않습니다.** 문장, 영상, 얼굴, 목소리, 음악을 복사하지 않습니다.
 - **지어내지 않습니다.** 가짜 후기, 성과, 가격, 품절 임박 문구가 없습니다.
-- **AI로 만든 미디어에는** 플랫폼이 요구하면 라벨을 붙입니다.
+- **AI 라벨은 직접 붙입니다.** 플랫폼이 요구할 때 스킬이 설정 위치를 알려 줍니다.
 - **SNS를 대신 클릭하지 않습니다.** 계정이 제한될 수 있기 때문입니다. 직접 올리거나 공식 연결을 사용하세요.
 
 <a id="limits"></a>

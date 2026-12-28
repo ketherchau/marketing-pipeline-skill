@@ -12,7 +12,7 @@ W: dict[str, dict] = {
 "en": {
  "title": "Watch the films", "intro": "Example films for the {skill}, which takes a brand from its rules to finished posts. Press play for sound.", "skill": "Marketing Pipeline skill",
  "summary": "The words in English",
- "flow": ("Matcha, with realistic footage", "27 seconds, words in Traditional Chinese, no speech. The people and places are AI-generated, in Google Flow. Matcha is a dating skill for adults, 18 and over.", "See the prompts, cost and posts"),
+ "flow": ("Matcha, with realistic footage", "27 seconds, words in Traditional Chinese, no speech. Made with Google Flow. Matcha is a dating skill for adults, 18 and over.", "See the prompts, cost and posts"),
  "matcha": ("Matcha, animated", "21 seconds, words in Traditional Chinese, no speech. Matcha is a dating skill for adults, 18 and over.", "See the script, source and posts"),
  "first": ["This line was written by AI. Send it?", "AI finds you a date. Which step would you never hand over?"],
  "words": ["A: writing your intro. B: choosing someone. C: the first message. D: deciding whether to meet.", "I hesitate most over C. They think they are talking to you.", "Choose Co-pilot mode in Matcha: AI drafts, and it is sent only after your yes.", "D is always yours.", "Which is your line? Comment A, B, C or D."],
@@ -25,7 +25,7 @@ W: dict[str, dict] = {
 "zh-TW": {
  "title": "觀看短片", "intro": "{skill}的示範短片。這個技能帶品牌由訂立規則一直做到完成貼文。按播放可聽聲音。", "skill": "Marketing Pipeline 技能",
  "summary": "片中文字",
- "flow": ("Matcha 寫實版", "27 秒，繁體中文字幕，沒有旁白。人物及場景由 Google Flow 以 AI 生成。Matcha 是交友技能，限 18 歲以上。", "查看提示詞、成本和貼文"),
+ "flow": ("Matcha 寫實版", "27 秒，繁體中文字幕，沒有旁白。以 Google Flow 製作。Matcha 是交友技能，限 18 歲以上。", "查看提示詞、成本和貼文"),
  "matcha": ("Matcha 動畫版", "21 秒，繁體中文字幕，沒有旁白。Matcha 是交友技能，限 18 歲以上。", "查看腳本、原始檔和貼文"),
  "first": None, "words": None,
  "tea": ("你的綠茶燙壞了（英文版）", "15 秒，英文字幕，沒有旁白。Kettle &amp; Fog 是虛構的茶店，用來示範技能的完整流程。", "查看整個過程"),
@@ -37,7 +37,7 @@ W: dict[str, dict] = {
 "zh-CN": {
  "title": "观看短片", "intro": "{skill}的示范短片。这个技能带品牌从制定规则一直做到完成帖子。按播放可听声音。", "skill": "Marketing Pipeline 技能",
  "summary": "片中文字（简体中文）",
- "flow": ("Matcha 写实版", "27 秒，繁体中文字幕，没有旁白。人物和场景由 Google Flow 以 AI 生成。Matcha 是交友技能，限 18 岁以上。", "查看提示词、成本和帖子"),
+ "flow": ("Matcha 写实版", "27 秒，繁体中文字幕，没有旁白。用 Google Flow 制作。Matcha 是交友技能，限 18 岁以上。", "查看提示词、成本和帖子"),
  "matcha": ("Matcha 动画版", "21 秒，繁体中文字幕，没有旁白。Matcha 是交友技能，限 18 岁以上。", "查看脚本、源文件和帖子"),
  "first": ["这句是 AI 写的。要发送吗？", "AI 帮你找对象，哪一步你不会交给它？"],
  "words": ["A：写自我介绍。B：挑选对象。C：发第一句消息。D：决定见不见面。", "我最犹豫的是 C。对方以为在跟你说话。", "在 Matcha 选 Co-pilot 模式：AI 写草稿，你点头才发送。", "D 永远由你决定。", "你的底线是哪一个？留言 A、B、C 或 D。"],
@@ -50,7 +50,7 @@ W: dict[str, dict] = {
 "ja": {
  "title": "動画を見る", "intro": "{skill}で作った見本の動画です。ブランドのルール作りから投稿の完成までを進めるスキルです。再生すると音が出ます。", "skill": "Marketing Pipeline スキル",
  "summary": "画面の文字の日本語訳",
- "flow": ("Matcha、実写風", "27 秒。文字は繁体字中国語、ナレーションなし。人物と場所は Google Flow による AI 生成です。Matcha は 18 歳以上向けの出会いスキルです。", "プロンプト、費用、投稿を見る"),
+ "flow": ("Matcha、実写風", "27 秒。文字は繁体字中国語、ナレーションなし。Google Flow で制作。Matcha は 18 歳以上向けの出会いスキルです。", "プロンプト、費用、投稿を見る"),
  "matcha": ("Matcha、アニメーション", "21 秒。文字は繁体字中国語、ナレーションなし。Matcha は 18 歳以上向けの出会いスキルです。", "台本、ソース、投稿を見る"),
  "first": ["この一文は AI が書きました。送りますか？", "AI が相手を探すなら、絶対に任せないのはどの段階？"],
  "words": ["A：自己紹介を書く。B：相手を選ぶ。C：最初のメッセージを送る。D：会うかどうかを決める。", "いちばん迷うのは C。相手はあなたと話していると思っています。", "Matcha で Co-pilot モードを選ぶと、AI は下書きだけ。あなたが承認してから送られます。", "D を決めるのは、いつもあなた。", "あなたの線引きはどれ？A、B、C、D でコメントしてください。"],
@@ -63,7 +63,7 @@ W: dict[str, dict] = {
 "ko": {
  "title": "영상 보기", "intro": "{skill}로 만든 예시 영상입니다. 브랜드 규칙부터 완성된 게시물까지 이어 주는 스킬입니다. 재생하면 소리가 나옵니다.", "skill": "Marketing Pipeline 스킬",
  "summary": "화면 글자 한국어 번역",
- "flow": ("Matcha, 실사풍", "27초. 글자는 번체 중국어, 내레이션 없음. 인물과 장소는 Google Flow에서 AI로 생성했습니다. Matcha는 만 18세 이상을 위한 데이팅 스킬입니다.", "프롬프트, 비용, 게시물 보기"),
+ "flow": ("Matcha, 실사풍", "27초. 글자는 번체 중국어, 내레이션 없음. Google Flow로 제작했습니다. Matcha는 만 18세 이상을 위한 데이팅 스킬입니다.", "프롬프트, 비용, 게시물 보기"),
  "matcha": ("Matcha, 애니메이션", "21초. 글자는 번체 중국어, 내레이션 없음. Matcha는 만 18세 이상을 위한 데이팅 스킬입니다.", "대본, 소스, 게시물 보기"),
  "first": ["이 문장은 AI가 썼습니다. 보낼까요?", "AI가 상대를 찾아 준다면, 절대 맡기지 않을 단계는?"],
  "words": ["A: 자기소개 쓰기. B: 상대 고르기. C: 첫 메시지 보내기. D: 만날지 정하기.", "가장 망설여지는 것은 C입니다. 상대는 당신과 이야기한다고 생각합니다.", "Matcha에서 Co-pilot 모드를 고르면 AI는 초안만 쓰고, 당신이 승인해야 전송됩니다.", "D는 언제나 당신이 정합니다.", "당신의 선은 어디인가요? A, B, C, D로 댓글을 남겨 주세요."],
@@ -76,7 +76,7 @@ W: dict[str, dict] = {
 "es": {
  "title": "Mira los vídeos", "intro": "Vídeos de ejemplo de la {skill}, que lleva una marca desde sus reglas hasta las publicaciones terminadas. Dale a reproducir para oírlos.", "skill": "skill Marketing Pipeline",
  "summary": "El texto en español",
- "flow": ("Matcha, con imágenes realistas", "27 segundos, texto en chino tradicional, sin voz. Las personas y los lugares están generados con IA en Google Flow. Matcha es una skill de citas para mayores de 18.", "Ver los prompts, el coste y las publicaciones"),
+ "flow": ("Matcha, con imágenes realistas", "27 segundos, texto en chino tradicional, sin voz. Hecho con Google Flow. Matcha es una skill de citas para mayores de 18.", "Ver los prompts, el coste y las publicaciones"),
  "matcha": ("Matcha, animado", "21 segundos, texto en chino tradicional, sin voz. Matcha es una skill de citas para mayores de 18.", "Ver el guion, el código y las publicaciones"),
  "first": ["Esta frase la escribió la IA. ¿La envías?", "Si la IA te busca pareja, ¿qué paso no le dejarías nunca?"],
  "words": ["A: escribir tu presentación. B: elegir a la persona. C: enviar el primer mensaje. D: decidir si os veis.", "La que más dudas me da es la C. La otra persona cree que habla contigo.", "Elige el modo Co-pilot en Matcha: la IA escribe borradores y solo se envían con tu sí.", "La D siempre la decides tú.", "¿Cuál es tu límite? Comenta A, B, C o D."],
@@ -89,7 +89,7 @@ W: dict[str, dict] = {
 "fr": {
  "title": "Voir les films", "intro": "Des films d'exemple du {skill}, qui mène une marque de ses règles jusqu'aux posts terminés. Lancez la lecture pour avoir le son.", "skill": "skill Marketing Pipeline",
  "summary": "Le texte en français",
- "flow": ("Matcha, en images réalistes", "27 secondes, texte en chinois traditionnel, sans voix. Les personnes et les lieux sont générés par IA dans Google Flow. Matcha est un skill de rencontre réservé aux 18 ans et plus.", "Voir les prompts, le coût et les posts"),
+ "flow": ("Matcha, en images réalistes", "27 secondes, texte en chinois traditionnel, sans voix. Réalisé avec Google Flow. Matcha est un skill de rencontre réservé aux 18 ans et plus.", "Voir les prompts, le coût et les posts"),
  "matcha": ("Matcha, en animation", "21 secondes, texte en chinois traditionnel, sans voix. Matcha est un skill de rencontre réservé aux 18 ans et plus.", "Voir le script, la source et les posts"),
  "first": ["Cette phrase a été écrite par l'IA. L'envoyer ?", "Si l'IA vous cherche quelqu'un, quelle étape ne lui confieriez-vous jamais ?"],
  "words": ["A : écrire votre présentation. B : choisir la personne. C : envoyer le premier message. D : décider de se voir ou non.", "C'est C qui me fait le plus hésiter. L'autre croit parler avec vous.", "Choisissez le mode Co-pilot dans Matcha : l'IA rédige un brouillon, envoyé seulement avec votre accord.", "D, c'est toujours vous qui décidez.", "Où est votre limite ? Commentez A, B, C ou D."],
@@ -102,7 +102,7 @@ W: dict[str, dict] = {
 "de": {
  "title": "Filme ansehen", "intro": "Beispielfilme zum {skill}, der eine Marke von ihren Regeln bis zu fertigen Beiträgen bringt. Zum Hören auf Abspielen drücken.", "skill": "Marketing-Pipeline-Skill",
  "summary": "Der Text auf Deutsch",
- "flow": ("Matcha, mit realistischen Aufnahmen", "27 Sekunden, Text in traditionellem Chinesisch, ohne Sprecher. Menschen und Orte sind in Google Flow KI-generiert. Matcha ist ein Dating-Skill ab 18.", "Prompts, Kosten und Beiträge ansehen"),
+ "flow": ("Matcha, mit realistischen Aufnahmen", "27 Sekunden, Text in traditionellem Chinesisch, ohne Sprecher. Erstellt mit Google Flow. Matcha ist ein Dating-Skill ab 18.", "Prompts, Kosten und Beiträge ansehen"),
  "matcha": ("Matcha, animiert", "21 Sekunden, Text in traditionellem Chinesisch, ohne Sprecher. Matcha ist ein Dating-Skill ab 18.", "Skript, Quelle und Beiträge ansehen"),
  "first": ["Diesen Satz hat KI geschrieben. Abschicken?", "Wenn KI dir ein Date sucht, welchen Schritt gibst du nie ab?"],
  "words": ["A: deine Vorstellung schreiben. B: die Person aussuchen. C: die erste Nachricht senden. D: entscheiden, ob ihr euch trefft.", "Bei C zögere ich am meisten. Die andere Person glaubt, mit dir zu sprechen.", "Wähle in Matcha den Co-pilot-Modus: KI schreibt Entwürfe, gesendet wird erst nach deinem Ja.", "D entscheidest immer du.", "Wo ist deine Grenze? Kommentiere A, B, C oder D."],
@@ -115,7 +115,7 @@ W: dict[str, dict] = {
 "pt-BR": {
  "title": "Assista aos vídeos", "intro": "Vídeos de exemplo da {skill}, que leva uma marca das regras até os posts prontos. Aperte play para ouvir o som.", "skill": "skill Marketing Pipeline",
  "summary": "O texto em português",
- "flow": ("Matcha, com imagens realistas", "27 segundos, texto em chinês tradicional, sem narração. As pessoas e os lugares são gerados por IA no Google Flow. Matcha é uma skill de namoro para maiores de 18.", "Ver os prompts, o custo e os posts"),
+ "flow": ("Matcha, com imagens realistas", "27 segundos, texto em chinês tradicional, sem narração. Feito com o Google Flow. Matcha é uma skill de namoro para maiores de 18.", "Ver os prompts, o custo e os posts"),
  "matcha": ("Matcha, em animação", "21 segundos, texto em chinês tradicional, sem narração. Matcha é uma skill de namoro para maiores de 18.", "Ver o roteiro, o código e os posts"),
  "first": ["Esta frase foi escrita por IA. Enviar?", "Se a IA procurar alguém para você, qual etapa você nunca entregaria a ela?"],
  "words": ["A: escrever sua apresentação. B: escolher a pessoa. C: mandar a primeira mensagem. D: decidir se vão se encontrar.", "A que mais me faz hesitar é a C. A outra pessoa acha que está falando com você.", "Escolha o modo Co-pilot no Matcha: a IA escreve rascunhos e só envia depois do seu sim.", "A D é sempre decisão sua.", "Qual é o seu limite? Comente A, B, C ou D."],
@@ -128,7 +128,7 @@ W: dict[str, dict] = {
 "vi": {
  "title": "Xem video", "intro": "Các video ví dụ của {skill}, giúp thương hiệu đi từ quy tắc đến bài đăng hoàn chỉnh. Nhấn phát để nghe tiếng.", "skill": "skill Marketing Pipeline",
  "summary": "Phần chữ bằng tiếng Việt",
- "flow": ("Matcha, hình ảnh như thật", "27 giây, chữ tiếng Trung phồn thể, không có lời thoại. Người và bối cảnh do AI tạo trong Google Flow. Matcha là skill hẹn hò dành cho người từ 18 tuổi.", "Xem prompt, chi phí và bài đăng"),
+ "flow": ("Matcha, hình ảnh như thật", "27 giây, chữ tiếng Trung phồn thể, không có lời thoại. Làm bằng Google Flow. Matcha là skill hẹn hò dành cho người từ 18 tuổi.", "Xem prompt, chi phí và bài đăng"),
  "matcha": ("Matcha, bản hoạt hình", "21 giây, chữ tiếng Trung phồn thể, không có lời thoại. Matcha là skill hẹn hò dành cho người từ 18 tuổi.", "Xem kịch bản, mã nguồn và bài đăng"),
  "first": ["Câu này do AI viết. Gửi không?", "Nếu AI tìm người yêu cho bạn, bước nào bạn sẽ không bao giờ giao cho nó?"],
  "words": ["A: viết lời giới thiệu. B: chọn người. C: gửi tin nhắn đầu tiên. D: quyết định có gặp nhau không.", "Tôi do dự nhất ở C. Người kia tưởng đang nói chuyện với bạn.", "Chọn chế độ Co-pilot trong Matcha: AI viết nháp, bạn đồng ý thì mới gửi.", "D luôn do bạn quyết định.", "Giới hạn của bạn là bước nào? Hãy bình luận A, B, C hoặc D."],

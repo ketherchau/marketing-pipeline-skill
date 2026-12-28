@@ -123,7 +123,7 @@ Và một sản phẩm thật: [Matcha](https://github.com/ketherchau/matcha-ski
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" width="300"></a></p>
 <p align="center"><sub>Bằng tiếng Trung phồn thể: "Nếu AI tìm người yêu cho bạn, bước nào bạn sẽ không bao giờ giao cho nó?" Nhấn để xem có âm thanh.</sub></p>
 
-Vẫn câu hỏi đó, lần này với hình ảnh như thật từ Google Flow. Cần năm clip và 120 tín dụng, trong đó một clip phải làm lại vì hơi nước trông như khói. Người và bối cảnh đều do AI tạo, và video có ghi rõ điều đó.
+Vẫn câu hỏi đó, lần này với hình ảnh như thật từ Google Flow. Cần năm clip và 120 tín dụng, trong đó một clip phải làm lại vì hơi nước trông như khói.
 
 <p align="center">
   <a href="../examples/matcha-flow/script.md">Kịch bản</a> ·
@@ -157,7 +157,7 @@ Các bài ngắn cho biết nên nói gì và nhận được gì:
 - **Mỗi bài cần một lần đồng ý riêng.** Nếu nội dung, hình ảnh, tài khoản hoặc giờ đăng thay đổi, trợ lý sẽ hỏi lại.
 - **Chỉ mượn công thức, không lấy nội dung.** Không sao chép câu chữ, cảnh quay, khuôn mặt, giọng nói hay nhạc.
 - **Không bịa đặt.** Không có đánh giá, kết quả, giá cả hay khan hiếm giả.
-- **Nội dung làm bằng AI được gắn nhãn** khi nền tảng yêu cầu.
+- **Bạn tự gắn nhãn AI.** Skill sẽ nhắc khi nền tảng yêu cầu và chỉ chỗ bật.
 - **Không tự nhấp chuột trên mạng xã hội thay bạn.** Tài khoản có thể bị hạn chế vì việc đó. Bạn tự đăng hoặc dùng kết nối chính thức.
 
 <a id="limits"></a>
