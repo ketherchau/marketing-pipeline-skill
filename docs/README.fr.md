@@ -1,0 +1,159 @@
+<p align="center"><img src="banner.jpg" alt="Marketing Pipeline : un ruban rose fait passer une idée par les règles de marque, la recherche, le script, la vidéo, les posts, le tampon de validation et les résultats, puis revient au début" width="860"></p>
+
+<h1 align="center">Marketing Pipeline</h1>
+
+<p align="center">
+  <a href="../README.md">English</a> ·
+  <a href="README.zh-TW.md">繁體中文</a> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.es.md">Español</a> ·
+  <b>Français</b> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.pt-BR.md">Português (Brasil)</a> ·
+  <a href="README.vi.md">Tiếng Việt</a>
+</p>
+
+<p align="center"><b>Une idée entre. Une semaine de posts en sort. Rien n'est publié sans votre accord.</b></p>
+
+<p align="center">Un skill qui apprend à votre assistant IA à gérer votre marketing du début à la fin : règles de marque, recherche, scripts, vidéo, posts, publication et leçons à tirer des résultats.</p>
+
+<p align="center">
+  <a href="#quick-start">Démarrage rapide</a> ·
+  <a href="#see-it-work">Voir le résultat</a> ·
+  <a href="tutorials.md">Tutoriels</a> ·
+  <a href="../skills/marketing-pipeline/SKILL.md">Le skill</a> ·
+  <a href="#limits">Limites</a>
+</p>
+
+<p align="center"><a href="hero.mp4"><img src="hero.gif" alt="Petit film : la demande de transformer une dégustation de thé en une semaine de posts traverse les sept étapes et reçoit le tampon de validation" width="720"></a></p>
+
+## Pourquoi l'utiliser ?
+
+Demandez un post à votre assistant, vous en obtenez un. Le lendemain, il a oublié vos couleurs, votre ton et ce qui avait marché.
+
+- **Il se souvient de votre marque.** Un seul fichier contient votre style, votre ton et les affirmations approuvées, et chaque étape le respecte.
+- **Il part de faits.** Il cherche les posts qui dépassent les vues habituelles de leur propre compte, pas seulement les gros comptes.
+- **Il vérifie son travail.** De petits scripts mesurent la longueur des textes, la durée des vidéos et le son, sans deviner.
+- **Vous pouvez arrêter puis reprendre.** Chaque étape laisse un fichier, et n'importe quelle conversation peut continuer.
+
+## Sept étapes
+
+| Étape | Ce que vous obtenez |
+| --- | --- |
+| 1. **Marque** | Vos règles dans un fichier, `design.md` |
+| 2. **Recherche** | Les posts qui dépassent leur niveau habituel, et pourquoi |
+| 3. **Script** | Jusqu'à trois scripts dans votre ton, avec une liste de plans |
+| 4. **Vidéo** | Vos images montées, ou une vidéo créée, puis vérifiée |
+| 5. **Posts** | Un contenu long transformé en une semaine de posts |
+| 6. **Publication** | Un post prêt, qui attend votre accord |
+| 7. **Mesure** | Vos résultats face à votre niveau habituel, gardés pour la suite |
+
+Commencez à l'étape de votre choix. Vous avez déjà une vidéo ? Passez directement aux posts.
+
+<a id="quick-start"></a>
+## Démarrage rapide
+
+| Méthode | Idéal pour | Comment commencer |
+| --- | --- | --- |
+| **Agents de code et de terminal** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
+| **Meta Muse** | Un Space marketing sur votre téléphone (nouveau, pas encore testé dans Muse) | [Suivre le tutoriel Muse](tutorials.md#muse) |
+| **Applications qui acceptent un fichier de skill** | Utilisez le dossier `skills/marketing-pipeline` qu'il contient | [Télécharger le zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
+| **À la main** | Copiez ou liez `skills/marketing-pipeline` dans votre dossier de skills | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
+
+Le skill est gratuit, sans serveur, sans compte et sans suivi. **Ne collez jamais de mot de passe ni de clé dans une conversation.**
+
+### Commencer pas à pas
+
+1. **Installez le skill** avec l'une des méthodes ci-dessus.
+2. **Définissez votre marque :** « Lis mon site et écris mon design.md. »
+3. **Trouvez une idée :** « Cherche ce qui marche sur le café à la maison et propose-moi trois scripts. »
+4. **Créez :** « Monte les clips de raw/ en un Reel de 45 secondes. »
+5. **Déclinez :** « Transforme ça en une semaine de posts. »
+6. **Validez :** regardez le texte, le média, le compte et l'heure, puis dites oui.
+7. **Apprenez :** « Voici les chiffres de la semaine dernière. Et maintenant ? »
+
+Ou collez ceci en une fois :
+
+```text
+Mets en place mon marketing avec le skill marketing-pipeline (https://github.com/ketherchau/marketing-pipeline-skill). Ma marque est [nom et site]. Écris d'abord mon design.md et montre-le-moi, puis propose trois idées pour cette semaine. Avance étape par étape et ne publie rien sans mon accord.
+```
+
+## Parlez simplement à votre assistant
+
+| Vous dites | Votre assistant |
+| --- | --- |
+| « Transforme ce podcast en une semaine de posts » | Choisit les moments forts et les réécrit pour chaque plateforme |
+| « Pourquoi ce post a-t-il marché ? » | Le compare au niveau habituel du compte et explique le schéma |
+| « Écris un post pour “comment infuser du thé vert” » | Suit vos règles et vos meilleurs anciens posts |
+| « Cette vidéo est-elle prête ? » | Vérifie la durée et le son, et regarde huit images réunies en une |
+| « Prépare le post de mardi » | Montre exactement ce qui sera publié, puis attend |
+| « Que devrais-je arrêter ? » | Lit vos résultats et propose un changement |
+
+<a id="see-it-work"></a>
+## Voir le résultat
+
+« Kettle & Fog » est une boutique de thé fictive. Les chiffres sont des exemples.
+
+<p align="center"><img src="images/approval.png" alt="Une conversation : l'assistant montre un post terminé avec son compte, son heure et son étiquette IA, et attend un oui" width="620"></p>
+<p align="center"><sub>Avant toute publication, vous voyez exactement quoi, où et quand. (Illustration)</sub></p>
+
+<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="Huit images d'une courte vidéo sur le thé vert réunies en une" width="620"></a></p>
+<p align="center"><sub>Un vrai résultat : la vérification réunit huit images en une seule. Sélectionnez-la pour ouvrir l'exemple de 11 secondes.</sub></p>
+
+<p align="center"><img src="images/space.png" alt="Deux écrans de téléphone : la liste de la semaine et un post avec son texte, sa longueur et ses boutons" width="620"></p>
+<p align="center"><sub>Le Space que le skill demande à Meta Muse de créer. (Esquisse ; le vôtre sera différent)</sub></p>
+
+## Tutoriels
+
+De courts guides (en anglais) : quoi dire et ce que vous obtenez.
+
+1. [Définir votre marque](tutorials.md#brand)
+2. [Transformer un succès en votre propre script](tutorials.md#research)
+3. [Transformer un long enregistrement en une semaine de posts](tutorials.md#week)
+4. [Créer une courte vidéo et la vérifier](tutorials.md#video)
+5. [Publier, puis en tirer des leçons](tutorials.md#publish)
+6. [L'utiliser dans Meta Muse](tutorials.md#muse)
+
+## Vous gardez la main
+
+- **Chaque post demande son propre accord.** Si le texte, le média, le compte ou l'heure change, la question est reposée.
+- **Il emprunte des schémas, jamais du contenu.** Aucune phrase, image, visage, voix ou musique copiés.
+- **Rien n'est inventé.** Ni avis, ni résultats, ni prix, ni fausse rareté.
+- **Les médias créés par IA sont étiquetés** quand la plateforme le demande.
+- **Il ne clique pas à votre place sur les réseaux.** Des comptes sont restreints pour cela. Vous publiez à la main ou par une connexion officielle.
+
+<a id="limits"></a>
+## Limites
+
+- **Il ne peut pas promettre de portée.** Il compare vos résultats à votre propre niveau habituel, rien de plus.
+- **Votre assistant n'entend pas.** Écoutez chaque vidéo une fois avant de la publier.
+- **La vérification vidéo a besoin de `ffmpeg`.** Elle trouve les défauts techniques, pas les vidéos ennuyeuses.
+- **Les règles des plateformes changent.** Les limites du skill ont été relevées en décembre 2026.
+- **Votre fournisseur d'IA voit votre conversation** avec l'assistant.
+- **Le guide Muse n'a pas encore été testé dans Muse.**
+
+## Les sources
+
+Elles ont inspiré ce skill. Aucun code ni texte n'en a été copié.
+
+- [Aaron Chew, Ai Made Simple](https://www.facebook.com/reel/2817508855312720): le court reel qui a inspiré les étapes de création
+- [NVIDIA nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill): un seul tableau de plans, et la vérification des images en une seule
+- [Nano Code2Video, YouTube](https://youtu.be/xcmsp6PqqwI): vidéo de présentation de films réalisés avec du code
+- [Oil, My Pure AI Video Workflow](https://book.oiloil.org/en/blog/ai-video-automation-framework): la voix avant l'image, et pourquoi le sujet compte plus que la finition
+
+Encore mieux avec ces outils. Tous sont facultatifs ; certains demandent un compte ou sont payants :
+
+- [HyperFrames](https://github.com/heygen-com/hyperframes): vidéos créées avec du code
+- [video-use](https://github.com/browser-use/video-use): montage de personnes face caméra
+- [Klint](https://tryklint.ai): posts qui dépassent leur niveau habituel
+- [Vitapia](https://www.vitapia.app): test de posts sur un public hongkongais simulé
+
+## Licence
+
+[MIT](../LICENSE)
+
+---
+
+<p align="center"><sub>La bannière, le film et les images ont été dessinés en HTML. <a href="src">Voir la source</a>.</sub></p>

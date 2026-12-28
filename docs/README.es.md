@@ -1,0 +1,159 @@
+<p align="center"><img src="banner.jpg" alt="Marketing Pipeline: una cinta rosa lleva una idea por las reglas de marca, la investigación, el guion, el vídeo, las publicaciones, el sello de aprobación y los resultados, y vuelve al inicio" width="860"></p>
+
+<h1 align="center">Marketing Pipeline</h1>
+
+<p align="center">
+  <a href="../README.md">English</a> ·
+  <a href="README.zh-TW.md">繁體中文</a> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <b>Español</b> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.pt-BR.md">Português (Brasil)</a> ·
+  <a href="README.vi.md">Tiếng Việt</a>
+</p>
+
+<p align="center"><b>Entra una idea. Sale una semana de publicaciones. Nada se publica sin tu sí.</b></p>
+
+<p align="center">Una skill que enseña a tu asistente de IA a llevar tu marketing de principio a fin: reglas de marca, investigación, guiones, vídeo, publicaciones y aprendizaje a partir de los resultados.</p>
+
+<p align="center">
+  <a href="#quick-start">Inicio rápido</a> ·
+  <a href="#see-it-work">Míralo en acción</a> ·
+  <a href="tutorials.md">Tutoriales</a> ·
+  <a href="../skills/marketing-pipeline/SKILL.md">La skill</a> ·
+  <a href="#limits">Límites reales</a>
+</p>
+
+<p align="center"><a href="hero.mp4"><img src="hero.gif" alt="Vídeo corto: la petición de convertir una cata de té en una semana de publicaciones recorre las siete etapas y recibe el sello de aprobación" width="720"></a></p>
+
+## ¿Por qué usarla?
+
+Pides una publicación a tu asistente y te da una. Mañana habrá olvidado tus colores, tu voz y lo que funcionó la última vez.
+
+- **Recuerda tu marca.** Un solo archivo guarda tu estilo, tu voz y las afirmaciones aprobadas, y todas las etapas lo siguen.
+- **Parte de pruebas.** Busca publicaciones que superan las visitas habituales de su propia cuenta, no solo cuentas grandes.
+- **Revisa su trabajo.** Pequeños scripts miden la longitud de los textos, la duración del vídeo y el sonido, sin adivinar.
+- **Puedes parar y volver.** Cada etapa deja un archivo, así que cualquier chat posterior puede continuar.
+
+## Siete etapas
+
+| Etapa | Qué obtienes |
+| --- | --- |
+| 1. **Marca** | Tus reglas en un archivo, `design.md` |
+| 2. **Investigación** | Publicaciones que superan lo habitual, y por qué |
+| 3. **Guion** | Hasta tres guiones con tu voz y una lista de planos |
+| 4. **Vídeo** | Tu material editado, o un vídeo nuevo, y revisado |
+| 5. **Publicaciones** | Un contenido largo convertido en una semana de publicaciones |
+| 6. **Publicar** | Todo listo, a la espera de tu sí |
+| 7. **Medir** | Resultados frente a lo habitual en tu cuenta, guardados para la próxima vez |
+
+Empieza en cualquier etapa. Si ya tienes un vídeo, ve directamente a las publicaciones.
+
+<a id="quick-start"></a>
+## Inicio rápido
+
+| Opción | Ideal para | Cómo empezar |
+| --- | --- | --- |
+| **Agentes de programación y terminal** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
+| **Meta Muse** | Un Space de marketing en tu móvil (nuevo, aún sin probar en Muse) | [Sigue el tutorial de Muse](tutorials.md#muse) |
+| **Apps que aceptan un archivo de skill** | Usa la carpeta `skills/marketing-pipeline` que hay dentro | [Descarga el zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
+| **A mano** | Copia o enlaza `skills/marketing-pipeline` en tu carpeta de skills | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
+
+La skill es gratuita y no tiene servidor, cuenta ni seguimiento. **Nunca pegues una contraseña o clave en un chat.**
+
+### Empieza paso a paso
+
+1. **Instala la skill** con una de las opciones de arriba.
+2. **Define tu marca:** «Lee mi web y escribe mi design.md».
+3. **Busca una idea:** «Encuentra qué funciona en café en casa y dame tres guiones».
+4. **Créala:** «Edita los clips de raw/ en un Reel de 45 segundos».
+5. **Aprovéchala:** «Convierte esto en una semana de publicaciones».
+6. **Apruébala:** mira el texto, el archivo, la cuenta y la hora, y di que sí.
+7. **Aprende:** «Estos son los datos de la semana pasada. ¿Qué hacemos ahora?».
+
+O pega esto una sola vez:
+
+```text
+Configura mi marketing con la skill marketing-pipeline (https://github.com/ketherchau/marketing-pipeline-skill). Mi marca es [nombre y web]. Primero escribe mi design.md y enséñamelo; después propón tres ideas para esta semana. Ve paso a paso y no publiques nada sin mi sí.
+```
+
+## Solo habla con tu asistente
+
+| Tú dices | Tu asistente |
+| --- | --- |
+| «Convierte este pódcast en una semana de publicaciones» | Elige los mejores momentos y los reescribe para cada plataforma |
+| «¿Por qué funcionó esta publicación?» | La compara con lo habitual de esa cuenta y explica el patrón |
+| «Escribe algo para “cómo preparar té verde”» | Usa tus reglas y tus mejores publicaciones |
+| «¿Está listo este vídeo?» | Revisa la duración y el sonido, y mira ocho fotogramas en una imagen |
+| «Prepara la publicación del martes» | Muestra exactamente lo que saldrá y espera |
+| «¿Qué debería dejar de hacer?» | Lee tus resultados y propone un cambio |
+
+<a id="see-it-work"></a>
+## Míralo en acción
+
+«Kettle & Fog» es una tienda de té inventada. Las cifras son de ejemplo.
+
+<p align="center"><img src="images/approval.png" alt="Un chat: el asistente muestra una publicación terminada con su cuenta, hora y etiqueta de IA, y espera un sí" width="620"></p>
+<p align="center"><sub>Antes de publicar ves exactamente qué, dónde y cuándo. (Ilustración)</sub></p>
+
+<p align="center"><a href="example-video.mp4"><img src="images/video-check.jpg" alt="Ocho fotogramas de un vídeo corto sobre té verde en una imagen" width="620"></a></p>
+<p align="center"><sub>Un resultado real: la revisión reúne ocho fotogramas en una imagen. Selecciónala para abrir el ejemplo de 11 segundos.</sub></p>
+
+<p align="center"><img src="images/space.png" alt="Dos pantallas de móvil: la lista de la semana y una publicación con su texto, longitud y botones" width="620"></p>
+<p align="center"><sub>El Space que la skill pide crear a Meta Muse. (Boceto; el tuyo será distinto)</sub></p>
+
+## Tutoriales
+
+Guías cortas (en inglés) con lo que debes decir y lo que obtienes:
+
+1. [Define tu marca](tutorials.md#brand)
+2. [Convierte un éxito en tu propio guion](tutorials.md#research)
+3. [Convierte una grabación larga en una semana de publicaciones](tutorials.md#week)
+4. [Crea un vídeo corto y revísalo](tutorials.md#video)
+5. [Publica y aprende del resultado](tutorials.md#publish)
+6. [Úsala en Meta Muse](tutorials.md#muse)
+
+## Tú mandas
+
+- **Cada publicación necesita su propio sí.** Si cambia el texto, el archivo, la cuenta o la hora, te vuelve a preguntar.
+- **Toma patrones, nunca contenido.** No copia frases, imágenes, caras, voces ni música.
+- **No inventa nada.** Ni reseñas, ni resultados, ni precios, ni falsa escasez.
+- **El contenido hecho con IA se etiqueta** cuando la plataforma lo pide.
+- **No hace clics por ti en las redes.** Las cuentas pueden quedar restringidas por eso. Publicas a mano o con una conexión oficial.
+
+<a id="limits"></a>
+## Límites reales
+
+- **No puede prometer alcance.** Solo compara tus resultados con lo habitual en tu cuenta.
+- **Tu asistente no oye.** Escucha cada vídeo una vez antes de publicarlo.
+- **La revisión de vídeo necesita `ffmpeg`.** Detecta fallos técnicos, no vídeos aburridos.
+- **Las reglas de las plataformas cambian.** Los límites de la skill se consultaron en diciembre de 2026.
+- **Tu proveedor de IA ve tu chat** con el asistente.
+- **La guía de Muse aún no se ha probado dentro de Muse.**
+
+## Aprende de las fuentes
+
+Dieron forma a esta skill. No se copió código ni texto.
+
+- [Aaron Chew, Ai Made Simple](https://www.facebook.com/reel/2817508855312720): el reel que inspiró las etapas de creación
+- [NVIDIA nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill): una sola tabla de planos y revisión de fotogramas en una imagen
+- [Nano Code2Video, YouTube](https://youtu.be/xcmsp6PqqwI): vídeo de presentación de películas hechas con código
+- [Oil, My Pure AI Video Workflow](https://book.oiloil.org/en/blog/ai-video-automation-framework): la voz antes que la imagen, y por qué el tema importa más que el acabado
+
+Funciona mejor con estas herramientas. Todas son opcionales, y algunas requieren cuenta o son de pago:
+
+- [HyperFrames](https://github.com/heygen-com/hyperframes): vídeos hechos con código
+- [video-use](https://github.com/browser-use/video-use): edición de personas hablando a cámara
+- [Klint](https://tryklint.ai): publicaciones que superan lo habitual
+- [Vitapia](https://www.vitapia.app): prueba publicaciones con un público simulado de Hong Kong
+
+## Licencia
+
+[MIT](../LICENSE)
+
+---
+
+<p align="center"><sub>El banner, el vídeo y las imágenes se dibujaron en HTML. <a href="src">Ver el código</a>.</sub></p>

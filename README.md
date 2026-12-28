@@ -1,79 +1,159 @@
-# Marketing Pipeline
+<p align="center"><img src="docs/banner.jpg" alt="Marketing Pipeline: a pink ribbon carries one idea past brand rules, research, a script, a video, posts, an approval stamp and results, then loops back" width="860"></p>
 
-**One skill, from brand rules to published posts, and back round with what you learned.**
+<h1 align="center">Marketing Pipeline</h1>
 
-An agent skill for Claude Code, Codex, Cursor, Meta Muse and other assistants that read `SKILL.md`. It holds instructions and two small Python scripts. It has no server, account or tracking of its own.
+<p align="center">
+  <b>English</b> ·
+  <a href="docs/README.zh-TW.md">繁體中文</a> ·
+  <a href="docs/README.zh-CN.md">简体中文</a> ·
+  <a href="docs/README.ja.md">日本語</a> ·
+  <a href="docs/README.ko.md">한국어</a> ·
+  <a href="docs/README.es.md">Español</a> ·
+  <a href="docs/README.fr.md">Français</a> ·
+  <a href="docs/README.de.md">Deutsch</a> ·
+  <a href="docs/README.pt-BR.md">Português (Brasil)</a> ·
+  <a href="docs/README.vi.md">Tiếng Việt</a>
+</p>
+
+<p align="center"><b>One idea in. A week of posts out. Nothing published without your yes.</b></p>
+
+<p align="center">A skill that teaches your AI assistant to run your marketing from start to finish: brand rules, research, scripts, video, posts, publishing and learning from the results.</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#see-it-work">See it work</a> ·
+  <a href="docs/tutorials.md">Tutorials</a> ·
+  <a href="skills/marketing-pipeline/SKILL.md">The skill</a> ·
+  <a href="#limits">Honest limits</a>
+</p>
+
+<p align="center"><a href="docs/hero.mp4"><img src="docs/hero.gif" alt="Short film: a request to turn a tea tasting into a week of posts travels through the seven stages and is stamped OK to post" width="720"></a></p>
+
+## Why use it?
+
+Ask an assistant for a post and you get a post. Ask again tomorrow and it has forgotten your colours, your voice and what worked last time.
+
+- **It remembers your brand.** One file holds your look, voice and approved claims, and every step follows it.
+- **It starts from evidence.** It looks for posts that beat their own account's usual views, not just big accounts.
+- **It checks its work.** Small scripts measure post length, video length and sound instead of guessing.
+- **You can stop and come back.** Each stage leaves a file, so any later chat can carry on.
+
+## Seven stages
 
 | Stage | You get |
-|---|---|
-| 1. Brand | `design.md`: colours, type, voice and approved claims that every later step follows |
-| 2. Research | Posts that beat their own account's usual views, and why |
-| 3. Script | Up to three scripts in your voice, with a shot list |
-| 4. Video | Your footage edited, or a clip generated, then checked frame by frame |
-| 5. Posts | One keyword per post, and one long video turned into a week of content |
-| 6. Publish | A ready-to-post packet. Nothing goes out without your yes |
-| 7. Measure | Results against your own median, saved to a playbook for the next round |
+| --- | --- |
+| 1. **Brand** | Your rules in one file, `design.md` |
+| 2. **Research** | Posts that beat their own usual, and why |
+| 3. **Script** | Up to three scripts in your voice, with a shot list |
+| 4. **Video** | Your footage edited, or a video made, then checked |
+| 5. **Posts** | One long piece turned into a week of posts |
+| 6. **Publish** | A ready-to-post packet that waits for your yes |
+| 7. **Measure** | Results against your own usual, saved for next time |
 
-## Install
+Start at any stage. If you already have a video, go straight to posts.
 
-Clone it, then copy or link `skills/marketing-pipeline` into your assistant's skills folder:
+<a id="quick-start"></a>
+## Quick start
 
-```bash
-git clone https://github.com/ketherchau/marketing-pipeline-skill.git
-cd marketing-pipeline-skill
-ln -s "$PWD/skills/marketing-pipeline" ~/.claude/skills/marketing-pipeline
+| Setup | Best for | How to start |
+| --- | --- | --- |
+| **Coding and terminal agents** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
+| **Meta Muse** | A marketing Space on your phone (new, not yet tested in Muse) | [Follow the Muse tutorial](docs/tutorials.md#muse) |
+| **Apps that accept a skill file** | Use the `skills/marketing-pipeline` folder inside | [Download the zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
+| **By hand** | Copy or link `skills/marketing-pipeline` into your skills folder | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
+
+The skill is free and has no server, account or tracking. **Never paste a password or key into a chat.**
+
+### Get started, step by step
+
+1. **Install the skill** with one of the ways above.
+2. **Set up your brand:** "Read my site and write my design.md."
+3. **Find an idea:** "Find what's working in home coffee and give me three scripts."
+4. **Make it:** "Edit the clips in raw/ into a 45-second Reel."
+5. **Spread it:** "Turn this into a week of posts."
+6. **Approve it:** look at the text, media, account and time, then say yes.
+7. **Learn from it:** "Here are last week's numbers. What next?"
+
+Or paste this once:
+
+```text
+Set up my marketing with the marketing-pipeline skill (https://github.com/ketherchau/marketing-pipeline-skill). My brand is [name and website]. Write my design.md first and show it to me, then suggest three ideas for this week. Go one step at a time, and don't publish anything without my yes.
 ```
 
-### Meta Muse
+## Just talk to your assistant
 
-Muse has no install button for skills, so you hand it over in chat:
+| You say | Your assistant does |
+| --- | --- |
+| "Turn this podcast into a week of posts" | Picks the strong moments and rewrites each one for its platform |
+| "Why did this post do well?" | Compares it with that account's usual and explains the pattern |
+| "Write a post for 'how to brew green tea'" | Uses your rules and your best past posts |
+| "Is this video ready?" | Checks length and sound, and looks at eight frames in one picture |
+| "Get Tuesday's post ready" | Shows exactly what will go out, then waits |
+| "What should I stop doing?" | Reads your results and suggests one change |
 
-1. Make a zip, from the cloned folder:
+<a id="see-it-work"></a>
+## See it work
 
-   ```bash
-   (cd skills && zip -r ../marketing-pipeline.zip marketing-pipeline -x '*/__pycache__/*' '*/.DS_Store')
-   ```
+"Kettle & Fog" is a made-up tea shop. The numbers are samples.
 
-2. Attach `marketing-pipeline.zip` to a Muse chat and send:
+<p align="center"><img src="docs/images/approval.png" alt="A chat: the assistant shows a finished post with its account, time and AI label, and waits for a yes" width="620"></p>
+<p align="center"><sub>Before anything goes out, you see exactly what, where and when. (Illustration)</sub></p>
 
-   > Unpack this and read SKILL.md and references/muse.md. Save the whole folder as a workspace skill called marketing-pipeline. Then set it up for my brand, [name and website], and build the marketing Space it describes. Don't publish anything.
+<p align="center"><a href="docs/example-video.mp4"><img src="docs/images/video-check.jpg" alt="Eight frames of a short green tea video in one picture" width="620"></a></p>
+<p align="center"><sub>A real result: the skill's video check puts eight frames in one picture. Select it to open the 11-second example.</sub></p>
 
-3. Open the Space, add an idea, close it and open it again to check that it saved.
+<p align="center"><img src="docs/images/space.png" alt="Two phone screens: a list for the week, and one post with its text, length and buttons" width="620"></p>
+<p align="center"><sub>The Space that the skill asks Meta Muse to build. (Design sketch; yours will look different)</sub></p>
 
-After that, say "use my marketing-pipeline skill" in any chat. Muse asks for approval before each post. Details: [references/muse.md](skills/marketing-pipeline/references/muse.md).
+## Tutorials
 
-## Just ask
+Short walkthroughs, with what to say and what you get:
 
-| You say | It does |
-|---|---|
-| "Read my site and write my design.md" | Stage 1 |
-| "Find what's working in home coffee and give me three scripts" | Stages 2 and 3 |
-| "Edit the clips in raw/ into a 45 second Reel" | Stage 4 |
-| "Turn this podcast into a week of posts" | Stage 5 |
-| "Here are last week's numbers. What next?" | Stage 7 |
+1. [Set up your brand](docs/tutorials.md#brand)
+2. [Turn a hit into your own script](docs/tutorials.md#research)
+3. [Turn one long recording into a week of posts](docs/tutorials.md#week)
+4. [Make a short video and check it](docs/tutorials.md#video)
+5. [Publish, then learn from it](docs/tutorials.md#publish)
+6. [Run it in Meta Muse](docs/tutorials.md#muse)
 
-You can enter at any stage.
+## You stay in charge
 
-## Works better with
+- **Every post needs its own yes.** If the text, media, account or time changes, you are asked again.
+- **It borrows patterns, never content.** No copied sentences, footage, faces, voices or music.
+- **Nothing is made up.** No invented reviews, results, prices or scarcity.
+- **AI media gets labelled** where the platform asks for it.
+- **No clicking through social sites for you.** Accounts get restricted for that. You post by hand or through an official connection.
 
-All optional; the skill has a fallback for each: [Klint](https://tryklint.ai) (outlier research), [video-use](https://github.com/browser-use/video-use) (editing), [HyperFrames](https://github.com/heygen-com/hyperframes) (motion graphics and captions), [Vitapia](https://www.vitapia.app) (audience tests and posting times). Some of these cost money or need their own account.
+<a id="limits"></a>
+## Honest limits
 
-## Limits
+- **It cannot promise reach.** It compares your results with your own usual, nothing more.
+- **Your assistant cannot hear.** Listen to every video once before it goes out.
+- **The video check needs `ffmpeg`.** It finds technical faults, not dull videos.
+- **Platform rules change.** The limits in the skill were read in December 2026.
+- **Your AI provider sees your chat** with your assistant.
+- **The Muse guide has not been tested inside Muse yet.**
 
-- It does not post to Facebook, Instagram or Threads by browser automation, because Meta restricts accounts for it. You post by hand, or use an official API or connector you have set up, such as Muse's own.
-- An assistant cannot hear audio; listen to every video once before it goes out.
-- The video checks need `ffmpeg`; the backup renderer also needs Pillow. They find technical faults, not dull videos.
-- Platform limits in `references/publish.md` were read on 2026-12-27 and will change.
-- It cannot promise reach.
+## Learn from the sources
 
-## Test the script
+These shaped the skill. No code or text was copied from them.
 
-```bash
-python3 skills/marketing-pipeline/scripts/pipeline.py selftest
-```
+- [Aaron Chew, Ai Made Simple](https://www.facebook.com/reel/2817508855312720): the short reel that inspired the making stages
+- [NVIDIA nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill): one shot table, and checking frames in one picture
+- [Nano Code2Video, YouTube](https://youtu.be/xcmsp6PqqwI): overview video of films made with code
+- [Oil, My Pure AI Video Workflow](https://book.oiloil.org/en/blog/ai-video-automation-framework): voice before pictures, and why the topic matters more than polish
 
-The five making stages were informed by a public reel by Aaron Chew (Ai Made Simple) on AI marketing skills; the wording, publishing and measuring stages are this skill's own. The single shot table and one-picture frame review follow ideas in NVIDIA's [nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill). Voice before pictures, reusable shots and judging the topic apart from the craft follow [Oil's account of an AI video workflow](https://book.oiloil.org/en/blog/ai-video-automation-framework). No code or text was copied from either.
+Works better with these. All are optional, and some need their own account or cost money:
+
+- [HyperFrames](https://github.com/heygen-com/hyperframes): videos made with code
+- [video-use](https://github.com/browser-use/video-use): editing talking-head footage
+- [Klint](https://tryklint.ai): finding posts that beat their usual
+- [Vitapia](https://www.vitapia.app): testing posts on a simulated Hong Kong audience
 
 ## Licence
 
 [MIT](LICENSE)
+
+---
+
+<p align="center"><sub>The banner, film and pictures were drawn in HTML. <a href="docs/src">See the source</a>.</sub></p>

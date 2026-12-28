@@ -1,0 +1,93 @@
+<!doctype html><meta charset="utf-8"><title>Marketing Pipeline scene</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wdth,wght@75..100,200..800&display=swap');
+:root{--blue:#2340D9;--pink:#FFB3CF;--ink:#10153D;--must:#FFC62E;--red:#F2452B;--mist:#E6EAFB}
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:900px;overflow:hidden;background:var(--blue);font-family:'Bricolage Grotesque',"PingFang HK",sans-serif;color:var(--ink)}
+#world{position:absolute;inset:0;transform-origin:0 0}
+h1{position:absolute;left:78px;top:52px;font-weight:800;font-stretch:82%;font-size:168px;line-height:.86;letter-spacing:-.012em;color:#fff}
+svg.rib{position:absolute;inset:0;overflow:visible}
+.c{position:absolute;width:210px;height:210px;margin:-105px 0 0 -105px}
+.p{position:absolute;inset:0;background:#fff;border-radius:6px;padding:15px;overflow:hidden}
+.b{font-weight:800;letter-spacing:-.02em;font-stretch:88%}
+#cap{position:absolute;left:0;right:0;bottom:0;height:150px;background:var(--ink);color:#fff;padding:0 72px;display:flex;align-items:center;gap:34px}
+#cap b{font-size:62px;font-weight:800;font-stretch:85%;letter-spacing:-.03em}
+#cap span{font-size:39px;font-weight:400;color:#DDE2FF}
+#say{position:absolute;left:50%;top:430px;transform:translate(-50%,-50%);background:#fff;border-radius:44px 44px 8px 44px;padding:38px 54px;font-size:62px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+</style>
+<div id="world">
+<svg class="rib" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+ <path id="r1" d="M-900 640 C-500 760 -180 700 -80 640 C40 560 90 600 165 655 C270 735 310 745 410 700 C520 645 560 600 660 640 C780 690 820 745 920 715 C1030 680 1070 610 1175 630 C1330 660 1480 640 1470 470 C1462 340 1420 300 1330 215 C1240 130 1090 180 1075 300 C1060 430 900 455 700 455 C540 455 425 480 412 640" stroke="#FFB3CF" stroke-width="58"/>
+ <path d="M372 560 l40 48 40 -48" stroke="#FFB3CF" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" opacity="0"/>
+</svg>
+<h1>Marketing<br>Pipeline</h1>
+
+<div class="c" style="left:165px;top:660px;rotate:-4deg"><div class="p" style="padding:0">
+  <div style="height:98px;background:#1D5B4F;color:#F7E9B8;padding:13px 15px"><div class="b" style="font-size:33px;line-height:.92">Kettle<br>&amp; Fog</div></div>
+  <div style="display:flex;height:38px"><i class="sw" style="flex:3;background:#1D5B4F"></i><i class="sw" style="flex:2;background:#F7E9B8"></i><i class="sw" style="flex:2;background:#E98A5B"></i><i class="sw" style="flex:1;background:#212121"></i></div>
+  <div style="padding:9px 15px;font-size:15px;line-height:1.25;font-weight:500">Plain words. Short lines.<br>Never say “detox”.</div></div></div>
+
+<div class="c" style="left:412px;top:705px;rotate:3deg"><div class="p">
+  <div style="display:flex;align-items:flex-end;gap:9px;height:142px;border-bottom:3px solid var(--ink)" id="bars"></div>
+  <div style="font-size:16px;font-weight:600;margin-top:9px">Beat its own usual</div></div>
+  <div class="b" id="mult" style="position:absolute;right:-20px;top:-24px;background:var(--must);font-size:40px;padding:3px 13px;border-radius:6px">4.5x</div></div>
+
+<div class="c" style="left:660px;top:645px;rotate:-2.5deg"><div class="p" id="script" style="padding:14px 13px;font-size:16.5px;line-height:1.14;font-weight:500"></div></div>
+
+<div class="c" style="left:920px;top:710px;rotate:2deg"><div style="position:absolute;left:38px;top:-28px;width:140px;height:250px;border-radius:12px;background:#1D5B4F;overflow:hidden">
+  <svg viewBox="0 0 140 250" width="140" height="250"><rect y="172" width="140" height="78" fill="#143F37"/><g id="steam" stroke="#F7E9B8" stroke-width="4" stroke-linecap="round" fill="none" opacity=".75"><path d="M56 88c-8-11 8-18 0-31"/><path d="M75 82c-8-11 8-18 0-31"/></g><path d="M30 108h72v28c0 28-15 42-36 42s-36-14-36-42z" fill="#F7E9B8"/><path d="M102 118c25-3 25 34-4 33" stroke="#F7E9B8" stroke-width="8" fill="none"/><ellipse cx="66" cy="109" rx="36" ry="8" fill="#9DB86A"/></svg>
+  <div class="b" id="sub" style="position:absolute;left:10px;right:10px;top:14px;color:#fff;font-size:19px;line-height:1">You’re burning your green tea</div>
+  <div style="position:absolute;left:10px;right:10px;bottom:11px;height:5px;background:#ffffff44;border-radius:3px"><i id="prog" style="display:block;height:5px;background:var(--must);border-radius:3px"></i></div></div></div>
+
+<div class="c" style="left:1175px;top:635px" id="fan"></div>
+
+<div class="c" style="left:1455px;top:480px;rotate:-3deg"><div class="p" style="font-size:16px;line-height:1.2;font-weight:500">
+  <div class="b" style="font-size:20px">Tuesday, 8 pm</div><div style="color:#4A5180;margin-bottom:9px">On Threads</div>
+  Boiling water ruins green tea. Wait three minutes.</div>
+  <div id="stamp" class="b" style="position:absolute;left:14px;top:134px;width:186px;border:7px solid var(--red);color:var(--red);border-radius:10px;font-size:34px;text-align:center;line-height:1.35;rotate:-9deg;background:#ffffffd9">OK to post</div></div>
+
+<div class="c" style="left:1310px;top:205px;rotate:4deg"><div class="p">
+  <svg viewBox="0 0 180 135" width="180" height="135"><path d="M0 92H180" stroke="#10153D" stroke-width="3" stroke-dasharray="7 6"/><g fill="#2340D9"><circle cx="16" cy="98" r="7"/><circle cx="44" cy="84" r="7"/><circle cx="72" cy="103" r="7"/><circle cx="100" cy="88" r="7"/><circle cx="128" cy="96" r="7"/></g><circle id="hit" cx="158" cy="24" r="12" fill="#F2452B"/></svg>
+  <div style="font-size:16px;line-height:1.15;font-weight:600">Keep the hook,<br>try a new topic</div></div></div>
+</div>
+<div id="say"></div><div id="cap"><b></b><span></span></div>
+<script>
+const $=s=>document.querySelector(s),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),io=x=>{x=cl(x);return x<.5?4*x**3:1-(-2*x+2)**3/2},out=x=>1-(1-cl(x))**3;
+const V=[38,52,30,136,44];$('#bars').innerHTML=V.map((v,i)=>`<i style="flex:1;background:${i==3?'#FFC62E':'#B9C3F2'}"></i>`).join('');
+const L=[['0-2s','You’re burning your green tea.'],['2-9s','Boiling water turns it bitter.'],['9-16s','Kettle off. Wait three minutes.'],['end','Try it tonight.']];
+$('#script').innerHTML=L.map(l=>`<div class="ln" style="display:flex;gap:9px;margin-bottom:8px"><b style="flex:0 0 46px;color:#2340D9">${l[0]}</b><span>${l[1]}</span></div>`).join('');
+const F=[['Reel','#1D5B4F','#F7E9B8',-12,-76,8],['Thread','#fff','#10153D',0,0,-16],['Carousel','#E98A5B','#10153D',12,76,8]];
+$('#fan').innerHTML=F.map(f=>`<div class="pc" style="position:absolute;left:41px;top:14px;width:128px;height:178px;border-radius:6px;background:${f[1]};color:${f[2]};padding:12px;box-shadow:0 0 0 3px #2340D9"><div class="b" style="font-size:25px">${f[0]}</div><i style="display:block;height:6px;margin-top:11px;background:currentColor;opacity:.4;width:92%"></i><i style="display:block;height:6px;margin-top:8px;background:currentColor;opacity:.4;width:70%"></i></div>`).join('');
+const S=[[165,660,'Brand','One file with your look, voice and claims'],[412,700,'Research','Posts that beat their own account’s usual'],[660,645,'Script','Your words, on a proven pattern'],[920,700,'Video','Filmed or made, then checked'],[1175,632,'Posts','One idea, rewritten for each place'],[1455,480,'Publish','Nothing goes out without your yes'],[1310,205,'Measure','Learn from your own numbers, then go again']];
+const INTRO=2.3,STEP=1.9,OUTRO=2.6;window.DUR=INTRO+STEP*7+OUTRO;
+// each stop's own action runs from 0 to 1; still=true shows everything finished
+function state(p){
+ [...document.querySelectorAll('.sw')].forEach((e,i)=>e.style.transform=`scaleY(${out(p[0]*2.2-i*.25)})`);
+ [...$('#bars').children].forEach((e,i)=>e.style.height=V[i]*(i==3?out(p[1]*1.8-.4):out(p[1]*3))+'px');
+ $('#mult').style.scale=out(p[1]*4-2.6);
+ [...document.querySelectorAll('.ln')].forEach((e,i)=>e.style.clipPath=`inset(0 ${100-100*out(p[2]*3-i*.55)}% 0 0)`);
+ $('#prog').style.width=100*cl(p[3]*1.1)+'%';$('#sub').style.opacity=cl(p[3]*6);$('#steam').style.transform=`translateY(${5*Math.sin(p[3]*9)}px)`;
+ [...document.querySelectorAll('.pc')].forEach((e,i)=>{const k=out(p[4]*2-.15);e.style.transform=`translate(${F[i][4]*k}px,${F[i][5]*k}px) rotate(${F[i][3]*k}deg)`});
+ const s=cl((p[5]-.36)/.12);$('#stamp').style.opacity=s>0?1:0;$('#stamp').style.scale=1+1.1*(1-s*s);
+ $('#hit').setAttribute('cy',92-68*out(p[6]*2-.35));
+}
+const WIDE=[0,0,1];
+function cam(i){const z=2.85;return[S[i][0]-800/z,S[i][1]-375/z,z]}
+function put(c){$('#world').style.transform=`scale(${c[2]}) translate(${-c[0]}px,${-c[1]}px)`}
+const mix=(a,b,k)=>{const z=Math.exp(Math.log(a[2])*(1-k)+Math.log(b[2])*k),q=a[2]==b[2]?k:(1/a[2]-1/z)/(1/a[2]-1/b[2]);return[a[0]+(b[0]-a[0])*q,a[1]+(b[1]-a[1])*q,z]};
+window.still=()=>{document.querySelectorAll('.c').forEach(e=>e.style.scale=1);state(Array(7).fill(1));put(WIDE);$('#say').style.display=$('#cap').style.display='none'};
+window.draw=t=>{
+ const u=(t-INTRO)/STEP,i=Math.floor(u),p=S.map((_,k)=>cl((t-INTRO-STEP*k-.12)/(STEP*.72)));state(p);
+ const MOVE=.62;let c;
+ if(t<INTRO)c=mix(WIDE,cam(0),io((t-INTRO+MOVE)/MOVE));
+ else if(i<7){c=cam(i);if(i<6)c=mix(c,cam(i+1),io((t-(INTRO+STEP*(i+1)-MOVE*.8))/MOVE*1.25*.8))}
+ else c=mix(cam(6),WIDE,io((t-INTRO-STEP*7)/1.1));
+ put(c);
+ document.querySelectorAll('.c').forEach((e,k)=>e.style.scale=out((t-1-k*.07)/.35));
+ const text='“Turn our tea tasting into a week of posts”',n=Math.round(text.length*cl((t-.15)/1.05)),say=$('#say');
+ say.style.display=t<INTRO-.42?'':'none';say.textContent=text.slice(0,n)||' ';$('h1').style.opacity=t<INTRO?cl((t-INTRO+.5)/.3):1;
+ const k=Math.max(0,Math.min(6,i)),show=t>=INTRO-.1&&i<7;$('#cap').style.display=show?'':'none';
+ $('#cap b').textContent=(k+1)+' '+S[k][2];$('#cap span').textContent=S[k][3];
+};
+</script>
+<script>/* opened by hand: play the film in a loop. draw(t) draws one moment, still() draws the banner */const t0=performance.now();(function f(n){draw(((n-t0)/1000)%18.2);requestAnimationFrame(f)})(t0)</script>
