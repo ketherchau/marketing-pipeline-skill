@@ -59,6 +59,7 @@
 | --- | --- | --- |
 | **程式開發與終端機代理** | Claude Code、Codex、Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
 | **Meta Muse** | 手機上的行銷 Space（新功能，尚未在 Muse 測試） | [跟着 Muse 教學做](tutorials.zh-TW.md#muse) |
+| **Grok Bot** | 行銷頁面、X 研究和定時工作，全在 Bot 自己的電腦上執行 | `Save https://github.com/ketherchau/marketing-pipeline-skill as a private skill, with all its files` |
 | **可上傳技能檔的 App** | 使用裡面的 `skills/marketing-pipeline` 資料夾 | [下載 zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **手動安裝** | 把 `skills/marketing-pipeline` 複製或連結到你的技能資料夾 | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 

@@ -59,6 +59,7 @@
 | --- | --- | --- |
 | **コーディング／ターミナル系エージェント** | Claude Code、Codex、Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
 | **Meta Muse** | スマホで使うマーケティング用 Space（新機能、Muse 内では未検証） | [Muse のチュートリアルを見る](tutorials.ja.md#muse) |
+| **Grok Bot** | マーケティング用ページ、X のリサーチ、定期実行。すべて Bot 専用のコンピューターで動きます | `Save https://github.com/ketherchau/marketing-pipeline-skill as a private skill, with all its files` |
 | **スキルファイルを読み込めるアプリ** | 中の `skills/marketing-pipeline` フォルダを使います | [zip をダウンロード](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **手動** | `skills/marketing-pipeline` をスキル用フォルダにコピーまたはリンク | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 

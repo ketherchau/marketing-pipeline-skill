@@ -59,6 +59,7 @@ Bắt đầu từ bước nào cũng được. Nếu đã có video, hãy đi th
 | --- | --- | --- |
 | **Tác nhân lập trình và terminal** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
 | **Meta Muse** | Một Space marketing trên điện thoại (mới, chưa thử trong Muse) | [Làm theo hướng dẫn Muse](tutorials.vi.md#muse) |
+| **Grok Bot** | Trang marketing, nghiên cứu trên X và tác vụ định kỳ, chạy trên máy riêng của Bot | `Save https://github.com/ketherchau/marketing-pipeline-skill as a private skill, with all its files` |
 | **Ứng dụng nhận file skill** | Dùng thư mục `skills/marketing-pipeline` bên trong | [Tải file zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **Tự cài** | Sao chép hoặc liên kết `skills/marketing-pipeline` vào thư mục skill của bạn | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 

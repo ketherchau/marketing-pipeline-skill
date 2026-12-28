@@ -59,6 +59,7 @@ Du kannst bei jedem Schritt einsteigen. Hast du schon ein Video, geh direkt zu d
 | --- | --- | --- |
 | **Coding- und Terminal-Agenten** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
 | **Meta Muse** | Ein Marketing-Space auf dem Handy (neu, in Muse noch nicht getestet) | [Zur Muse-Anleitung](tutorials.de.md#muse) |
+| **Grok Bot** | Eine Marketing-Seite, X-Recherche und Routinen, auf dem eigenen Computer deines Bots | `Save https://github.com/ketherchau/marketing-pipeline-skill as a private skill, with all its files` |
 | **Apps, die eine Skill-Datei annehmen** | Nutze den Ordner `skills/marketing-pipeline` darin | [Zip herunterladen](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **Von Hand** | Kopiere oder verlinke `skills/marketing-pipeline` in deinen Skill-Ordner | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 

@@ -59,6 +59,7 @@
 | --- | --- | --- |
 | **코딩 및 터미널 에이전트** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
 | **Meta Muse** | 휴대폰에서 쓰는 마케팅 Space (신규, Muse에서 아직 테스트 전) | [Muse 튜토리얼 따라 하기](tutorials.ko.md#muse) |
+| **Grok Bot** | 마케팅 페이지, X 리서치, 정기 작업을 Bot 전용 컴퓨터에서 실행 | `Save https://github.com/ketherchau/marketing-pipeline-skill as a private skill, with all its files` |
 | **스킬 파일을 받는 앱** | 안에 있는 `skills/marketing-pipeline` 폴더를 사용하세요 | [zip 내려받기](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **직접 설치** | `skills/marketing-pipeline`을 스킬 폴더에 복사하거나 링크하세요 | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 

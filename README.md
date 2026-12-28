@@ -59,6 +59,7 @@ Start at any stage. If you already have a video, go straight to posts.
 | --- | --- | --- |
 | **Coding and terminal agents** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
 | **Meta Muse** | A marketing Space on your phone (new, not yet tested in Muse) | [Follow the Muse tutorial](docs/tutorials.md#muse) |
+| **Grok Bot** | A marketing page, X research and routines, on your Bot's own computer | `Save https://github.com/ketherchau/marketing-pipeline-skill as a private skill, with all its files` |
 | **Apps that accept a skill file** | Use the `skills/marketing-pipeline` folder inside | [Download the zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **By hand** | Copy or link `skills/marketing-pipeline` into your skills folder | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 

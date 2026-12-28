@@ -31,6 +31,8 @@ TOOLS = [("HyperFrames", "https://github.com/heygen-com/hyperframes"), ("video-u
 RUN = ["design.md", "content/burnt-green-tea/script.md", "content/burnt-green-tea/edit/index.html",
        "content/burnt-green-tea/posts", "README.md"]
 REAL_RUN = ["script.md", "edit/index.html", "posts", "README.md"]
+# what to say to a Grok Bot; it follows English whatever the reader's language
+GROK_START = f"`Save https://github.com/{REPO} as a private skill, with all its files`"
 TUTORIAL_IDS = ["brand", "research", "week", "video", "publish", "muse"]
 ZIP = f"https://github.com/{REPO}/archive/refs/heads/main.zip"
 
@@ -63,7 +65,7 @@ def build(code: str, t: dict) -> str:
     nav = " ·\n  ".join(f'<a href="{u}">{n}</a>' for n, u in zip(t["nav"], links))
     bullets = {k: "\n".join(f"- {x}" for x in t[k]) for k in ("why", "control", "limits")}
     stages = table(t["stage_head"], [[f"{i}. **{a}**", b] for i, (a, b) in enumerate(t["stages"], 1)])
-    starts = [f"`npx skills add {REPO}`", f"[{t['muse_link']}]({tutorials}#muse)", f"[{t['zip_link']}]({ZIP})",
+    starts = [f"`npx skills add {REPO}`", f"[{t['muse_link']}]({tutorials}#muse)", GROK_START, f"[{t['zip_link']}]({ZIP})",
               f"`git clone https://github.com/{REPO}.git`"]
     quick = table(t["quick_head"], [[f"**{a}**", b, c] for (a, b), c in zip(t["quick"], starts)])
     steps = "\n".join(f"{i}. **{a}** {b}" for i, (a, b) in enumerate(t["steps"], 1))

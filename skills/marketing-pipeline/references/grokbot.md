@@ -69,3 +69,5 @@ Your cloud computer is not the user's Mac or PC. Ask them to attach footage, or 
 ## What this rests on
 
 Read 2026-12-28 in [Grok Bot's docs](https://docs.grok.com/grok-bot/overview.md): skills and routines, computer and apps, files, pages, approvals. Grok Bot changes quickly: when your own tools or docs disagree with this page, trust them.
+
+Tested 2026-12-29 in the Mac app (1.15.1): a Bot saved the skill from the GitHub link with all its files, the helper's selftest passed, `python3` and `ffmpeg` were already on its computer, and it drafted two posts, built the page and stopped for approval. Not tested: publishing, routines, video work.
