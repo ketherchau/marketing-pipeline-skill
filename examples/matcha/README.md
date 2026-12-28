@@ -15,4 +15,4 @@ The video asks: **if AI finds you a date, which step would you never hand over?*
 
 **What checking claims caught:** older drafts said the assistant "always asks first". The product's own code showed that this is true only in Co-pilot mode, which you choose. So the video says to choose it.
 
-The approval card in the video is drawn, and labelled 「示意畫面」 (illustration). The source shows how the film works, but it needs Matcha's artwork and [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC), which are not included, so it will not render as it is.
+The approval card in the video is drawn, not a real screen. The source shows how the film works, but it needs Matcha's artwork and [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC), which are not included, so it will not render as it is.
