@@ -1,0 +1,14 @@
+{
+  "name": "marketing-pipeline",
+  "displayName": "Marketing Pipeline",
+  "version": "1.6.0",
+  "description": "Run a brand's content marketing in seven steps: brand rules, viral research, scripts, video, posts, approved publishing and measuring. Works in chat, asks before anything is published, and never invents reviews or numbers.",
+  "author": { "name": "ketherchau" },
+  "homepage": "https://github.com/ketherchau/marketing-pipeline-skill",
+  "repository": "https://github.com/ketherchau/marketing-pipeline-skill",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "category": "marketing",
+  "keywords": ["marketing", "social media", "content calendar", "video", "copywriting", "brand"],
+  "skills": "./skills/"
+}

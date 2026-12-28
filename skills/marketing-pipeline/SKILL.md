@@ -3,7 +3,7 @@ name: marketing-pipeline
 description: Run a brand's whole content marketing pipeline - write the brand rules (design.md), find posts that beat their account's usual views, script, film or generate and edit the video, write keyword-led posts in the brand's voice, cut one long video or podcast into a week of content, publish with approval, then measure and improve. Use when the user wants a content engine, a brand kit for agents, a content calendar, viral research turned into scripts, a video taken from idea to post, long content repurposed for Reels, TikTok, Shorts, Threads, Instagram, Facebook, X, LinkedIn or a blog, or help publishing and learning from results. Also for 「一條龍 marketing」「品牌到出 post」「爆款改寫」「一条长片拆成一周内容」. For one isolated job (only a commercial, only a caption check) use the specialist skill if there is one.
 license: MIT
 metadata:
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Marketing Pipeline
@@ -23,6 +23,8 @@ One brand file, one idea at a time, seven stages. Each stage leaves a file the n
 Read a reference only when you reach its stage.
 
 **On Meta Muse**, read [references/muse.md](references/muse.md) first: where to save the skill and files, the Space to build, and how publishing works there. Other apps that can build a small app with saved data can use its Space plan too.
+
+**On Grok Bot**, read [references/grokbot.md](references/grokbot.md) first: where files last, the page to build, X research, approvals and routines.
 
 ## Start
 
