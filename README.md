@@ -73,3 +73,7 @@ python3 skills/marketing-pipeline/scripts/pipeline.py selftest
 ```
 
 The five making stages were informed by a public reel by Aaron Chew (Ai Made Simple) on AI marketing skills; the wording, publishing and measuring stages are this skill's own. The single shot table and one-picture frame review follow ideas in NVIDIA's [nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-code2video/skill). Voice before pictures, reusable shots and judging the topic apart from the craft follow [Oil's account of an AI video workflow](https://book.oiloil.org/en/blog/ai-video-automation-framework). No code or text was copied from either.
+
+## Licence
+
+[MIT](LICENSE)
