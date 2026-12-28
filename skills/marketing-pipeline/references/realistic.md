@@ -47,9 +47,18 @@ Write these down. Missing ones are the usual cause of a bad take:
 
 **Gate:** name the tool, the number of clips and retakes, and the price from the vendor's own page today; wait for a yes. Models and prices change monthly, so do not quote one from memory. Use a tool the user already has. If you have none you can run, hand over the finished prompts and reference photos.
 
+**Still first, then motion.** If the tool can animate a picture, generate the still, fix it, and only then pay for video. Stills are often much cheaper: in Google Flow on 28 Dec 2026 they cost 0 credits and an 8-second clip cost 24. In the still, check:
+
+- the face, hands and objects, at full size
+- no stray print, such as a newspaper, menu or sign; it tends to come out garbled, so edit it out. The product's own label must match the photos
+- a phone shows its back, never its screen; add a real screen capture in the edit, or a drawn one marked as an illustration
+- the top 40% is plain wall or sky, and heads start below it, so captions never cover a face
+
+Animate the **same still** for every shot of that person in that place. Face, clothes and room then match.
+
 ## 4. Prompt for "filmed", not "generated"
 
-Generated video gives itself away by being too perfect. One shot per prompt, 4 to 8 seconds, one action:
+Generated video gives itself away by being too perfect. One place and one camera position per prompt, 4 to 8 seconds, small actions one after another:
 
 ```text
 Vertical phone video, [N] seconds, handheld at eye level, slight shake, framing a little off-centre.
@@ -65,6 +74,8 @@ No text, no logos, no speech. Sound: [two real room sounds].
 - Avoid talking. Generated speech is weakest outside English. Put words on screen, or have a real person speak.
 - Fewer things, fewer faults: no people is safest, then hands, then one person. Crowds and two people touching are the hardest.
 - Generate without text, then add the name, price and captions in the edit, where they can be exact.
+- **Steam, smoke and mist come out too strong.** "Thin steam" gave thick curls like incense. "A very faint, almost invisible haze just above the bowl, no plume, no curls, no rings" worked.
+- **Ask for more seconds than you need.** Put two or three small actions in one 8-second clip, timed, and cut it into two or three shots.
 - **Longer than one clip:** same reference photos and the same PLACE, PRODUCT and PERSON lines in every prompt. If the tool takes a first frame, give it the last frame of the shot before. Cut on movement, and put a real close-up between two generated shots to hide a mismatch.
 
 ## 5. Check every take
@@ -77,6 +88,9 @@ Take 8 to 10 frames with `pipeline.py video take.mp4 --at ...`, then look closel
 - [ ] a person passes through an object, or liquid and cloth move oddly
 - [ ] garbled writing or a stray logo shows, or skin looks like plastic
 - [ ] it promises something the product does not do
+- [ ] steam, smoke, hair or cloth draws the eye more than the subject
+
+Check again after the edit, since a caption can cover a forehead that was clear in the take. If a tool prepares the download, stay on the page until the file has arrived.
 
 After two or three retakes of one idea, stop. Show the best one, name its fault, and offer route A for that shot.
 
@@ -88,3 +102,7 @@ After two or three retakes of one idea, stop. Show the best one, name its fault,
 - Other places have their own rules. This is a reminder to check, not legal advice.
 - Never a celebrity, a lookalike, a real person without consent, a minor, or another brand's ad, character or shop.
 - Record in `notes.md` which shots are filmed, which are generated and with what, plus each consent.
+
+## Worked example
+
+[matcha-flow](https://github.com/ketherchau/marketing-pipeline-skill/tree/main/examples/matcha-flow): four clips cut into eight shots, 27.6 seconds, with the prompts, the cost and the one retake.
