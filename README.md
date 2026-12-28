@@ -98,10 +98,10 @@ Set up my marketing with the marketing-pipeline skill (https://github.com/kether
 Four short films made with the skill. The tea film is in English, the Matcha films in Traditional Chinese. Click one to watch it with sound.
 
 <p align="center">
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/#tea"><img src="docs/sample.gif" alt="Sample video: boiling water ruins a cup of green tea, the kettle is switched off, a three-minute timer runs and a good cup is poured" title="You're burning your green tea" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha"><img src="docs/matcha.gif" alt="Matcha video: a bowl of matcha, four choices A to D, and a drafted message that is sent only after a tap on Approve" title="Matcha, animated" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow"><img src="docs/matcha-flow.webp" alt="Realistic Matcha video: a woman hesitates over her phone at a kitchen table, four choices A to D appear, and a man sits down in the empty chair opposite two cups" title="Matcha, with realistic footage" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-five"><img src="docs/matcha-five.webp" alt="Realistic Matcha video: a flame goes out, twelve stones light up, nine wooden blocks settle, brass planets line up and two threads of light meet, then milk and matcha swirl together in one bowl" title="Matcha, five answers to one question" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/#tea"><img src="docs/sample.gif" alt="Sample video: boiling water ruins a cup of green tea, the kettle is switched off, a three-minute timer runs and a good cup is poured" title="You're burning your green tea" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha"><img src="docs/matcha.gif" alt="Matcha video: a bowl of matcha, four choices A to D, and a drafted message that is sent only after a tap on Approve" title="Matcha, animated" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow"><img src="docs/matcha-flow.webp" alt="Realistic Matcha video: a woman hesitates over her phone at a kitchen table, four choices A to D appear, and a man sits down in the empty chair opposite two cups" title="Matcha, with realistic footage" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-five"><img src="docs/matcha-five.webp" alt="Realistic Matcha video: a flame goes out, twelve stones light up, nine wooden blocks settle, brass planets line up and two threads of light meet, then milk and matcha swirl together in one bowl" title="Matcha, five answers to one question" width="135"></a>
 </p>
 
 | Film | Length | What it shows | Made with |

@@ -98,10 +98,10 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 このスキルで作った四本の短い動画です。緑茶の動画は英語、Matcha の動画は繁体字中国語です。クリックすると音声付きで見られます。
 
 <p align="center">
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#tea"><img src="sample.gif" alt="見本動画：熱湯で緑茶が台無しになり、ケトルを切って三分待ち、おいしい一杯を注ぐ" title="その緑茶、熱すぎます" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" title="Matcha、アニメーション" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-flow"><img src="matcha-flow.webp" alt="実写風の Matcha 動画：食卓でスマートフォンを前に迷う女性、A から D の選択肢、二つの湯のみの前の空いた椅子に座る男性" title="Matcha、実写風" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-five"><img src="matcha-five.webp" alt="実写風の Matcha 動画：炎が消え、十二の石が光り、九つの木のブロックが収まり、真鍮の惑星が一列に並び、二本の光の糸がつながり、最後に牛乳と抹茶が一つの碗で渦を巻く" title="Matcha、一つの問いに五つの答え" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#tea"><img src="sample.gif" alt="見本動画：熱湯で緑茶が台無しになり、ケトルを切って三分待ち、おいしい一杯を注ぐ" title="その緑茶、熱すぎます" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" title="Matcha、アニメーション" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-flow"><img src="matcha-flow.webp" alt="実写風の Matcha 動画：食卓でスマートフォンを前に迷う女性、A から D の選択肢、二つの湯のみの前の空いた椅子に座る男性" title="Matcha、実写風" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-five"><img src="matcha-five.webp" alt="実写風の Matcha 動画：炎が消え、十二の石が光り、九つの木のブロックが収まり、真鍮の惑星が一列に並び、二本の光の糸がつながり、最後に牛乳と抹茶が一つの碗で渦を巻く" title="Matcha、一つの問いに五つの答え" width="135"></a>
 </p>
 
 | 動画 | 長さ | 見どころ | 制作ツール |

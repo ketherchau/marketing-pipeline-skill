@@ -81,8 +81,8 @@ def build(code: str, t: dict) -> str:
     previews = [f"sample{film}.gif", "matcha.gif", "matcha-flow.webp", "matcha-five.webp"]
     anchors = ["tea" + film.replace(".", "-"), "matcha", "matcha-flow", "matcha-five"]
     alts = [t[k] for k in ("alt_sample", "alt_real", "alt_flow", "alt_five")]
-    # plain images, not a table: they wrap two by two on a phone
-    gallery = "\n".join(f'  <a href="{watch}#{a}"><img src="{docs}{p}" alt="{alt}" title="{n}" width="165"></a>'
+    # plain images, not a table: four fit a narrow GitHub column, two a phone
+    gallery = "\n".join(f'  <a href="{watch}#{a}"><img src="{docs}{p}" alt="{alt}" title="{n}" width="135"></a>'
                         for n, p, a, alt in zip(names, previews, anchors, alts))
     opens = [zip(t["run"], [example + u for u in tea_run]),
              *(zip(t["run"][1:], [f"{matcha}{x}/{u}" for u in REAL_RUN]) for x in ("", "-flow", "-five"))]

@@ -98,10 +98,10 @@ Thiết lập marketing cho tôi bằng skill marketing-pipeline (https://github
 Bốn video ngắn làm bằng skill này. Video trà bằng tiếng Anh, các video Matcha bằng tiếng Trung phồn thể. Nhấp vào một video để xem có âm thanh.
 
 <p align="center">
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#tea"><img src="sample.gif" alt="Video mẫu: nước sôi làm hỏng tách trà xanh, ấm được tắt, đồng hồ đếm ngược ba phút, rồi rót một tách trà ngon" title="Bạn đang làm cháy trà xanh" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" title="Matcha, bản hoạt hình" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-flow"><img src="matcha-flow.webp" alt="Video Matcha như thật: một phụ nữ ngập ngừng trước điện thoại ở bàn ăn, bốn lựa chọn từ A đến D hiện ra, rồi một người đàn ông ngồi xuống chiếc ghế trống trước hai tách trà" title="Matcha, hình ảnh như thật" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-five"><img src="matcha-five.webp" alt="Video Matcha như thật: ngọn lửa tắt, mười hai viên đá sáng lên, chín khối gỗ vào đúng chỗ, các hành tinh bằng đồng thẳng hàng và hai sợi sáng chạm nhau, rồi sữa và matcha xoáy vào nhau trong một chiếc bát" title="Matcha, một câu hỏi, năm câu trả lời" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#tea"><img src="sample.gif" alt="Video mẫu: nước sôi làm hỏng tách trà xanh, ấm được tắt, đồng hồ đếm ngược ba phút, rồi rót một tách trà ngon" title="Bạn đang làm cháy trà xanh" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" title="Matcha, bản hoạt hình" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-flow"><img src="matcha-flow.webp" alt="Video Matcha như thật: một phụ nữ ngập ngừng trước điện thoại ở bàn ăn, bốn lựa chọn từ A đến D hiện ra, rồi một người đàn ông ngồi xuống chiếc ghế trống trước hai tách trà" title="Matcha, hình ảnh như thật" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-five"><img src="matcha-five.webp" alt="Video Matcha như thật: ngọn lửa tắt, mười hai viên đá sáng lên, chín khối gỗ vào đúng chỗ, các hành tinh bằng đồng thẳng hàng và hai sợi sáng chạm nhau, rồi sữa và matcha xoáy vào nhau trong một chiếc bát" title="Matcha, một câu hỏi, năm câu trả lời" width="135"></a>
 </p>
 
 | Video | Thời lượng | Cho thấy điều gì | Làm bằng |

@@ -98,10 +98,10 @@
 四个用这个技能制作的短视频。绿茶视频是英文，Matcha 视频是繁体中文。点一下可观看有声版本。
 
 <p align="center">
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#tea"><img src="sample.gif" alt="示范短视频：滚水毁了一杯绿茶，然后关掉水壶，倒数三分钟，再泡出一杯好茶" title="你的绿茶烫坏了（英文版）" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha"><img src="matcha.gif" alt="Matcha 短视频：一碗抹茶、A 到 D 四个选项，以及一条按下“批准”才会发出的消息草稿" title="Matcha 动画版" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-flow"><img src="matcha-flow.webp" alt="写实版 Matcha 短视频：一位女士在餐桌前看着手机犹豫，出现 A 到 D 四个选项，最后一位男士在两杯茶前的空椅坐下" title="Matcha 写实版" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-five"><img src="matcha-five.webp" alt="写实版 Matcha 短视频：火焰熄灭、十二颗石头亮起、九块木头归位、黄铜行星排成一线、两条光线相接，最后牛奶和抹茶在同一个碗里转成一圈" title="Matcha：一个问题，五个答案" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#tea"><img src="sample.gif" alt="示范短视频：滚水毁了一杯绿茶，然后关掉水壶，倒数三分钟，再泡出一杯好茶" title="你的绿茶烫坏了（英文版）" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha"><img src="matcha.gif" alt="Matcha 短视频：一碗抹茶、A 到 D 四个选项，以及一条按下“批准”才会发出的消息草稿" title="Matcha 动画版" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-flow"><img src="matcha-flow.webp" alt="写实版 Matcha 短视频：一位女士在餐桌前看着手机犹豫，出现 A 到 D 四个选项，最后一位男士在两杯茶前的空椅坐下" title="Matcha 写实版" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-five"><img src="matcha-five.webp" alt="写实版 Matcha 短视频：火焰熄灭、十二颗石头亮起、九块木头归位、黄铜行星排成一线、两条光线相接，最后牛奶和抹茶在同一个碗里转成一圈" title="Matcha：一个问题，五个答案" width="135"></a>
 </p>
 
 | 短视频 | 时长 | 示范什么 | 制作工具 |

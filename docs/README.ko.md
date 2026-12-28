@@ -98,10 +98,10 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 이 스킬로 만든 짧은 영상 네 편입니다. 녹차 영상은 영어, Matcha 영상은 번체 중국어입니다. 클릭하면 소리와 함께 볼 수 있습니다.
 
 <p align="center">
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#tea"><img src="sample.gif" alt="예시 영상: 끓는 물이 녹차를 망치고, 주전자를 끄고 3분을 기다린 뒤 좋은 차를 따른다" title="녹차를 너무 뜨겁게 우리고 있어요" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha"><img src="matcha.gif" alt="Matcha 영상: 말차 한 그릇, A부터 D까지의 선택지, 승인을 눌러야만 전송되는 메시지 초안" title="Matcha, 애니메이션" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-flow"><img src="matcha-flow.webp" alt="실사풍 Matcha 영상: 식탁에서 휴대폰을 보며 망설이는 여성, A부터 D까지의 선택지, 찻잔 두 개 앞 빈 의자에 앉는 남성" title="Matcha, 실사풍" width="165"></a>
-  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-five"><img src="matcha-five.webp" alt="실사풍 Matcha 영상: 불꽃이 꺼지고, 돌 열두 개가 켜지고, 나무 블록 아홉 개가 제자리를 찾고, 황동 행성이 일렬로 서고, 빛줄기 두 가닥이 이어진 뒤, 우유와 말차가 한 그릇에서 소용돌이친다" title="Matcha, 질문 하나에 다섯 가지 답" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#tea"><img src="sample.gif" alt="예시 영상: 끓는 물이 녹차를 망치고, 주전자를 끄고 3분을 기다린 뒤 좋은 차를 따른다" title="녹차를 너무 뜨겁게 우리고 있어요" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha"><img src="matcha.gif" alt="Matcha 영상: 말차 한 그릇, A부터 D까지의 선택지, 승인을 눌러야만 전송되는 메시지 초안" title="Matcha, 애니메이션" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-flow"><img src="matcha-flow.webp" alt="실사풍 Matcha 영상: 식탁에서 휴대폰을 보며 망설이는 여성, A부터 D까지의 선택지, 찻잔 두 개 앞 빈 의자에 앉는 남성" title="Matcha, 실사풍" width="135"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-five"><img src="matcha-five.webp" alt="실사풍 Matcha 영상: 불꽃이 꺼지고, 돌 열두 개가 켜지고, 나무 블록 아홉 개가 제자리를 찾고, 황동 행성이 일렬로 서고, 빛줄기 두 가닥이 이어진 뒤, 우유와 말차가 한 그릇에서 소용돌이친다" title="Matcha, 질문 하나에 다섯 가지 답" width="135"></a>
 </p>
 
 | 영상 | 길이 | 보여 주는 것 | 제작 도구 |
