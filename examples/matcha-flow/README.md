@@ -13,6 +13,6 @@ The people are invented. They are not members, customers or a couple.
 | Edit | All words added afterwards: [source](edit/index.html), [sound](edit/sound.py), [frame check](edit/sheet.jpg). The check found text over her forehead, and three cards were made shorter |
 | Posts | Drafts for [YouTube Shorts](posts/youtube.md), [TikTok](posts/tiktok.md) and [Instagram](posts/instagram.md). Each still needs the owner's yes |
 
-**Labels:** drawn message screens say 「示意畫面」 (illustration). The owner adds each platform's AI label by hand when posting, so the film and captions carry none.
+**Labels:** the owner adds each platform's AI label by hand when posting, so the film and captions carry no notes. The message cards are drawn, not real screens.
 
 [Watch it](https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow). [final.mp4](final.mp4) is a smaller copy of the finished film. The source needs the four clips, Matcha's wordmark and [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC), which are not included, so it will not render as it is.
