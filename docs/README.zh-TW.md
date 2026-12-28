@@ -99,15 +99,15 @@
 <p align="center">
   <a href="../examples/kettle-and-fog/design.md">品牌規則</a> ·
   <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">腳本</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">短片原始檔</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.zh-TW.html">短片原始檔</a> ·
   <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">三則貼文</a> ·
   <a href="../examples/kettle-and-fog/README.md">整個過程</a>
 </p>
 
-<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="示範短片：滾水毀了一杯綠茶，然後關掉水壺，倒數三分鐘，再沖出一杯好茶" width="300"></a></p>
+<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.zh-TW.mp4"><img src="sample.zh-TW.gif" alt="示範短片：滾水毀了一杯綠茶，然後關掉水壺，倒數三分鐘，再沖出一杯好茶" width="300"></a></p>
 <p align="center"><sub>點一下可觀看有聲的完整短片。</sub></p>
 
-<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="一條綠茶短片的八格畫面合成一張圖" width="620"></p>
+<p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.zh-TW.jpg" alt="一條綠茶短片的八格畫面合成一張圖" width="620"></p>
 <p align="center"><sub>技能對這條片的檢查：片長和聲音都通過，並把八格畫面放進一張圖供查看。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="對話：助理展示完成的貼文、帳號、時間和 AI 標籤，等待同意" width="620"></p>

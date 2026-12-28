@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Bric;src:url(assets/fonts/Bric.ttf);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:NotoTC;src:url(assets/fonts/NotoTC.ttf);font-weight:100 900}
+:root{--green:#1D5B4F;--deep:#123F37;--cream:#F7E9B8;--orange:#E88B5A;--leaf:#9DB86A;--ink:#17201D}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:var(--orange)}
+#root,.scene,.scene svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden}
+h2{position:absolute;left:120px;top:328px;width:660px;font:900 140px/1.14 NotoTC;letter-spacing:0;white-space:nowrap}
+p{position:absolute;left:120px;white-space:nowrap;font:700 60px/1.1 Bric;font-stretch:90%}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="cup" viewBox="0 0 760 620" overflow="visible">
+ <path d="M585 150c150-20 175 230-30 235" fill="none" stroke="#F7E9B8" stroke-width="54"/>
+ <path d="M60 90h540v170c0 210-110 320-270 320S60 470 60 260z" fill="#F7E9B8"/>
+ <path d="M480 90h120v170c0 210-110 320-270 320 110-40 150-150 150-320z" fill="#17201D" opacity=".09"/>
+ <ellipse cx="330" cy="92" rx="270" ry="62" fill="#FFF6D6"/><ellipse cx="330" cy="98" rx="240" ry="48" fill="currentColor"/>
+</symbol>
+<path id="lf" d="M0 0C20-34 74-34 98 0 74 30 20 30 0 0z"/>
+<path id="st" d="M0 0c-40-60 40-110 0-175s36-100 0-160" fill="none" stroke-width="20" stroke-linecap="round"/>
+</defs></svg>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+
+<section id="s1" class="clip scene" data-start="0" data-duration="2.5" data-track-index="0" style="background:var(--orange);color:var(--ink)">
+ <svg viewBox="0 0 1080 1920"><g id="c1">
+  <ellipse cx="470" cy="1640" rx="420" ry="46" fill="#17201D" opacity=".16"/>
+  <path id="pour1" d="M1010-20C1000 420 850 760 660 1130h-64C730 760 930 420 940-20z" fill="#FFF6D6"/>
+  <use id="cup1" href="#cup" x="140" y="1040" width="760" height="620" style="color:#9DB86A"/>
+  <g id="steam1" stroke="#FFF6D6" opacity=".75"><use href="#st" x="310" y="1050"/><use href="#st" x="410" y="1010"/></g></g></svg>
+ <h2 id="h1">你的綠茶<br>燙壞了</h2></section>
+
+<section id="s2" class="clip scene" data-start="2.5" data-duration="2.5" data-track-index="0" style="background:#5E3A1E;color:var(--cream)">
+ <svg viewBox="0 0 1080 1920"><g id="bub" fill="#F7E9B8"></g><g id="lvs"></g></svg>
+ <div id="hot" style="position:absolute;left:122px;top:320px;font:800 330px/.85 Bric;font-stretch:78%;letter-spacing:-.03em;color:var(--orange)">100°C</div>
+ <h2 id="h2" style="top:660px;font-size:128px">滾水令茶<br>變得苦澀</h2></section>
+
+<section id="s3" class="clip scene" data-start="5" data-duration="2" data-track-index="0" style="background:var(--cream);color:var(--ink)">
+ <svg viewBox="0 0 1080 1920" style="top:80px"><g id="c3">
+  <ellipse cx="510" cy="1668" rx="400" ry="40" fill="#17201D" opacity=".14"/>
+  <g id="steam3" stroke="#fff" opacity="0"><use href="#st" x="400" y="990"/><use href="#st" x="500" y="960"/><use href="#st" x="600" y="990"/></g>
+  <path d="M700 1090c190-10 210 380 10 420" fill="none" stroke="#123F37" stroke-width="56"/>
+  <path d="M330 1130L150 1060l-26 66 190 190z" fill="#1D5B4F"/>
+  <path d="M330 1030h360l70 560H260z" fill="#1D5B4F"/><path d="M600 1030h90l70 560h-110z" fill="#123F37"/>
+  <rect x="236" y="1580" width="548" height="80" rx="18" fill="#17201D"/>
+  <g id="lid"><path d="M318 1036c0-70 384-70 384 0z" fill="#123F37"/><circle cx="510" cy="972" r="26" fill="#E88B5A"/></g>
+  <circle id="glow" cx="350" cy="1620" r="15" fill="#E88B5A"/>
+  <g id="sw"><rect x="640" y="1555" width="64" height="112" rx="16" fill="#E88B5A"/></g></g></svg>
+ <h2 id="h3">關掉水壺<br>打開蓋子</h2></section>
+
+<section id="s4" class="clip scene" data-start="7" data-duration="2.8" data-track-index="0" style="background:var(--orange);color:var(--ink)">
+ <svg viewBox="0 0 1080 1920"><circle id="cool" cx="500" cy="1130" r="10" fill="#9DB86A"/>
+  <circle cx="500" cy="1130" r="330" fill="#FFF6D6"/><circle id="ring" cx="500" cy="1130" r="288" fill="none" stroke="#1D5B4F" stroke-width="54" stroke-dasharray="1809.6" stroke-dashoffset="0"/></svg>
+ <h2 id="h4">等三分鐘</h2>
+ <div id="clock" style="position:absolute;left:200px;width:600px;text-align:center;top:1040px;font:800 190px/1 Bric;font-stretch:80%;font-variant-numeric:tabular-nums">3:00</div></section>
+
+<section id="s5" class="clip scene" data-start="9.8" data-duration="2.4" data-track-index="0" style="background:var(--green);color:var(--cream)">
+ <svg viewBox="0 0 1080 1920"><g id="c5"><circle cx="540" cy="1190" r="470" fill="#123F37" opacity=".5"/>
+  <path d="M930 1290l190 130" stroke="#F7E9B8" stroke-width="86" stroke-linecap="round"/>
+  <circle cx="540" cy="1160" r="440" fill="#F7E9B8"/><circle cx="540" cy="1160" r="392" fill="#E5D49A"/>
+  <circle id="fill" cx="540" cy="1160" r="392" fill="#A9C26F"/><g id="rip" fill="none" stroke="#DCE8AE" stroke-width="12"><circle cx="620" cy="1060" r="60"/><circle cx="620" cy="1060" r="60"/><circle cx="620" cy="1060" r="60"/></g>
+  <g id="swirl" fill="#1D5B4F"><use href="#lf" x="330" y="1230"/><use href="#lf" x="540" y="1400"/><use href="#lf" x="690" y="1240"/><use href="#lf" x="400" y="1010"/></g>
+  <path id="pour5" d="M1130 560L655 1075l-62-34L1060 500z" fill="#FFF6D6"/></g></svg>
+ <h2 id="h5" style="font-size:165px">現在沖茶</h2></section>
+
+<section id="s6" class="clip scene" data-start="12.2" data-duration="2.8" data-track-index="0" style="background:var(--green);color:var(--cream)">
+ <svg viewBox="0 0 1080 1920"><g id="c6">
+  <ellipse cx="470" cy="1640" rx="420" ry="46" fill="#17201D" opacity=".25"/>
+  <use href="#cup" x="140" y="1040" width="760" height="620" style="color:#A9C26F"/>
+  <g id="steam6" stroke="#F7E9B8" opacity=".55"><use href="#st" x="420" y="1080"/><use href="#st" x="520" y="1040"/></g></g></svg>
+ <h2 id="h6" style="font-size:165px">今晚試試</h2><p id="brand" style="top:545px;font-size:84px;color:var(--orange)">Kettle &amp; Fog</p></section>
+
+<audio id="snd" src="assets/sound.wav" data-start="0" data-duration="15" data-track-index="1" data-volume="1"></audio>
+</div>
+<script>
+const NS="http://www.w3.org/2000/svg",tl=gsap.timeline({paused:true});let q=3;const r=()=>(q=q*16807%2147483647)/2147483647;for(let i=0;i<9;i++)r();
+// 1 the mistake: boiling water in, tea turns brown
+tl.fromTo("#h1",{scale:1.07,transformOrigin:"0 0"},{scale:1,duration:.35,ease:"power3.out"},0)
+ .to("#cup1",{color:"#7A4A22",duration:1.5,ease:"power1.in"},.35).fromTo("#pour1",{scaleX:1},{scaleX:.86,duration:.18,repeat:12,yoyo:true,ease:"sine.inOut",svgOrigin:"628 1130"},0)
+ .fromTo("#steam1",{y:190},{y:130,duration:2.5,ease:"none"},0).fromTo("#c1",{scale:1},{scale:1.1,duration:2.5,ease:"power1.in",svgOrigin:"470 1200"},0);
+// 2 inside the cup: a rolling boil
+for(let i=0;i<34;i++){const c=document.createElementNS(NS,"circle"),x=40+r()*1000,s=12+r()*46;c.setAttribute("cx",x);c.setAttribute("cy",2000);c.setAttribute("r",s);c.setAttribute("opacity",.12+r()*.3);document.querySelector("#bub").append(c);
+ const d=.8+r()*.9;tl.fromTo(c,{y:-r()*900,x:0},{y:-2100,x:(r()-.5)*160,duration:d+.9,ease:"power1.in"},2.5+r()*.7)}
+[[180,1420,30],[600,1330,-20],[360,1480,10],[700,1500,60],[130,1640,-35],[520,1700,25]].forEach(([x,y,a],i)=>{const g=document.createElementNS(NS,"use");g.setAttribute("href","#lf");g.setAttribute("fill","#9DB86A");document.querySelector("#lvs").append(g);
+ tl.fromTo(g,{x,y,rotation:a,scale:2.1,fill:"#9DB86A"},{y:y-130,rotation:a+(i%2?130:-130),scaleX:1.7,scaleY:.8,fill:"#2B1A0C",duration:2.4,ease:"sine.inOut"},2.5)});
+tl.fromTo("#hot",{scale:.8,transformOrigin:"0 100%"},{scale:1,duration:.3,ease:"back.out(2)"},2.5).to("#hot",{x:7,duration:.05,repeat:43,yoyo:true,ease:"none"},2.8)
+ .fromTo("#h2",{y:50,opacity:0},{y:0,opacity:1,duration:.25,ease:"power3.out"},2.65);
+// 3 the fix: click, lid, steam escapes
+tl.fromTo("#h3",{x:-60,opacity:0},{x:0,opacity:1,duration:.22,ease:"power3.out"},5)
+ .fromTo("#sw",{rotation:-14,svgOrigin:"672 1611"},{rotation:14,duration:.08,ease:"power4.in"},5.42).to("#glow",{fill:"#5b625f",duration:.05},5.5)
+ .fromTo("#c3",{y:0},{y:9,duration:.05,repeat:1,yoyo:true},5.5)
+ .to("#lid",{rotation:-62,svgOrigin:"318 1036",duration:.4,ease:"back.out(1.6)"},5.85).fromTo("#steam3",{y:140,opacity:0},{y:60,opacity:.95,duration:1.05,ease:"power2.out"},5.92)
+ .fromTo("#c3",{scale:1},{scale:1.05,duration:1.2,ease:"none",svgOrigin:"510 1660"},5.75);
+// 4 three minutes in 2.4 seconds, the heat colour gives way to green
+const k={s:180};tl.fromTo("#h4",{y:-50,opacity:0},{y:0,opacity:1,duration:.22,ease:"power3.out"},7)
+ .to(k,{s:0,duration:2.4,ease:"none",onUpdate(){const s=Math.round(k.s);document.querySelector("#clock").textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}},7.1)
+ .fromTo("#ring",{strokeDashoffset:0,rotation:-90,svgOrigin:"500 1130"},{strokeDashoffset:1809.6,duration:2.4,ease:"none"},7.1)
+ .fromTo("#cool",{attr:{r:300}},{attr:{r:1500},duration:2.4,ease:"power1.inOut"},7.1).fromTo("#clock",{scale:1},{scale:1.14,duration:.12,repeat:1,yoyo:true},9.5);
+// 5 from above: the good pour
+tl.fromTo("#h5",{x:-60,opacity:0},{x:0,opacity:1,duration:.22,ease:"power3.out"},9.8).fromTo("#fill",{attr:{r:40,cx:620,cy:1060}},{attr:{r:392,cx:540,cy:1160},duration:1.3,ease:"power2.out"},9.95)
+ .fromTo("#pour5",{x:420,y:-460},{x:0,y:0,duration:.16,ease:"none"},9.82).to("#pour5",{x:-60,y:65,scale:0,svgOrigin:"625 1058",duration:.25,ease:"power2.in"},11.6)
+ .fromTo("#swirl",{rotation:-70,scale:.5,opacity:0,svgOrigin:"540 1160"},{rotation:50,scale:1,opacity:1,duration:2.2,ease:"power2.out"},10)
+ .fromTo("#c5",{scale:1.12},{scale:1,duration:2.4,ease:"power2.out",svgOrigin:"540 1160"},9.8);
+document.querySelectorAll("#rip circle").forEach((c,i)=>tl.fromTo(c,{attr:{r:30},opacity:.9},{attr:{r:290},opacity:0,duration:.8,repeat:1,ease:"power1.out"},10+i*.27));
+// 6 the same cup as the opening, done right
+tl.fromTo("#h6",{y:50,opacity:0},{y:0,opacity:1,duration:.3,ease:"power3.out"},12.25).fromTo("#brand",{opacity:0,y:30},{opacity:1,y:0,duration:.3,ease:"power3.out"},12.75)
+ .fromTo("#c6",{scale:1.1},{scale:1,duration:2.8,ease:"power2.out",svgOrigin:"470 1200"},12.2).fromTo("#steam6",{y:110},{y:50,duration:2.8,ease:"none"},12.2);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>

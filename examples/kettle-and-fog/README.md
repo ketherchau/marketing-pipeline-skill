@@ -7,7 +7,7 @@ One run of the skill, from brand file to finished drafts. The tea shop and its v
 | 1 Brand | [design.md](design.md) |
 | 2 Research | [research/posts.csv](research/posts.csv), sample numbers |
 | 3 Script | [script.md](content/burnt-green-tea/script.md) |
-| 4 Video | [final.mp4](content/burnt-green-tea/final.mp4), its [source](content/burnt-green-tea/edit/index.html), [sound](content/burnt-green-tea/edit/sound.py) and [eight-frame check](content/burnt-green-tea/edit/sheet.jpg) |
+| 4 Video | [final.mp4](content/burnt-green-tea/final.mp4) and [繁體中文](content/burnt-green-tea/final.zh-TW.mp4), its [source](content/burnt-green-tea/edit/index.html), [sound](content/burnt-green-tea/edit/sound.py) and [eight-frame check](content/burnt-green-tea/edit/sheet.jpg) |
 | 5 Posts | [Threads](content/burnt-green-tea/posts/threads.md), [X](content/burnt-green-tea/posts/x.md), [Instagram](content/burnt-green-tea/posts/instagram.md) |
 | 6 Publish | [calendar.md](calendar.md), stopped at "drafted" |
 
@@ -23,5 +23,5 @@ ok   threads.md [196]
 ok   x.md [110]
 ```
 
-To render it again, start a HyperFrames project, copy in `index.html` and `sound.py`, put [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) at `assets/fonts/Bric.ttf`, run `python3 sound.py`, then `npx hyperframes render`.
+To render it again, start a HyperFrames project, copy in `index.html` and `sound.py`, put [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) at `assets/fonts/Bric.ttf`, run `python3 sound.py`, then `npx hyperframes render`. For the 繁體中文 version, use `index.zh-TW.html` as `index.html` and add [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC) at `assets/fonts/NotoTC.ttf`.
 The sound in `final.mp4` was also levelled to about -14 LUFS with ffmpeg's `loudnorm` filter before rendering.

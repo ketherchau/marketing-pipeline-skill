@@ -67,7 +67,8 @@ def build(code: str, t: dict) -> str:
     refs = "\n".join(f"- [{n}]({u}): {d}" for (n, u), d in zip(REFS, t["refs"]))
     tools = "\n".join(f"- [{n}]({u}): {d}" for (n, u), d in zip(TOOLS, t["tools"]))
     example = f"{base}examples/kettle-and-fog/"
-    run = " ·\n  ".join(f'<a href="{example}{u}">{n}</a>' for n, u in zip(t["run"], RUN))
+    film = ".zh-TW" if code == "zh-TW" else ""  # the sample video exists in English and 繁體中文
+    run = " ·\n  ".join(f'<a href="{example}{u}">{n}</a>' for n, u in zip(t["run"], RUN)).replace("index.html", f"index{film}.html")
     text = f'''<p align="center"><img src="{docs}banner.jpg" alt="{t["alt_banner"]}" width="860"></p>
 
 <h1 align="center">Marketing Pipeline</h1>
@@ -128,10 +129,10 @@ def build(code: str, t: dict) -> str:
   {run}
 </p>
 
-<p align="center"><a href="{example}content/burnt-green-tea/final.mp4"><img src="{docs}sample.gif" alt="{t["alt_sample"]}" width="300"></a></p>
+<p align="center"><a href="{example}content/burnt-green-tea/final{film}.mp4"><img src="{docs}sample{film}.gif" alt="{t["alt_sample"]}" width="300"></a></p>
 <p align="center"><sub>{t["cap_sample"]}</sub></p>
 
-<p align="center"><img src="{example}content/burnt-green-tea/edit/sheet.jpg" alt="{t["alt_check"]}" width="620"></p>
+<p align="center"><img src="{example}content/burnt-green-tea/edit/sheet{film}.jpg" alt="{t["alt_check"]}" width="620"></p>
 <p align="center"><sub>{t["cap_check"]}</sub></p>
 
 <p align="center"><img src="{docs}images/approval.png" alt="{t["alt_ok"]}" width="620"></p>
