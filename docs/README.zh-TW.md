@@ -100,7 +100,7 @@
   <a href="../examples/kettle-and-fog/design.md">品牌規則</a> ·
   <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">腳本</a> ·
   <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.zh-TW.html">短片原始檔</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">三則貼文</a> ·
+  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts/zh-TW">三則貼文</a> ·
   <a href="../examples/kettle-and-fog/README.md">整個過程</a>
 </p>
 

@@ -8,7 +8,7 @@ One run of the skill, from brand file to finished drafts. The tea shop and its v
 | 2 Research | [research/posts.csv](research/posts.csv), sample numbers |
 | 3 Script | [script.md](content/burnt-green-tea/script.md) |
 | 4 Video | [final.mp4](content/burnt-green-tea/final.mp4) and [繁體中文](content/burnt-green-tea/final.zh-TW.mp4), its [source](content/burnt-green-tea/edit/index.html), [sound](content/burnt-green-tea/edit/sound.py) and [eight-frame check](content/burnt-green-tea/edit/sheet.jpg) |
-| 5 Posts | [Threads](content/burnt-green-tea/posts/threads.md), [X](content/burnt-green-tea/posts/x.md), [Instagram](content/burnt-green-tea/posts/instagram.md) |
+| 5 Posts | [Threads](content/burnt-green-tea/posts/threads.md), [X](content/burnt-green-tea/posts/x.md), [Instagram](content/burnt-green-tea/posts/instagram.md), and in 繁體中文: [Threads](content/burnt-green-tea/posts/zh-TW/threads.md), [X](content/burnt-green-tea/posts/zh-TW/x.md), [Instagram](content/burnt-green-tea/posts/zh-TW/instagram.md) |
 | 6 Publish | [calendar.md](calendar.md), stopped at "drafted" |
 
 Claude Code did the work with the [HyperFrames](https://github.com/heygen-com/hyperframes) skill. Because the brand is invented, Claude also made the choices the skill normally leaves to you: the brand rules and the script. The sound is made by a short Python script, so there is no music licence to clear.

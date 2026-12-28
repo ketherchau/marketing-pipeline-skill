@@ -67,8 +67,10 @@ def build(code: str, t: dict) -> str:
     refs = "\n".join(f"- [{n}]({u}): {d}" for (n, u), d in zip(REFS, t["refs"]))
     tools = "\n".join(f"- [{n}]({u}): {d}" for (n, u), d in zip(TOOLS, t["tools"]))
     example = f"{base}examples/kettle-and-fog/"
-    film = ".zh-TW" if code == "zh-TW" else ""  # the sample video exists in English and 繁體中文
-    run = " ·\n  ".join(f'<a href="{example}{u}">{n}</a>' for n, u in zip(t["run"], RUN)).replace("index.html", f"index{film}.html")
+    film = ".zh-TW" if code == "zh-TW" else ""  # the sample run exists in English and 繁體中文
+    run = " ·\n  ".join(f'<a href="{example}{u}">{n}</a>' for n, u in zip(t["run"], RUN))
+    if film:
+        run = run.replace("index.html", "index.zh-TW.html").replace("/posts\"", "/posts/zh-TW\"")
     text = f'''<p align="center"><img src="{docs}banner.jpg" alt="{t["alt_banner"]}" width="860"></p>
 
 <h1 align="center">Marketing Pipeline</h1>
