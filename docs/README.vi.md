@@ -95,57 +95,33 @@ Thiết lập marketing cho tôi bằng skill marketing-pipeline (https://github
 <a id="see-it-work"></a>
 ## Xem thực tế
 
-"Kettle & Fog" là tiệm trà hư cấu. Các con số chỉ là ví dụ. Video 15 giây này là kết quả của một lần chạy skill thật trong Claude Code, làm bằng HyperFrames. Không có gì được đăng lên. Bạn có thể mở mọi file của lần chạy:
+Bốn video ngắn làm bằng skill này. Video trà bằng tiếng Anh, các video Matcha bằng tiếng Trung phồn thể. Nhấp vào một video để xem có âm thanh.
 
 <p align="center">
-  <a href="../examples/kettle-and-fog/design.md">Quy tắc thương hiệu</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">Kịch bản</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">Mã nguồn video</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">Ba bài đăng</a> ·
-  <a href="../examples/kettle-and-fog/README.md">Toàn bộ quá trình</a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#tea"><img src="sample.gif" alt="Video mẫu: nước sôi làm hỏng tách trà xanh, ấm được tắt, đồng hồ đếm ngược ba phút, rồi rót một tách trà ngon" title="Bạn đang làm cháy trà xanh" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" title="Matcha, bản hoạt hình" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-flow"><img src="matcha-flow.webp" alt="Video Matcha như thật: một phụ nữ ngập ngừng trước điện thoại ở bàn ăn, bốn lựa chọn từ A đến D hiện ra, rồi một người đàn ông ngồi xuống chiếc ghế trống trước hai tách trà" title="Matcha, hình ảnh như thật" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-five"><img src="matcha-five.webp" alt="Video Matcha như thật: ngọn lửa tắt, mười hai viên đá sáng lên, chín khối gỗ vào đúng chỗ, các hành tinh bằng đồng thẳng hàng và hai sợi sáng chạm nhau, rồi sữa và matcha xoáy vào nhau trong một chiếc bát" title="Matcha, một câu hỏi, năm câu trả lời" width="165"></a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#tea"><img src="sample.gif" alt="Video mẫu: nước sôi làm hỏng tách trà xanh, ấm được tắt, đồng hồ đếm ngược ba phút, rồi rót một tách trà ngon" width="300"></a></p>
-<p align="center"><sub>Nhấn để xem toàn bộ video, có âm thanh.</sub></p>
+| Video | Thời lượng | Cho thấy điều gì | Làm bằng |
+| --- | --- | --- | --- |
+| 1. **Bạn đang làm cháy trà xanh** | 15 giây | Trọn một lần chạy, từ quy tắc thương hiệu đến bản nháp, cho một tiệm trà hư cấu | HyperFrames |
+| 2. **Matcha, bản hoạt hình** | 21 giây | Một sản phẩm thật, từng tuyên bố đều được kiểm tra | HyperFrames |
+| 3. **Matcha, hình ảnh như thật** | 27 giây | Con người và căn phòng trông như thật | Google Flow (120 tín dụng) |
+| 4. **Matcha, một câu hỏi, năm câu trả lời** | 23 giây | Giới thiệu một tính năng bằng đồ vật, không có người | Google Flow (90 tín dụng) |
+
+### Mỗi video được làm thế nào
+
+1. **Bạn đang làm cháy trà xanh:** Video 15 giây này là kết quả của một lần chạy skill thật trong Claude Code, làm bằng HyperFrames. Không có gì được đăng lên. "Kettle & Fog" là tiệm trà hư cấu. Các con số chỉ là ví dụ.<br>[Quy tắc thương hiệu](../examples/kettle-and-fog/design.md) · [Kịch bản](../examples/kettle-and-fog/content/burnt-green-tea/script.md) · [Mã nguồn video](../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html) · [Ba bài đăng](../examples/kettle-and-fog/content/burnt-green-tea/posts) · [Toàn bộ quá trình](../examples/kettle-and-fog/README.md)
+2. **Matcha, bản hoạt hình:** Một sản phẩm thật: [Matcha](https://github.com/ketherchau/matcha-skill), skill hẹn hò cho trợ lý AI của cùng tác giả (từ 18 tuổi). Skill lấy màu từ trang web, kiểm tra từng tuyên bố, đưa ra ba kịch bản rồi làm kịch bản mà tác giả chọn. Video hỏi: "Nếu AI tìm người yêu cho bạn, bước nào bạn sẽ không bao giờ giao cho nó?"<br>[Kịch bản](../examples/matcha/script.md) · [Mã nguồn video](../examples/matcha/edit/index.html) · [Ba bài đăng](../examples/matcha/posts) · [Toàn bộ quá trình](../examples/matcha/README.md)
+3. **Matcha, hình ảnh như thật:** Vẫn câu hỏi đó, lần này với hình ảnh như thật từ Google Flow. Cần năm clip và 120 tín dụng, trong đó một clip phải làm lại vì hơi nước trông như khói. Chữ được thêm khi dựng nên không bị méo.<br>[Kịch bản](../examples/matcha-flow/script.md) · [Mã nguồn video](../examples/matcha-flow/edit/index.html) · [Ba bài đăng](../examples/matcha-flow/posts) · [Toàn bộ quá trình](../examples/matcha-flow/README.md)
+4. **Matcha, một câu hỏi, năm câu trả lời:** Giới thiệu một tính năng bằng một câu hỏi: hai bạn có hợp nhau không? Năm cảnh cận tượng trưng cho năm hệ thống mà Matcha so sánh, không có người trong hình. Cần bảy clip và 90 tín dụng Google Flow, không phải làm lại clip nào. Phân tích của Matcha chỉ để vui, không phải lời tiên đoán.<br>[Kịch bản](../examples/matcha-five/script.md) · [Mã nguồn video](../examples/matcha-five/edit/index.html) · [Ba bài đăng](../examples/matcha-five/posts) · [Toàn bộ quá trình](../examples/matcha-five/README.md)
+
+### Những gì bạn thấy trong quá trình
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Tám khung hình của một video trà xanh ngắn trong một ảnh" width="620"></p>
-<p align="center"><sub>Skill tự kiểm tra video đó: thời lượng và âm thanh đều đạt, tám khung hình được gộp vào một ảnh để xem lại.</sub></p>
-
-Và một sản phẩm thật: [Matcha](https://github.com/ketherchau/matcha-skill), skill hẹn hò cho trợ lý AI của cùng tác giả (từ 18 tuổi). Skill lấy màu từ trang web, kiểm tra từng tuyên bố, đưa ra ba kịch bản rồi làm kịch bản mà tác giả chọn.
-
-<p align="center">
-  <a href="../examples/matcha/script.md">Kịch bản</a> ·
-  <a href="../examples/matcha/edit/index.html">Mã nguồn video</a> ·
-  <a href="../examples/matcha/posts">Ba bài đăng</a> ·
-  <a href="../examples/matcha/README.md">Toàn bộ quá trình</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" width="300"></a></p>
-<p align="center"><sub>Bằng tiếng Trung phồn thể: "Nếu AI tìm người yêu cho bạn, bước nào bạn sẽ không bao giờ giao cho nó?" Nhấn để xem có âm thanh.</sub></p>
-
-Vẫn câu hỏi đó, lần này với hình ảnh như thật từ Google Flow. Cần năm clip và 120 tín dụng, trong đó một clip phải làm lại vì hơi nước trông như khói.
-
-<p align="center">
-  <a href="../examples/matcha-flow/script.md">Kịch bản</a> ·
-  <a href="../examples/matcha-flow/edit/index.html">Mã nguồn video</a> ·
-  <a href="../examples/matcha-flow/posts">Ba bài đăng</a> ·
-  <a href="../examples/matcha-flow/README.md">Toàn bộ quá trình</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-flow"><img src="matcha-flow.webp" alt="Video Matcha như thật: một phụ nữ ngập ngừng trước điện thoại ở bàn ăn, bốn lựa chọn từ A đến D hiện ra, rồi một người đàn ông ngồi xuống chiếc ghế trống trước hai tách trà" width="300"></a></p>
-<p align="center"><sub>27 giây, tiếng Trung phồn thể. Chữ được thêm khi dựng nên không bị méo. Nhấp để nghe tiếng.</sub></p>
-
-Thêm một video nữa, lần này về một tính năng: hai bạn có hợp nhau không? Năm cảnh cận tượng trưng cho năm hệ thống mà Matcha so sánh, không có người trong hình. Cần bảy clip và 90 tín dụng Google Flow, không phải làm lại clip nào.
-
-<p align="center">
-  <a href="../examples/matcha-five/script.md">Kịch bản</a> ·
-  <a href="../examples/matcha-five/edit/index.html">Mã nguồn video</a> ·
-  <a href="../examples/matcha-five/posts">Ba bài đăng</a> ·
-  <a href="../examples/matcha-five/README.md">Toàn bộ quá trình</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-five"><img src="matcha-five.webp" alt="Video Matcha như thật: ngọn lửa tắt, mười hai viên đá sáng lên, chín khối gỗ vào đúng chỗ, các hành tinh bằng đồng thẳng hàng và hai sợi sáng chạm nhau, rồi sữa và matcha xoáy vào nhau trong một chiếc bát" width="300"></a></p>
-<p align="center"><sub>23 giây, tiếng Trung phồn thể, phát lặp lại. Phân tích của Matcha chỉ để vui, không phải lời tiên đoán. Nhấp để nghe tiếng.</sub></p>
+<p align="center"><sub>Skill tự kiểm tra video trà: thời lượng và âm thanh đều đạt, tám khung hình được gộp vào một ảnh để xem lại.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Cuộc trò chuyện: trợ lý cho xem bài đã xong cùng tài khoản, giờ đăng, nhãn AI và chờ đồng ý" width="620"></p>
 <p align="center"><sub>Trước khi đăng, bạn thấy rõ đăng gì, ở đâu và khi nào. (Minh họa)</sub></p>

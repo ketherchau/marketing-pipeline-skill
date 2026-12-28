@@ -95,57 +95,33 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 <a id="see-it-work"></a>
 ## 実例
 
-「Kettle & Fog」は架空のお茶屋で、数字は見本です。 この 15 秒の動画は、Claude Code で実際にスキルを動かして HyperFrames で作ったものです。どこにも投稿していません。途中でできたファイルはすべて開けます。
+このスキルで作った四本の短い動画です。緑茶の動画は英語、Matcha の動画は繁体字中国語です。クリックすると音声付きで見られます。
 
 <p align="center">
-  <a href="../examples/kettle-and-fog/design.md">ブランドルール</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">台本</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">動画のソース</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">三つの投稿</a> ·
-  <a href="../examples/kettle-and-fog/README.md">全体の流れ</a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#tea"><img src="sample.gif" alt="見本動画：熱湯で緑茶が台無しになり、ケトルを切って三分待ち、おいしい一杯を注ぐ" title="その緑茶、熱すぎます" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" title="Matcha、アニメーション" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-flow"><img src="matcha-flow.webp" alt="実写風の Matcha 動画：食卓でスマートフォンを前に迷う女性、A から D の選択肢、二つの湯のみの前の空いた椅子に座る男性" title="Matcha、実写風" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-five"><img src="matcha-five.webp" alt="実写風の Matcha 動画：炎が消え、十二の石が光り、九つの木のブロックが収まり、真鍮の惑星が一列に並び、二本の光の糸がつながり、最後に牛乳と抹茶が一つの碗で渦を巻く" title="Matcha、一つの問いに五つの答え" width="165"></a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#tea"><img src="sample.gif" alt="見本動画：熱湯で緑茶が台無しになり、ケトルを切って三分待ち、おいしい一杯を注ぐ" width="300"></a></p>
-<p align="center"><sub>選ぶと、音付きの動画全体を見られます。</sub></p>
+| 動画 | 長さ | 見どころ | 制作ツール |
+| --- | --- | --- | --- |
+| 1. **その緑茶、熱すぎます** | 15 秒 | 架空のお茶屋で、ブランドルールから投稿の下書きまでの全工程 | HyperFrames |
+| 2. **Matcha、アニメーション** | 21 秒 | 実在の製品。うたい文句を一つずつ確認 | HyperFrames |
+| 3. **Matcha、実写風** | 27 秒 | 実写風の人物と部屋 | Google Flow (120 クレジット) |
+| 4. **Matcha、一つの問いに五つの答え** | 23 秒 | 人物を出さず、物だけで機能を紹介 | Google Flow (90 クレジット) |
+
+### それぞれの作り方
+
+1. **その緑茶、熱すぎます：** この 15 秒の動画は、Claude Code で実際にスキルを動かして HyperFrames で作ったものです。どこにも投稿していません。「Kettle & Fog」は架空のお茶屋で、数字は見本です。<br>[ブランドルール](../examples/kettle-and-fog/design.md) · [台本](../examples/kettle-and-fog/content/burnt-green-tea/script.md) · [動画のソース](../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html) · [三つの投稿](../examples/kettle-and-fog/content/burnt-green-tea/posts) · [全体の流れ](../examples/kettle-and-fog/README.md)
+2. **Matcha、アニメーション：** 実在の製品の例です。[Matcha](https://github.com/ketherchau/matcha-skill) は、同じ作者による AI アシスタント向けの出会いスキルです（18 歳以上）。サイトから配色を取り、うたい文句を一つずつ確かめ、台本を三つ出し、作者が選んだものを動画にしました。動画の問いは「AI が相手を探すなら、絶対に任せないのはどの段階？」です。<br>[台本](../examples/matcha/script.md) · [動画のソース](../examples/matcha/edit/index.html) · [三つの投稿](../examples/matcha/posts) · [全体の流れ](../examples/matcha/README.md)
+3. **Matcha、実写風：** 同じ問いを、今度は Google Flow で生成した実写風の映像で作りました。生成は 5 回、120 クレジットです。うち 1 回は、湯気が煙のように見えたための作り直しです。文字は編集で加えたので、文字化けはありません。<br>[台本](../examples/matcha-flow/script.md) · [動画のソース](../examples/matcha-flow/edit/index.html) · [三つの投稿](../examples/matcha-flow/posts) · [全体の流れ](../examples/matcha-flow/README.md)
+4. **Matcha、一つの問いに五つの答え：** 「二人の相性は？」という問いで機能を紹介します。Matcha が比べる五つの占術を、人物の出ない五つの接写で表しました。生成は 7 本、Google Flow の 90 クレジットで、作り直しはありません。Matcha の相性分析は楽しむためのもので、予言ではありません。<br>[台本](../examples/matcha-five/script.md) · [動画のソース](../examples/matcha-five/edit/index.html) · [三つの投稿](../examples/matcha-five/posts) · [全体の流れ](../examples/matcha-five/README.md)
+
+### 途中で目にするもの
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="緑茶の短い動画の八コマを一枚にまとめた画像" width="620"></p>
-<p align="center"><sub>この動画に対するスキルの確認結果です。長さと音は合格。八コマを一枚にまとめて見直せます。</sub></p>
-
-実在の製品の例もあります。[Matcha](https://github.com/ketherchau/matcha-skill) は、同じ作者による AI アシスタント向けの出会いスキルです（18 歳以上）。サイトから配色を取り、うたい文句を一つずつ確かめ、台本を三つ出し、作者が選んだものを動画にしました。
-
-<p align="center">
-  <a href="../examples/matcha/script.md">台本</a> ·
-  <a href="../examples/matcha/edit/index.html">動画のソース</a> ·
-  <a href="../examples/matcha/posts">三つの投稿</a> ·
-  <a href="../examples/matcha/README.md">全体の流れ</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha"><img src="matcha.gif" alt="Matcha の動画：一杯の抹茶、A から D の選択肢、「承認」を押して初めて送られるメッセージの下書き" width="300"></a></p>
-<p align="center"><sub>繁体字中国語の動画です。「AI が相手を探すなら、絶対に任せないのはどの段階？」選ぶと音付きで見られます。</sub></p>
-
-同じ問いを、今度は Google Flow で生成した実写風の映像で作りました。生成は 5 回、120 クレジットです。うち 1 回は、湯気が煙のように見えたための作り直しです。
-
-<p align="center">
-  <a href="../examples/matcha-flow/script.md">台本</a> ·
-  <a href="../examples/matcha-flow/edit/index.html">動画のソース</a> ·
-  <a href="../examples/matcha-flow/posts">三つの投稿</a> ·
-  <a href="../examples/matcha-flow/README.md">全体の流れ</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-flow"><img src="matcha-flow.webp" alt="実写風の Matcha 動画：食卓でスマートフォンを前に迷う女性、A から D の選択肢、二つの湯のみの前の空いた椅子に座る男性" width="300"></a></p>
-<p align="center"><sub>27 秒、繁体字中国語。文字は編集で加えたので、文字化けはありません。クリックすると音声付きで再生できます。</sub></p>
-
-もう一本は機能の紹介です。二人の相性は？ Matcha が比べる五つの占術を、人物の出ない五つの接写で表しました。生成は 7 本、Google Flow の 90 クレジットで、作り直しはありません。
-
-<p align="center">
-  <a href="../examples/matcha-five/script.md">台本</a> ·
-  <a href="../examples/matcha-five/edit/index.html">動画のソース</a> ·
-  <a href="../examples/matcha-five/posts">三つの投稿</a> ·
-  <a href="../examples/matcha-five/README.md">全体の流れ</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-five"><img src="matcha-five.webp" alt="実写風の Matcha 動画：炎が消え、十二の石が光り、九つの木のブロックが収まり、真鍮の惑星が一列に並び、二本の光の糸がつながり、最後に牛乳と抹茶が一つの碗で渦を巻く" width="300"></a></p>
-<p align="center"><sub>23 秒、繁体字中国語。繰り返し再生できます。Matcha の相性分析は楽しむためのもので、予言ではありません。クリックすると音声付きで再生できます。</sub></p>
+<p align="center"><sub>緑茶の動画に対するスキルの確認結果です。長さと音は合格。八コマを一枚にまとめて見直せます。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="チャット：完成した投稿、アカウント、時刻、AI ラベルを見せて承認を待つアシスタント" width="620"></p>
 <p align="center"><sub>公開の前に、何を、どこに、いつ出すかを確認できます。（イメージ）</sub></p>

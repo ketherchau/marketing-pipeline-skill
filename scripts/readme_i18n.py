@@ -73,14 +73,26 @@ def build(code: str, t: dict) -> str:
     tools = "\n".join(f"- [{n}]({u}): {d}" for (n, u), d in zip(TOOLS, t["tools"]))
     example = f"{base}examples/kettle-and-fog/"
     film = ".zh-TW" if code == "zh-TW" else ""  # the sample run exists in English and 繁體中文
-    run = " ·\n  ".join(f'<a href="{example}{u}">{n}</a>' for n, u in zip(t["run"], RUN))
-    real = f"{base}examples/matcha/"
-    real_run = " ·\n  ".join(f'<a href="{real}{u}">{n}</a>' for n, u in zip(t["run"][1:], REAL_RUN))
-    flow = f"{base}examples/matcha-flow/"
-    flow_run = real_run.replace(real, flow)
-    five_run = real_run.replace(real, f"{base}examples/matcha-five/")
+    tea_run = [x.replace("index.html", f"index{film}.html") if film else x for x in RUN]
     if film:
-        run = run.replace("index.html", "index.zh-TW.html").replace("/posts\"", "/posts/zh-TW\"")
+        tea_run = [x + "/zh-TW" if x.endswith("/posts") else x for x in tea_run]
+    matcha = f"{base}examples/matcha"
+    names = [W[code]["tea_zh" if film else "tea"][0], *(W[code][k][0] for k in ("matcha", "flow", "five"))]
+    previews = [f"sample{film}.gif", "matcha.gif", "matcha-flow.webp", "matcha-five.webp"]
+    anchors = ["tea" + film.replace(".", "-"), "matcha", "matcha-flow", "matcha-five"]
+    alts = [t[k] for k in ("alt_sample", "alt_real", "alt_flow", "alt_five")]
+    # plain images, not a table: they wrap two by two on a phone
+    gallery = "\n".join(f'  <a href="{watch}#{a}"><img src="{docs}{p}" alt="{alt}" title="{n}" width="165"></a>'
+                        for n, p, a, alt in zip(names, previews, anchors, alts))
+    opens = [zip(t["run"], [example + u for u in tea_run]),
+             *(zip(t["run"][1:], [f"{matcha}{x}/{u}" for u in REAL_RUN]) for x in ("", "-flow", "-five"))]
+    tools_used = ["HyperFrames", "HyperFrames", *(f"Google Flow ({t['credits'].format(n=n)})" for n in (120, 90))]
+    films = table(t["film_head"], [[f"{i}. **{n}**", t["seconds"].format(n=s), d, m]
+                                   for i, (n, s, d, m) in enumerate(zip(names, (15, 21, 27, 23), t["film_shows"], tools_used), 1)])
+    colon = "：" if code in ("zh-TW", "zh-CN", "ja") else " :" if code == "fr" else ":"
+    notes = [t[k] for k in ("run_note", "real_note", "flow_note", "five_note")]
+    made = "\n".join(f"{i}. **{n}{colon}** {note}<br>{' · '.join(f'[{a}]({u})' for a, u in o)}"
+                     for i, (n, note, o) in enumerate(zip(names, notes, opens), 1))
     text = f'''<p align="center"><img src="{docs}banner.jpg" alt="{t["alt_banner"]}" width="860"></p>
 
 <h1 align="center">Marketing Pipeline</h1>
@@ -135,44 +147,22 @@ def build(code: str, t: dict) -> str:
 <a id="see-it-work"></a>
 ## {t["h_see"]}
 
-{t["see_note"]} {t["run_note"]}
+{t["see_note"]}
 
 <p align="center">
-  {run}
+{gallery}
 </p>
 
-<p align="center"><a href="{watch}#tea{film.replace(".", "-")}"><img src="{docs}sample{film}.gif" alt="{t["alt_sample"]}" width="300"></a></p>
-<p align="center"><sub>{t["cap_sample"]}</sub></p>
+{films}
+
+### {t["h_made"]}
+
+{made}
+
+### {t["h_inside"]}
 
 <p align="center"><img src="{example}content/burnt-green-tea/edit/sheet{film}.jpg" alt="{t["alt_check"]}" width="620"></p>
 <p align="center"><sub>{t["cap_check"]}</sub></p>
-
-{t["real_note"]}
-
-<p align="center">
-  {real_run}
-</p>
-
-<p align="center"><a href="{watch}#matcha"><img src="{docs}matcha.gif" alt="{t["alt_real"]}" width="300"></a></p>
-<p align="center"><sub>{t["cap_real"]}</sub></p>
-
-{t["flow_note"]}
-
-<p align="center">
-  {flow_run}
-</p>
-
-<p align="center"><a href="{watch}#matcha-flow"><img src="{docs}matcha-flow.webp" alt="{t["alt_flow"]}" width="300"></a></p>
-<p align="center"><sub>{t["cap_flow"]}</sub></p>
-
-{t["five_note"]}
-
-<p align="center">
-  {five_run}
-</p>
-
-<p align="center"><a href="{watch}#matcha-five"><img src="{docs}matcha-five.webp" alt="{t["alt_five"]}" width="300"></a></p>
-<p align="center"><sub>{t["cap_five"]}</sub></p>
 
 <p align="center"><img src="{docs}images/approval.png" alt="{t["alt_ok"]}" width="620"></p>
 <p align="center"><sub>{t["cap_ok"]}</sub></p>

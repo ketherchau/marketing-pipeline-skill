@@ -95,57 +95,33 @@ Mets en place mon marketing avec le skill marketing-pipeline (https://github.com
 <a id="see-it-work"></a>
 ## Voir le résultat
 
-« Kettle & Fog » est une boutique de thé fictive. Les chiffres sont des exemples. Cette vidéo de 15 secondes vient d'une vraie exécution du skill dans Claude Code, réalisée avec HyperFrames. Rien n'a été publié. Tous les fichiers produits peuvent être ouverts :
+Quatre courts films réalisés avec le skill. Celui sur le thé est en anglais, ceux de Matcha en chinois traditionnel. Cliquez sur l'un d'eux pour le voir avec le son.
 
 <p align="center">
-  <a href="../examples/kettle-and-fog/design.md">Règles de marque</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">Script</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">Source de la vidéo</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">Trois posts</a> ·
-  <a href="../examples/kettle-and-fog/README.md">Tout le processus</a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#tea"><img src="sample.gif" alt="Vidéo d'exemple : l'eau bouillante gâche un thé vert, on éteint la bouilloire, un minuteur de trois minutes défile et une bonne tasse est servie" title="Vous brûlez votre thé vert" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#matcha"><img src="matcha.gif" alt="Vidéo Matcha : un bol de matcha, quatre choix de A à D et un brouillon de message envoyé seulement après avoir touché Approuver" title="Matcha, en animation" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#matcha-flow"><img src="matcha-flow.webp" alt="Vidéo Matcha réaliste : une femme hésite devant son téléphone à table, quatre choix de A à D apparaissent, puis un homme s'assoit sur la chaise vide devant deux tasses" title="Matcha, en images réalistes" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#matcha-five"><img src="matcha-five.webp" alt="Vidéo Matcha réaliste : une flamme s'éteint, douze pierres s'allument, neuf blocs de bois se mettent en place, des planètes en laiton s'alignent et deux fils de lumière se rejoignent, puis le lait et le matcha tournoient dans un même bol" title="Matcha, cinq réponses à une question" width="165"></a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#tea"><img src="sample.gif" alt="Vidéo d'exemple : l'eau bouillante gâche un thé vert, on éteint la bouilloire, un minuteur de trois minutes défile et une bonne tasse est servie" width="300"></a></p>
-<p align="center"><sub>Sélectionnez-la pour voir la vidéo entière, avec le son.</sub></p>
+| Film | Durée | Ce qu'il montre | Réalisé avec |
+| --- | --- | --- | --- |
+| 1. **Vous brûlez votre thé vert** | 15 s | Un processus complet, des règles de marque aux brouillons, pour une boutique fictive | HyperFrames |
+| 2. **Matcha, en animation** | 21 s | Un vrai produit, dont chaque affirmation est vérifiée | HyperFrames |
+| 3. **Matcha, en images réalistes** | 27 s | Des personnes et une pièce d'aspect réaliste | Google Flow (120 crédits) |
+| 4. **Matcha, cinq réponses à une question** | 23 s | Une fonction expliquée avec des objets, sans personne | Google Flow (90 crédits) |
+
+### Comment chacun a été réalisé
+
+1. **Vous brûlez votre thé vert :** Cette vidéo de 15 secondes vient d'une vraie exécution du skill dans Claude Code, réalisée avec HyperFrames. Rien n'a été publié. « Kettle & Fog » est une boutique de thé fictive. Les chiffres sont des exemples.<br>[Règles de marque](../examples/kettle-and-fog/design.md) · [Script](../examples/kettle-and-fog/content/burnt-green-tea/script.md) · [Source de la vidéo](../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html) · [Trois posts](../examples/kettle-and-fog/content/burnt-green-tea/posts) · [Tout le processus](../examples/kettle-and-fog/README.md)
+2. **Matcha, en animation :** Un vrai produit : [Matcha](https://github.com/ketherchau/matcha-skill), une skill de rencontre pour assistants IA, du même auteur (18 ans et plus). La skill a repris les couleurs du site, vérifié chaque affirmation, proposé trois scripts et réalisé celui que l'auteur a choisi. Le film demande : « Si l'IA vous cherche quelqu'un, quelle étape ne lui confieriez-vous jamais ? »<br>[Script](../examples/matcha/script.md) · [Source de la vidéo](../examples/matcha/edit/index.html) · [Trois posts](../examples/matcha/posts) · [Tout le processus](../examples/matcha/README.md)
+3. **Matcha, en images réalistes :** La même question, cette fois avec des images réalistes de Google Flow. Il a fallu cinq clips et 120 crédits, dont une reprise parce que la vapeur ressemblait à de la fumée. Le texte a été ajouté au montage, donc aucune lettre déformée.<br>[Script](../examples/matcha-flow/script.md) · [Source de la vidéo](../examples/matcha-flow/edit/index.html) · [Trois posts](../examples/matcha-flow/posts) · [Tout le processus](../examples/matcha-flow/README.md)
+4. **Matcha, cinq réponses à une question :** Il présente une fonction par une question : êtes-vous compatibles ? Cinq gros plans représentent les cinq systèmes que Matcha compare, sans personne à l'image. Il a fallu sept clips et 90 crédits Google Flow, sans aucune reprise. Les lectures de Matcha sont là pour s'amuser, pas pour prédire.<br>[Script](../examples/matcha-five/script.md) · [Source de la vidéo](../examples/matcha-five/edit/index.html) · [Trois posts](../examples/matcha-five/posts) · [Tout le processus](../examples/matcha-five/README.md)
+
+### Ce que vous voyez en cours de route
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Huit images d'une courte vidéo sur le thé vert réunies en une" width="620"></p>
-<p align="center"><sub>La vérification de cette vidéo par le skill : durée et son sont validés, et huit images sont réunies en une seule pour être examinées.</sub></p>
-
-Et un vrai produit : [Matcha](https://github.com/ketherchau/matcha-skill), une skill de rencontre pour assistants IA, du même auteur (18 ans et plus). La skill a repris les couleurs du site, vérifié chaque affirmation, proposé trois scripts et réalisé celui que l'auteur a choisi.
-
-<p align="center">
-  <a href="../examples/matcha/script.md">Script</a> ·
-  <a href="../examples/matcha/edit/index.html">Source de la vidéo</a> ·
-  <a href="../examples/matcha/posts">Trois posts</a> ·
-  <a href="../examples/matcha/README.md">Tout le processus</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#matcha"><img src="matcha.gif" alt="Vidéo Matcha : un bol de matcha, quatre choix de A à D et un brouillon de message envoyé seulement après avoir touché Approuver" width="300"></a></p>
-<p align="center"><sub>En chinois traditionnel : « Si l'IA vous cherche quelqu'un, quelle étape ne lui confieriez-vous jamais ? » Sélectionnez-la pour la voir avec le son.</sub></p>
-
-La même question, cette fois avec des images réalistes de Google Flow. Il a fallu cinq clips et 120 crédits, dont une reprise parce que la vapeur ressemblait à de la fumée.
-
-<p align="center">
-  <a href="../examples/matcha-flow/script.md">Script</a> ·
-  <a href="../examples/matcha-flow/edit/index.html">Source de la vidéo</a> ·
-  <a href="../examples/matcha-flow/posts">Trois posts</a> ·
-  <a href="../examples/matcha-flow/README.md">Tout le processus</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#matcha-flow"><img src="matcha-flow.webp" alt="Vidéo Matcha réaliste : une femme hésite devant son téléphone à table, quatre choix de A à D apparaissent, puis un homme s'assoit sur la chaise vide devant deux tasses" width="300"></a></p>
-<p align="center"><sub>27 secondes, en chinois traditionnel. Le texte a été ajouté au montage, donc aucune lettre déformée. Cliquez pour le son.</sub></p>
-
-Encore un, cette fois sur une fonction : êtes-vous compatibles ? Cinq gros plans représentent les cinq systèmes que Matcha compare, sans personne à l'image. Il a fallu sept clips et 90 crédits Google Flow, sans aucune reprise.
-
-<p align="center">
-  <a href="../examples/matcha-five/script.md">Script</a> ·
-  <a href="../examples/matcha-five/edit/index.html">Source de la vidéo</a> ·
-  <a href="../examples/matcha-five/posts">Trois posts</a> ·
-  <a href="../examples/matcha-five/README.md">Tout le processus</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#matcha-five"><img src="matcha-five.webp" alt="Vidéo Matcha réaliste : une flamme s'éteint, douze pierres s'allument, neuf blocs de bois se mettent en place, des planètes en laiton s'alignent et deux fils de lumière se rejoignent, puis le lait et le matcha tournoient dans un même bol" width="300"></a></p>
-<p align="center"><sub>23 secondes, en chinois traditionnel, en boucle. Les lectures de Matcha sont là pour s'amuser, pas pour prédire. Cliquez pour le son.</sub></p>
+<p align="center"><sub>La vérification du film sur le thé par le skill : durée et son sont validés, et huit images sont réunies en une seule pour être examinées.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Une conversation : l'assistant montre un post terminé avec son compte, son heure et son étiquette IA, et attend un oui" width="620"></p>
 <p align="center"><sub>Avant toute publication, vous voyez exactement quoi, où et quand. (Illustration)</sub></p>

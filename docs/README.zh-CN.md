@@ -95,57 +95,33 @@
 <a id="see-it-work"></a>
 ## 实际效果
 
-“Kettle & Fog”是虚构的茶店，数字只是示范。 这个 15 秒短视频是在 Claude Code 实际运行技能的成果，用 HyperFrames 制作，没有发布到任何地方。过程中的每个文件都可以打开看：
+四个用这个技能制作的短视频。绿茶视频是英文，Matcha 视频是繁体中文。点一下可观看有声版本。
 
 <p align="center">
-  <a href="../examples/kettle-and-fog/design.md">品牌规则</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">脚本</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">视频源文件</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">三条帖子</a> ·
-  <a href="../examples/kettle-and-fog/README.md">整个过程</a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#tea"><img src="sample.gif" alt="示范短视频：滚水毁了一杯绿茶，然后关掉水壶，倒数三分钟，再泡出一杯好茶" title="你的绿茶烫坏了（英文版）" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha"><img src="matcha.gif" alt="Matcha 短视频：一碗抹茶、A 到 D 四个选项，以及一条按下“批准”才会发出的消息草稿" title="Matcha 动画版" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-flow"><img src="matcha-flow.webp" alt="写实版 Matcha 短视频：一位女士在餐桌前看着手机犹豫，出现 A 到 D 四个选项，最后一位男士在两杯茶前的空椅坐下" title="Matcha 写实版" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-five"><img src="matcha-five.webp" alt="写实版 Matcha 短视频：火焰熄灭、十二颗石头亮起、九块木头归位、黄铜行星排成一线、两条光线相接，最后牛奶和抹茶在同一个碗里转成一圈" title="Matcha：一个问题，五个答案" width="165"></a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#tea"><img src="sample.gif" alt="示范短视频：滚水毁了一杯绿茶，然后关掉水壶，倒数三分钟，再泡出一杯好茶" width="300"></a></p>
-<p align="center"><sub>点一下可观看有声的完整视频。</sub></p>
+| 短视频 | 时长 | 示范什么 | 制作工具 |
+| --- | --- | --- | --- |
+| 1. **你的绿茶烫坏了（英文版）** | 15 秒 | 虚构茶店的完整流程，从品牌规则到帖子草稿 | HyperFrames |
+| 2. **Matcha 动画版** | 21 秒 | 真实产品，逐项核对宣传说法 | HyperFrames |
+| 3. **Matcha 写实版** | 27 秒 | 写实的人物和房间 | Google Flow (120 点) |
+| 4. **Matcha：一个问题，五个答案** | 23 秒 | 用物件介绍一项功能，画面没有人物 | Google Flow (90 点) |
+
+### 每个视频是怎样做出来的
+
+1. **你的绿茶烫坏了（英文版）：** 这个 15 秒短视频是在 Claude Code 实际运行技能的成果，用 HyperFrames 制作，没有发布到任何地方。“Kettle & Fog”是虚构的茶店，数字只是示范。<br>[品牌规则](../examples/kettle-and-fog/design.md) · [脚本](../examples/kettle-and-fog/content/burnt-green-tea/script.md) · [视频源文件](../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html) · [三条帖子](../examples/kettle-and-fog/content/burnt-green-tea/posts) · [整个过程](../examples/kettle-and-fog/README.md)
+2. **Matcha 动画版：** 真实产品：[Matcha](https://github.com/ketherchau/matcha-skill)，同一位作者为 AI 助手做的交友技能（限 18 岁以上）。技能从网站取得配色、逐项核对宣传说法、提出三个脚本，再把作者选中的那个做成视频。视频问：“AI 帮你找对象，哪一步你不会交给它？”<br>[脚本](../examples/matcha/script.md) · [视频源文件](../examples/matcha/edit/index.html) · [三条帖子](../examples/matcha/posts) · [整个过程](../examples/matcha/README.md)
+3. **Matcha 写实版：** 同一个问题，这次改用 Google Flow 生成的写实画面：共生成五段，用了 120 点，其中一段是重做，因为第一次的蒸汽像烟。文字是剪辑时才加上的，所以没有乱码。<br>[脚本](../examples/matcha-flow/script.md) · [视频源文件](../examples/matcha-flow/edit/index.html) · [三条帖子](../examples/matcha-flow/posts) · [整个过程](../examples/matcha-flow/README.md)
+4. **Matcha：一个问题，五个答案：** 用一个问题介绍一项功能：你们合不合？五个特写代表 Matcha 比较的五套系统，画面没有人物。共生成七段，用了 90 点 Google Flow 点数，没有重做。Matcha 的分析仅供参考，不是预测。<br>[脚本](../examples/matcha-five/script.md) · [视频源文件](../examples/matcha-five/edit/index.html) · [三条帖子](../examples/matcha-five/posts) · [整个过程](../examples/matcha-five/README.md)
+
+### 过程中你会看到什么
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="一个绿茶短视频的八帧画面合成一张图" width="620"></p>
-<p align="center"><sub>技能对这个视频的检查：时长和声音都通过，并把八帧画面放进一张图供查看。</sub></p>
-
-再看一个真实产品：[Matcha](https://github.com/ketherchau/matcha-skill)，同一位作者为 AI 助手做的交友技能（限 18 岁以上）。技能从网站取得配色、逐项核对宣传说法、提出三个脚本，再把作者选中的那个做成视频。
-
-<p align="center">
-  <a href="../examples/matcha/script.md">脚本</a> ·
-  <a href="../examples/matcha/edit/index.html">视频源文件</a> ·
-  <a href="../examples/matcha/posts">三条帖子</a> ·
-  <a href="../examples/matcha/README.md">整个过程</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha"><img src="matcha.gif" alt="Matcha 短视频：一碗抹茶、A 到 D 四个选项，以及一条按下“批准”才会发出的消息草稿" width="300"></a></p>
-<p align="center"><sub>繁体中文视频：“AI 帮你找对象，哪一步你不会交给它？”点一下可观看有声版本。</sub></p>
-
-同一个问题，这次改用 Google Flow 生成的写实画面：共生成五段，用了 120 点，其中一段是重做，因为第一次的蒸汽像烟。
-
-<p align="center">
-  <a href="../examples/matcha-flow/script.md">脚本</a> ·
-  <a href="../examples/matcha-flow/edit/index.html">视频源文件</a> ·
-  <a href="../examples/matcha-flow/posts">三条帖子</a> ·
-  <a href="../examples/matcha-flow/README.md">整个过程</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-flow"><img src="matcha-flow.webp" alt="写实版 Matcha 短视频：一位女士在餐桌前看着手机犹豫，出现 A 到 D 四个选项，最后一位男士在两杯茶前的空椅坐下" width="300"></a></p>
-<p align="center"><sub>27 秒，繁体中文。文字是剪辑时才加上的，所以没有乱码。点一下可听声音。</sub></p>
-
-再来一条，这次介绍一项功能：你们合不合？五个特写代表 Matcha 比较的五套系统，画面没有人物。共生成七段，用了 90 点 Google Flow 点数，没有重做。
-
-<p align="center">
-  <a href="../examples/matcha-five/script.md">脚本</a> ·
-  <a href="../examples/matcha-five/edit/index.html">视频源文件</a> ·
-  <a href="../examples/matcha-five/posts">三条帖子</a> ·
-  <a href="../examples/matcha-five/README.md">整个过程</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-five"><img src="matcha-five.webp" alt="写实版 Matcha 短视频：火焰熄灭、十二颗石头亮起、九块木头归位、黄铜行星排成一线、两条光线相接，最后牛奶和抹茶在同一个碗里转成一圈" width="300"></a></p>
-<p align="center"><sub>23 秒，繁体中文，可以循环播放。Matcha 的分析仅供参考，不是预测。点一下可听声音。</sub></p>
+<p align="center"><sub>技能对绿茶视频的检查：时长和声音都通过，并把八帧画面放进一张图供查看。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="对话：助理展示完成的帖子、账号、时间和 AI 标签，等待同意" width="620"></p>
 <p align="center"><sub>发出之前，你会清楚看到内容、位置和时间。（示意图）</sub></p>

@@ -95,57 +95,33 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 <a id="see-it-work"></a>
 ## 실제 모습
 
-"Kettle & Fog"는 가상의 찻집이며 수치는 예시입니다. 이 15초 영상은 Claude Code에서 스킬을 실제로 실행해 HyperFrames로 만든 결과입니다. 어디에도 게시하지 않았습니다. 과정에서 나온 파일을 모두 열어 볼 수 있습니다.
+이 스킬로 만든 짧은 영상 네 편입니다. 녹차 영상은 영어, Matcha 영상은 번체 중국어입니다. 클릭하면 소리와 함께 볼 수 있습니다.
 
 <p align="center">
-  <a href="../examples/kettle-and-fog/design.md">브랜드 규칙</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/script.md">대본</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html">영상 소스</a> ·
-  <a href="../examples/kettle-and-fog/content/burnt-green-tea/posts">게시물 세 개</a> ·
-  <a href="../examples/kettle-and-fog/README.md">전체 과정</a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#tea"><img src="sample.gif" alt="예시 영상: 끓는 물이 녹차를 망치고, 주전자를 끄고 3분을 기다린 뒤 좋은 차를 따른다" title="녹차를 너무 뜨겁게 우리고 있어요" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha"><img src="matcha.gif" alt="Matcha 영상: 말차 한 그릇, A부터 D까지의 선택지, 승인을 눌러야만 전송되는 메시지 초안" title="Matcha, 애니메이션" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-flow"><img src="matcha-flow.webp" alt="실사풍 Matcha 영상: 식탁에서 휴대폰을 보며 망설이는 여성, A부터 D까지의 선택지, 찻잔 두 개 앞 빈 의자에 앉는 남성" title="Matcha, 실사풍" width="165"></a>
+  <a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-five"><img src="matcha-five.webp" alt="실사풍 Matcha 영상: 불꽃이 꺼지고, 돌 열두 개가 켜지고, 나무 블록 아홉 개가 제자리를 찾고, 황동 행성이 일렬로 서고, 빛줄기 두 가닥이 이어진 뒤, 우유와 말차가 한 그릇에서 소용돌이친다" title="Matcha, 질문 하나에 다섯 가지 답" width="165"></a>
 </p>
 
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#tea"><img src="sample.gif" alt="예시 영상: 끓는 물이 녹차를 망치고, 주전자를 끄고 3분을 기다린 뒤 좋은 차를 따른다" width="300"></a></p>
-<p align="center"><sub>누르면 소리가 있는 전체 영상을 볼 수 있습니다.</sub></p>
+| 영상 | 길이 | 보여 주는 것 | 제작 도구 |
+| --- | --- | --- | --- |
+| 1. **녹차를 너무 뜨겁게 우리고 있어요** | 15초 | 가상의 찻집으로 브랜드 규칙부터 게시물 초안까지 전체 과정 | HyperFrames |
+| 2. **Matcha, 애니메이션** | 21초 | 실제 제품, 모든 주장을 확인 | HyperFrames |
+| 3. **Matcha, 실사풍** | 27초 | 실사풍 인물과 방 | Google Flow (120크레딧) |
+| 4. **Matcha, 질문 하나에 다섯 가지 답** | 23초 | 사람 없이 사물로 기능을 소개 | Google Flow (90크레딧) |
+
+### 영상별 제작 과정
+
+1. **녹차를 너무 뜨겁게 우리고 있어요:** 이 15초 영상은 Claude Code에서 스킬을 실제로 실행해 HyperFrames로 만든 결과입니다. 어디에도 게시하지 않았습니다. "Kettle & Fog"는 가상의 찻집이며 수치는 예시입니다.<br>[브랜드 규칙](../examples/kettle-and-fog/design.md) · [대본](../examples/kettle-and-fog/content/burnt-green-tea/script.md) · [영상 소스](../examples/kettle-and-fog/content/burnt-green-tea/edit/index.html) · [게시물 세 개](../examples/kettle-and-fog/content/burnt-green-tea/posts) · [전체 과정](../examples/kettle-and-fog/README.md)
+2. **Matcha, 애니메이션:** 실제 제품의 예입니다. [Matcha](https://github.com/ketherchau/matcha-skill)는 같은 제작자가 만든 AI 어시스턴트용 데이팅 스킬입니다(만 18세 이상). 사이트에서 색을 가져오고, 모든 주장을 확인하고, 대본 세 개를 제안한 뒤 제작자가 고른 것을 영상으로 만들었습니다. 영상은 이렇게 묻습니다. "AI가 상대를 찾아 준다면, 절대 맡기지 않을 단계는?"<br>[대본](../examples/matcha/script.md) · [영상 소스](../examples/matcha/edit/index.html) · [게시물 세 개](../examples/matcha/posts) · [전체 과정](../examples/matcha/README.md)
+3. **Matcha, 실사풍:** 같은 질문을 이번에는 Google Flow로 생성한 실사풍 영상으로 만들었습니다. 다섯 번 생성해 120크레딧을 썼고, 그중 한 번은 김이 연기처럼 보여 다시 만든 것입니다. 글자는 편집할 때 넣어 깨진 글자가 없습니다.<br>[대본](../examples/matcha-flow/script.md) · [영상 소스](../examples/matcha-flow/edit/index.html) · [게시물 세 개](../examples/matcha-flow/posts) · [전체 과정](../examples/matcha-flow/README.md)
+4. **Matcha, 질문 하나에 다섯 가지 답:** "두 사람은 잘 맞을까요?"라는 질문으로 기능을 소개합니다. Matcha가 비교하는 다섯 가지 체계를 사람 없이 다섯 개의 클로즈업으로 표현했습니다. 클립 7개에 Google Flow 90크레딧을 썼고, 다시 만든 것은 없습니다. Matcha의 분석은 재미로 보는 것이며 예언이 아닙니다.<br>[대본](../examples/matcha-five/script.md) · [영상 소스](../examples/matcha-five/edit/index.html) · [게시물 세 개](../examples/matcha-five/posts) · [전체 과정](../examples/matcha-five/README.md)
+
+### 진행 중에 보게 되는 화면
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="짧은 녹차 영상의 여덟 장면을 모은 이미지" width="620"></p>
-<p align="center"><sub>이 영상을 스킬로 점검한 결과입니다. 길이와 소리는 통과했고, 여덟 장면을 한 장에 모아 살펴볼 수 있습니다.</sub></p>
-
-실제 제품의 예도 있습니다. [Matcha](https://github.com/ketherchau/matcha-skill)는 같은 제작자가 만든 AI 어시스턴트용 데이팅 스킬입니다(만 18세 이상). 사이트에서 색을 가져오고, 모든 주장을 확인하고, 대본 세 개를 제안한 뒤 제작자가 고른 것을 영상으로 만들었습니다.
-
-<p align="center">
-  <a href="../examples/matcha/script.md">대본</a> ·
-  <a href="../examples/matcha/edit/index.html">영상 소스</a> ·
-  <a href="../examples/matcha/posts">게시물 세 개</a> ·
-  <a href="../examples/matcha/README.md">전체 과정</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha"><img src="matcha.gif" alt="Matcha 영상: 말차 한 그릇, A부터 D까지의 선택지, 승인을 눌러야만 전송되는 메시지 초안" width="300"></a></p>
-<p align="center"><sub>번체 중국어 영상입니다. "AI가 상대를 찾아 준다면, 절대 맡기지 않을 단계는?" 누르면 소리와 함께 볼 수 있습니다.</sub></p>
-
-같은 질문을 이번에는 Google Flow로 생성한 실사풍 영상으로 만들었습니다. 다섯 번 생성해 120크레딧을 썼고, 그중 한 번은 김이 연기처럼 보여 다시 만든 것입니다.
-
-<p align="center">
-  <a href="../examples/matcha-flow/script.md">대본</a> ·
-  <a href="../examples/matcha-flow/edit/index.html">영상 소스</a> ·
-  <a href="../examples/matcha-flow/posts">게시물 세 개</a> ·
-  <a href="../examples/matcha-flow/README.md">전체 과정</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-flow"><img src="matcha-flow.webp" alt="실사풍 Matcha 영상: 식탁에서 휴대폰을 보며 망설이는 여성, A부터 D까지의 선택지, 찻잔 두 개 앞 빈 의자에 앉는 남성" width="300"></a></p>
-<p align="center"><sub>27초, 번체 중국어. 글자는 편집할 때 넣어 깨진 글자가 없습니다. 클릭하면 소리와 함께 볼 수 있습니다.</sub></p>
-
-이번에는 기능을 소개하는 영상입니다. 두 사람은 잘 맞을까요? Matcha가 비교하는 다섯 가지 체계를 사람 없이 다섯 개의 클로즈업으로 표현했습니다. 클립 7개에 Google Flow 90크레딧을 썼고, 다시 만든 것은 없습니다.
-
-<p align="center">
-  <a href="../examples/matcha-five/script.md">대본</a> ·
-  <a href="../examples/matcha-five/edit/index.html">영상 소스</a> ·
-  <a href="../examples/matcha-five/posts">게시물 세 개</a> ·
-  <a href="../examples/matcha-five/README.md">전체 과정</a>
-</p>
-
-<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-five"><img src="matcha-five.webp" alt="실사풍 Matcha 영상: 불꽃이 꺼지고, 돌 열두 개가 켜지고, 나무 블록 아홉 개가 제자리를 찾고, 황동 행성이 일렬로 서고, 빛줄기 두 가닥이 이어진 뒤, 우유와 말차가 한 그릇에서 소용돌이친다" width="300"></a></p>
-<p align="center"><sub>23초, 번체 중국어, 반복 재생용입니다. Matcha의 분석은 재미로 보는 것이며 예언이 아닙니다. 클릭하면 소리와 함께 볼 수 있습니다.</sub></p>
+<p align="center"><sub>녹차 영상을 스킬로 점검한 결과입니다. 길이와 소리는 통과했고, 여덟 장면을 한 장에 모아 살펴볼 수 있습니다.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="대화: 어시스턴트가 완성된 게시물과 계정, 시간, AI 라벨을 보여 주고 승인을 기다린다" width="620"></p>
 <p align="center"><sub>올리기 전에 무엇을, 어디에, 언제 올리는지 그대로 보여 줍니다. (예시 그림)</sub></p>
