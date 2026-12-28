@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:NotoTC;src:url(assets/fonts/NotoTC.ttf);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#22391f}
+#root,.layer{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;font-family:NotoTC;color:#f5f1e6}
+video,.still{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.layer{z-index:5}
+.shade{position:absolute;inset:0 0 auto;height:1000px;background:linear-gradient(rgb(16 28 15/.72),rgb(16 28 15/.6) 60%,rgb(16 28 15/0))}
+.cap{position:absolute;left:120px;top:300px;width:800px}
+h1{font-weight:900;font-size:150px;line-height:1.15;white-space:nowrap}
+h1.q{font-size:128px}h1.m{font-size:76px;line-height:1.3}
+p{font-weight:700;font-size:64px;line-height:1.35;margin-top:18px;white-space:nowrap}p.b{font-size:112px;font-weight:900}
+.dots{display:flex;gap:22px;margin-top:34px}.dots i{width:26px;height:26px;border-radius:50%;border:4px solid #f5f1e6}.dots i.on{background:#f5f1e6}
+.card b{font-size:46px}.card{position:absolute;left:120px;top:620px;width:768px;border-radius:24px;background:#f5f1e6;color:#22391f;padding:30px 40px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="23.4" data-width="1080" data-height="1920">
+<video id="v1" class="clip" src="assets/s1.mp4" muted playsinline data-start="0.0" data-duration="2.4" data-track-index="0"></video>
+<video id="v2" class="clip" src="assets/s2.mp4" muted playsinline data-start="2.4" data-duration="2.4" data-track-index="0"></video>
+<video id="v3" class="clip" src="assets/s3.mp4" muted playsinline data-start="4.8" data-duration="2.4" data-track-index="0"></video>
+<video id="v4" class="clip" src="assets/s4.mp4" muted playsinline data-start="7.2" data-duration="2.4" data-track-index="0"></video>
+<video id="v5" class="clip" src="assets/s5.mp4" muted playsinline data-start="9.6" data-duration="2.4" data-track-index="0"></video>
+<video id="v6" class="clip" src="assets/s6.mp4" muted playsinline data-start="12.0" data-duration="2.4" data-track-index="0"></video>
+<video id="v7" class="clip" src="assets/s7.mp4" muted playsinline data-start="14.4" data-duration="6" data-track-index="0"></video>
+<img id="end" class="clip still" src="assets/end.png" data-start="20.4" data-duration="3" data-track-index="0">
+<div id="c1" class="clip layer" data-start="0" data-duration="2.4" data-track-index="1"><div class="shade"></div><div class="cap"><h1 class="q">你們合不合？</h1><p>問五套系統</p></div></div>
+<div id="c2" class="clip layer" data-start="2.4" data-duration="2.4" data-track-index="1"><div class="shade"></div><div class="cap"><h1>八字</h1><p>五行，互不互補？</p><div class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div></div>
+<div id="c3" class="clip layer" data-start="4.8" data-duration="2.4" data-track-index="1"><div class="shade"></div><div class="cap"><h1>紫微斗數</h1><p>命宮主星，合不合拍？</p><div class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div></div></div>
+<div id="c4" class="clip layer" data-start="7.2" data-duration="2.4" data-track-index="1"><div class="shade"></div><div class="cap"><h1>奇門遁甲</h1><p>宮位，相生還是相剋？</p><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+<div id="c5" class="clip layer" data-start="9.6" data-duration="2.4" data-track-index="1"><div class="shade"></div><div class="cap"><h1>星座行星</h1><p>行星相位，順不順？</p><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div></div></div>
+<div id="c6" class="clip layer" data-start="12.0" data-duration="2.4" data-track-index="1"><div class="shade"></div><div class="cap"><h1>人類圖</h1><p>兩人的通道，接不接得通？</p><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div>
+<div id="c7" class="clip layer" data-start="14.4" data-duration="3" data-track-index="1"><div class="shade"></div><div class="cap"><h1 class="q">五個分項<br>一個總分</h1><p>兩個人看到同一個數字</p></div></div>
+<div id="c8" class="clip layer" data-start="17.4" data-duration="3" data-track-index="1"><div class="shade"></div><div class="cap"><h1 class="m">對方的出生日期和時間</h1><p class="b">不會給你看</p></div></div>
+<div id="c9" class="clip layer" data-start="20.4" data-duration="3" data-track-index="1"><div class="shade"></div><div class="cap"><h1 class="q">你信哪一套？</h1><p>留言告訴我</p></div><div class="card" id="word"><img src="assets/word.png" alt="Matcha" style="display:block;width:400px;margin-bottom:10px"><b>限 18 歲以上 · 純屬參考</b></div></div>
+<audio id="snd" src="assets/sound.wav" data-start="0" data-duration="23.4" data-track-index="2" data-volume="1"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#c2 .cap",{y:22,opacity:0},{y:0,opacity:1,duration:.2,ease:"power3.out"},2.4);
+tl.fromTo("#c3 .cap",{y:22,opacity:0},{y:0,opacity:1,duration:.2,ease:"power3.out"},4.8);
+tl.fromTo("#c4 .cap",{y:22,opacity:0},{y:0,opacity:1,duration:.2,ease:"power3.out"},7.2);
+tl.fromTo("#c5 .cap",{y:22,opacity:0},{y:0,opacity:1,duration:.2,ease:"power3.out"},9.6);
+tl.fromTo("#c6 .cap",{y:22,opacity:0},{y:0,opacity:1,duration:.2,ease:"power3.out"},12.0);
+tl.fromTo("#c7 .cap",{y:22,opacity:0},{y:0,opacity:1,duration:.2,ease:"power3.out"},14.4);
+tl.fromTo("#c8 .cap",{y:22,opacity:0},{y:0,opacity:1,duration:.2,ease:"power3.out"},17.4);
+tl.fromTo("#c9 .cap",{y:22,opacity:0},{y:0,opacity:1,duration:.2,ease:"power3.out"},20.4);
+tl.fromTo("#end",{scale:1.05},{scale:1,duration:3,ease:"power1.out"},20.4);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>

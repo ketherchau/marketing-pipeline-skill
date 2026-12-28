@@ -135,6 +135,18 @@ The same question again, this time with realistic footage from Google Flow. It t
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow"><img src="docs/matcha-flow.webp" alt="Realistic Matcha video: a woman hesitates over her phone at a kitchen table, four choices A to D appear, and a man sits down in the empty chair opposite two cups" width="300"></a></p>
 <p align="center"><sub>27 seconds, in Traditional Chinese. The words were added in the edit, so none are garbled. Click for sound.</sub></p>
 
+One more, about a feature: do you two match? Five close-ups stand for the five systems Matcha compares, with no people in shot. It took seven clips and 90 Google Flow credits, with no retakes.
+
+<p align="center">
+  <a href="examples/matcha-five/script.md">Script</a> ·
+  <a href="examples/matcha-five/edit/index.html">Video source</a> ·
+  <a href="examples/matcha-five/posts">Three posts</a> ·
+  <a href="examples/matcha-five/README.md">The whole run</a>
+</p>
+
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-five"><img src="docs/matcha-five.webp" alt="Realistic Matcha video: a flame goes out, twelve stones light up, nine wooden blocks settle, brass planets line up and two threads of light meet, then milk and matcha swirl together in one bowl" width="300"></a></p>
+<p align="center"><sub>23 seconds, in Traditional Chinese, and it loops. Matcha's readings are for fun, not a prediction. Click for sound.</sub></p>
+
 <p align="center"><img src="docs/images/approval.png" alt="A chat: the assistant shows a finished post with its account, time and AI label, and waits for a yes" width="620"></p>
 <p align="center"><sub>Before anything goes out, you see exactly what, where and when. (Illustration)</sub></p>
 

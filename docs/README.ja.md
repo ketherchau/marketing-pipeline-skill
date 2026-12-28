@@ -135,6 +135,18 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-flow"><img src="matcha-flow.webp" alt="実写風の Matcha 動画：食卓でスマートフォンを前に迷う女性、A から D の選択肢、二つの湯のみの前の空いた椅子に座る男性" width="300"></a></p>
 <p align="center"><sub>27 秒、繁体字中国語。文字は編集で加えたので、文字化けはありません。クリックすると音声付きで再生できます。</sub></p>
 
+もう一本は機能の紹介です。二人の相性は？ Matcha が比べる五つの占術を、人物の出ない五つの接写で表しました。生成は 7 本、Google Flow の 90 クレジットで、作り直しはありません。
+
+<p align="center">
+  <a href="../examples/matcha-five/script.md">台本</a> ·
+  <a href="../examples/matcha-five/edit/index.html">動画のソース</a> ·
+  <a href="../examples/matcha-five/posts">三つの投稿</a> ·
+  <a href="../examples/matcha-five/README.md">全体の流れ</a>
+</p>
+
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ja.html#matcha-five"><img src="matcha-five.webp" alt="実写風の Matcha 動画：炎が消え、十二の石が光り、九つの木のブロックが収まり、真鍮の惑星が一列に並び、二本の光の糸がつながり、最後に牛乳と抹茶が一つの碗で渦を巻く" width="300"></a></p>
+<p align="center"><sub>23 秒、繁体字中国語。繰り返し再生できます。Matcha の相性分析は楽しむためのもので、予言ではありません。クリックすると音声付きで再生できます。</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="チャット：完成した投稿、アカウント、時刻、AI ラベルを見せて承認を待つアシスタント" width="620"></p>
 <p align="center"><sub>公開の前に、何を、どこに、いつ出すかを確認できます。（イメージ）</sub></p>
 

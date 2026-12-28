@@ -135,6 +135,18 @@
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-flow"><img src="matcha-flow.webp" alt="写实版 Matcha 短视频：一位女士在餐桌前看着手机犹豫，出现 A 到 D 四个选项，最后一位男士在两杯茶前的空椅坐下" width="300"></a></p>
 <p align="center"><sub>27 秒，繁体中文。文字是剪辑时才加上的，所以没有乱码。点一下可听声音。</sub></p>
 
+再来一条，这次介绍一项功能：你们合不合？五个特写代表 Matcha 比较的五套系统，画面没有人物。共生成七段，用了 90 点 Google Flow 点数，没有重做。
+
+<p align="center">
+  <a href="../examples/matcha-five/script.md">脚本</a> ·
+  <a href="../examples/matcha-five/edit/index.html">视频源文件</a> ·
+  <a href="../examples/matcha-five/posts">三条帖子</a> ·
+  <a href="../examples/matcha-five/README.md">整个过程</a>
+</p>
+
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-CN.html#matcha-five"><img src="matcha-five.webp" alt="写实版 Matcha 短视频：火焰熄灭、十二颗石头亮起、九块木头归位、黄铜行星排成一线、两条光线相接，最后牛奶和抹茶在同一个碗里转成一圈" width="300"></a></p>
+<p align="center"><sub>23 秒，繁体中文，可以循环播放。Matcha 的分析仅供参考，不是预测。点一下可听声音。</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="对话：助理展示完成的帖子、账号、时间和 AI 标签，等待同意" width="620"></p>
 <p align="center"><sub>发出之前，你会清楚看到内容、位置和时间。（示意图）</sub></p>
 

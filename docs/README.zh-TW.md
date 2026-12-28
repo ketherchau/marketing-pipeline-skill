@@ -135,6 +135,18 @@
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-TW.html#matcha-flow"><img src="matcha-flow.webp" alt="寫實版 Matcha 短片：一位女士在餐桌前看著手機猶豫，出現 A 至 D 四個選項，最後一位男士在兩杯茶前的空椅坐下" width="300"></a></p>
 <p align="center"><sub>27 秒，繁體中文。文字是剪接時才加上的，所以沒有亂碼。點一下可聽聲音。</sub></p>
 
+再來一條，這次介紹一項功能：你們合不合？五個特寫代表 Matcha 比較的五套系統，畫面沒有人物。共生成七段，用了 90 點 Google Flow 點數，沒有重做。
+
+<p align="center">
+  <a href="../examples/matcha-five/script.md">腳本</a> ·
+  <a href="../examples/matcha-five/edit/index.html">短片原始檔</a> ·
+  <a href="../examples/matcha-five/posts">三則貼文</a> ·
+  <a href="../examples/matcha-five/README.md">整個過程</a>
+</p>
+
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/zh-TW.html#matcha-five"><img src="matcha-five.webp" alt="寫實版 Matcha 短片：火焰熄滅、十二顆石頭亮起、九塊木頭歸位、黃銅行星排成一線、兩條光線相接，最後牛奶和抹茶在同一個碗裡轉成一圈" width="300"></a></p>
+<p align="center"><sub>23 秒，繁體中文，可以循環播放。Matcha 的分析純屬參考，不是預測。點一下可聽聲音。</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="對話：助理展示完成的貼文、帳號、時間和 AI 標籤，等待同意" width="620"></p>
 <p align="center"><sub>發出之前，你會清楚看到內容、地點和時間。（示意圖）</sub></p>
 

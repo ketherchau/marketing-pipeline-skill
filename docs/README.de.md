@@ -135,6 +135,18 @@ Dieselbe Frage, diesmal mit realistischen Aufnahmen aus Google Flow. Nötig ware
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/de.html#matcha-flow"><img src="matcha-flow.webp" alt="Realistisches Matcha-Video: Eine Frau zögert am Esstisch vor ihrem Handy, vier Antworten von A bis D erscheinen, und ein Mann setzt sich auf den leeren Stuhl vor zwei Tassen" width="300"></a></p>
 <p align="center"><sub>27 Sekunden, in traditionellem Chinesisch. Der Text kam erst im Schnitt dazu, daher gibt es keine verzerrten Zeichen. Für den Ton anklicken.</sub></p>
 
+Noch einer, diesmal über eine Funktion: Passt ihr zusammen? Fünf Nahaufnahmen stehen für die fünf Systeme, die Matcha vergleicht, ganz ohne Menschen im Bild. Nötig waren sieben Clips und 90 Google-Flow-Credits, ohne Wiederholung.
+
+<p align="center">
+  <a href="../examples/matcha-five/script.md">Skript</a> ·
+  <a href="../examples/matcha-five/edit/index.html">Quelle des Videos</a> ·
+  <a href="../examples/matcha-five/posts">Drei Beiträge</a> ·
+  <a href="../examples/matcha-five/README.md">Der ganze Durchlauf</a>
+</p>
+
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/de.html#matcha-five"><img src="matcha-five.webp" alt="Realistisches Matcha-Video: Eine Flamme erlischt, zwölf Steine leuchten auf, neun Holzblöcke rücken zurecht, Messingplaneten stehen in einer Linie und zwei Lichtfäden treffen sich, dann verwirbeln Milch und Matcha in einer Schale" width="300"></a></p>
+<p align="center"><sub>23 Sekunden, in traditionellem Chinesisch, als Endlosschleife. Die Deutungen von Matcha sind zum Spaß, keine Vorhersage. Für den Ton anklicken.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="Ein Chat: Der Assistent zeigt einen fertigen Beitrag mit Konto, Uhrzeit und KI-Kennzeichnung und wartet auf ein Ja" width="620"></p>
 <p align="center"><sub>Bevor etwas online geht, siehst du genau, was, wo und wann. (Illustration)</sub></p>
 

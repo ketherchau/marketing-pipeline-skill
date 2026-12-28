@@ -135,6 +135,18 @@ Vẫn câu hỏi đó, lần này với hình ảnh như thật từ Google Flow
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-flow"><img src="matcha-flow.webp" alt="Video Matcha như thật: một phụ nữ ngập ngừng trước điện thoại ở bàn ăn, bốn lựa chọn từ A đến D hiện ra, rồi một người đàn ông ngồi xuống chiếc ghế trống trước hai tách trà" width="300"></a></p>
 <p align="center"><sub>27 giây, tiếng Trung phồn thể. Chữ được thêm khi dựng nên không bị méo. Nhấp để nghe tiếng.</sub></p>
 
+Thêm một video nữa, lần này về một tính năng: hai bạn có hợp nhau không? Năm cảnh cận tượng trưng cho năm hệ thống mà Matcha so sánh, không có người trong hình. Cần bảy clip và 90 tín dụng Google Flow, không phải làm lại clip nào.
+
+<p align="center">
+  <a href="../examples/matcha-five/script.md">Kịch bản</a> ·
+  <a href="../examples/matcha-five/edit/index.html">Mã nguồn video</a> ·
+  <a href="../examples/matcha-five/posts">Ba bài đăng</a> ·
+  <a href="../examples/matcha-five/README.md">Toàn bộ quá trình</a>
+</p>
+
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/vi.html#matcha-five"><img src="matcha-five.webp" alt="Video Matcha như thật: ngọn lửa tắt, mười hai viên đá sáng lên, chín khối gỗ vào đúng chỗ, các hành tinh bằng đồng thẳng hàng và hai sợi sáng chạm nhau, rồi sữa và matcha xoáy vào nhau trong một chiếc bát" width="300"></a></p>
+<p align="center"><sub>23 giây, tiếng Trung phồn thể, phát lặp lại. Phân tích của Matcha chỉ để vui, không phải lời tiên đoán. Nhấp để nghe tiếng.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="Cuộc trò chuyện: trợ lý cho xem bài đã xong cùng tài khoản, giờ đăng, nhãn AI và chờ đồng ý" width="620"></p>
 <p align="center"><sub>Trước khi đăng, bạn thấy rõ đăng gì, ở đâu và khi nào. (Minh họa)</sub></p>
 

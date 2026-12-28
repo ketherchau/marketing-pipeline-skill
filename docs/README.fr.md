@@ -135,6 +135,18 @@ La même question, cette fois avec des images réalistes de Google Flow. Il a fa
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#matcha-flow"><img src="matcha-flow.webp" alt="Vidéo Matcha réaliste : une femme hésite devant son téléphone à table, quatre choix de A à D apparaissent, puis un homme s'assoit sur la chaise vide devant deux tasses" width="300"></a></p>
 <p align="center"><sub>27 secondes, en chinois traditionnel. Le texte a été ajouté au montage, donc aucune lettre déformée. Cliquez pour le son.</sub></p>
 
+Encore un, cette fois sur une fonction : êtes-vous compatibles ? Cinq gros plans représentent les cinq systèmes que Matcha compare, sans personne à l'image. Il a fallu sept clips et 90 crédits Google Flow, sans aucune reprise.
+
+<p align="center">
+  <a href="../examples/matcha-five/script.md">Script</a> ·
+  <a href="../examples/matcha-five/edit/index.html">Source de la vidéo</a> ·
+  <a href="../examples/matcha-five/posts">Trois posts</a> ·
+  <a href="../examples/matcha-five/README.md">Tout le processus</a>
+</p>
+
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/fr.html#matcha-five"><img src="matcha-five.webp" alt="Vidéo Matcha réaliste : une flamme s'éteint, douze pierres s'allument, neuf blocs de bois se mettent en place, des planètes en laiton s'alignent et deux fils de lumière se rejoignent, puis le lait et le matcha tournoient dans un même bol" width="300"></a></p>
+<p align="center"><sub>23 secondes, en chinois traditionnel, en boucle. Les lectures de Matcha sont là pour s'amuser, pas pour prédire. Cliquez pour le son.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="Une conversation : l'assistant montre un post terminé avec son compte, son heure et son étiquette IA, et attend un oui" width="620"></p>
 <p align="center"><sub>Avant toute publication, vous voyez exactement quoi, où et quand. (Illustration)</sub></p>
 

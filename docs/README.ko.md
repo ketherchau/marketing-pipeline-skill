@@ -135,6 +135,18 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 <p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-flow"><img src="matcha-flow.webp" alt="실사풍 Matcha 영상: 식탁에서 휴대폰을 보며 망설이는 여성, A부터 D까지의 선택지, 찻잔 두 개 앞 빈 의자에 앉는 남성" width="300"></a></p>
 <p align="center"><sub>27초, 번체 중국어. 글자는 편집할 때 넣어 깨진 글자가 없습니다. 클릭하면 소리와 함께 볼 수 있습니다.</sub></p>
 
+이번에는 기능을 소개하는 영상입니다. 두 사람은 잘 맞을까요? Matcha가 비교하는 다섯 가지 체계를 사람 없이 다섯 개의 클로즈업으로 표현했습니다. 클립 7개에 Google Flow 90크레딧을 썼고, 다시 만든 것은 없습니다.
+
+<p align="center">
+  <a href="../examples/matcha-five/script.md">대본</a> ·
+  <a href="../examples/matcha-five/edit/index.html">영상 소스</a> ·
+  <a href="../examples/matcha-five/posts">게시물 세 개</a> ·
+  <a href="../examples/matcha-five/README.md">전체 과정</a>
+</p>
+
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/watch/ko.html#matcha-five"><img src="matcha-five.webp" alt="실사풍 Matcha 영상: 불꽃이 꺼지고, 돌 열두 개가 켜지고, 나무 블록 아홉 개가 제자리를 찾고, 황동 행성이 일렬로 서고, 빛줄기 두 가닥이 이어진 뒤, 우유와 말차가 한 그릇에서 소용돌이친다" width="300"></a></p>
+<p align="center"><sub>23초, 번체 중국어, 반복 재생용입니다. Matcha의 분석은 재미로 보는 것이며 예언이 아닙니다. 클릭하면 소리와 함께 볼 수 있습니다.</sub></p>
+
 <p align="center"><img src="images/approval.png" alt="대화: 어시스턴트가 완성된 게시물과 계정, 시간, AI 라벨을 보여 주고 승인을 기다린다" width="620"></p>
 <p align="center"><sub>올리기 전에 무엇을, 어디에, 언제 올리는지 그대로 보여 줍니다. (예시 그림)</sub></p>
 
