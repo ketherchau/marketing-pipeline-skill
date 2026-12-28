@@ -90,6 +90,8 @@ Take 8 to 10 frames with `pipeline.py video take.mp4 --at ...`, then look closel
 - [ ] it promises something the product does not do
 - [ ] steam, smoke, hair or cloth draws the eye more than the subject
 
+**Export at the clips' own frame rate.** Generated clips are often 24 frames a second; exporting them at 30 repeats every fifth frame and the motion stutters. Check with `ffprobe`, and use the highest resolution the tool includes.
+
 Check again after the edit, since a caption can cover a forehead that was clear in the take. If a tool prepares the download, stay on the page until the file has arrived.
 
 After two or three retakes of one idea, stop. Show the best one, name its fault, and offer route A for that shot.

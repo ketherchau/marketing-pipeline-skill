@@ -1,6 +1,6 @@
 # Script and prompts
 
-1080x1920, 27.6 s, no speech. Clips: Google Flow, Omni 1.2 Flash, 9:16, 8 s, 720p, saved at 1080p.
+1080x1920, 24 frames a second like the clips, 27.6 s, no speech. Clips: Google Flow, Omni 1.2 Flash, 9:16, 8 s, 720p, saved at 1080p.
 
 | Time | Clip and seconds used | Words on screen |
 |---|---|---|
