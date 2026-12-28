@@ -4,7 +4,9 @@
     python3 scripts/readme_i18n.py --check  # exit 1 if a file differs from what would be written
 
 To change the README, edit "en" in readme_strings.py, make the same change in every other
-language, then run this. It stops if a translation has a missing key or a different number of items.
+language, then run this. The tutorials in docs/ are edited by hand; this only checks that every
+language has the same headings, steps, code blocks, pictures and links. It stops if a README
+translation has a missing key or a different number of items.
 """
 from __future__ import annotations
 
@@ -32,9 +34,19 @@ def table(head: list[str], rows: list[list[str]]) -> str:
     return "\n".join("| " + " | ".join(r) + " |" for r in [head, ["---"] * len(head), *rows])
 
 
+def tutorial_file(code: str) -> str:
+    return "tutorials.md" if code == "en" else f"tutorials.{code}.md"
+
+
+def outline(text: str) -> list[str]:
+    """The parts of a tutorial page that every language must share, in order."""
+    found = re.findall(r'^#+ |^\d+\. |^- |^\||^> |^ *```\w*|<a id="\w+">|src="[^"]+"|`[^`\n]+`|\]\([^)]+\)', text, re.MULTILINE)
+    return [re.sub(r"README\.[\w-]+\.md", "../README.md", x) for x in found if "](tutorials." not in x]
+
+
 def build(code: str, t: dict) -> str:
     docs, base = ("docs/", "") if code == "en" else ("", "../")
-    tutorials = f"{docs}tutorials.{'zh-TW.md' if code == 'zh-TW' else 'md'}"
+    tutorials = f"{docs}{tutorial_file(code)}"
 
     def href(other: str) -> str:
         return f"{base}README.md" if other == "en" else f"{docs}README.{other}.md"
@@ -168,7 +180,12 @@ def main() -> int:
                 bad = True
     if bad:
         return 1
+    english = outline((ROOT / "docs/tutorials.md").read_text(encoding="utf-8"))
     for code, _ in LANGS:
+        page = ROOT / "docs" / tutorial_file(code)
+        if not page.exists() or outline(page.read_text(encoding="utf-8")) != english:
+            print(f"{page.name} is missing or its structure differs from tutorials.md")
+            bad = True
         path = ROOT / ("README.md" if code == "en" else f"docs/README.{code}.md")
         text = build(code, T[code])
         for link in re.findall(r'(?:href|src)="([^"#:]+)"|\]\(([^)#:]+)(?:#[^)]*)?\)', text):

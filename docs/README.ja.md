@@ -22,7 +22,7 @@
 <p align="center">
   <a href="#quick-start">クイックスタート</a> ·
   <a href="#see-it-work">実例</a> ·
-  <a href="tutorials.md">チュートリアル</a> ·
+  <a href="tutorials.ja.md">チュートリアル</a> ·
   <a href="../skills/marketing-pipeline/SKILL.md">スキル本体</a> ·
   <a href="#limits">正直な限界</a>
 </p>
@@ -58,7 +58,7 @@
 | 方法 | 向いている環境 | 始め方 |
 | --- | --- | --- |
 | **コーディング／ターミナル系エージェント** | Claude Code、Codex、Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
-| **Meta Muse** | スマホで使うマーケティング用 Space（新機能、Muse 内では未検証） | [Muse のチュートリアルを見る](tutorials.md#muse) |
+| **Meta Muse** | スマホで使うマーケティング用 Space（新機能、Muse 内では未検証） | [Muse のチュートリアルを見る](tutorials.ja.md#muse) |
 | **スキルファイルを読み込めるアプリ** | 中の `skills/marketing-pipeline` フォルダを使います | [zip をダウンロード](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **手動** | `skills/marketing-pipeline` をスキル用フォルダにコピーまたはリンク | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 
@@ -107,14 +107,14 @@ marketing-pipeline スキル（https://github.com/ketherchau/marketing-pipeline-
 
 ## チュートリアル
 
-何と言えばよいか、何が得られるかを短く説明します（英語）。
+何と言えばよいか、何が得られるかを短く説明します。
 
-1. [ブランドを設定する](tutorials.md#brand)
-2. [伸びた投稿から自分の台本を作る](tutorials.md#research)
-3. [長い録音を一週間分の投稿にする](tutorials.md#week)
-4. [短い動画を作って確認する](tutorials.md#video)
-5. [公開して、結果から学ぶ](tutorials.md#publish)
-6. [Meta Muse で使う](tutorials.md#muse)
+1. [ブランドを設定する](tutorials.ja.md#brand)
+2. [伸びた投稿から自分の台本を作る](tutorials.ja.md#research)
+3. [長い録音を一週間分の投稿にする](tutorials.ja.md#week)
+4. [短い動画を作って確認する](tutorials.ja.md#video)
+5. [公開して、結果から学ぶ](tutorials.ja.md#publish)
+6. [Meta Muse で使う](tutorials.ja.md#muse)
 
 ## 決めるのはあなた
 

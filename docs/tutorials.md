@@ -1,6 +1,8 @@
 # Tutorials
 
-**English** · [繁體中文](tutorials.zh-TW.md) · [Back to the README](../README.md)
+**English** · [繁體中文](tutorials.zh-TW.md) · [简体中文](tutorials.zh-CN.md) · [日本語](tutorials.ja.md) · [한국어](tutorials.ko.md) · [Español](tutorials.es.md) · [Français](tutorials.fr.md) · [Deutsch](tutorials.de.md) · [Português (Brasil)](tutorials.pt-BR.md) · [Tiếng Việt](tutorials.vi.md)
+
+[Back to the README](../README.md)
 
 Six short walkthroughs. Do the first one first; after that, take them in any order. "Kettle & Fog" is a made-up tea shop, and its numbers are samples.
 

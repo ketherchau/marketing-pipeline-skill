@@ -22,7 +22,7 @@
 <p align="center">
   <a href="#quick-start">빠른 시작</a> ·
   <a href="#see-it-work">실제 모습</a> ·
-  <a href="tutorials.md">튜토리얼</a> ·
+  <a href="tutorials.ko.md">튜토리얼</a> ·
   <a href="../skills/marketing-pipeline/SKILL.md">스킬 파일</a> ·
   <a href="#limits">솔직한 한계</a>
 </p>
@@ -58,7 +58,7 @@
 | 방법 | 알맞은 환경 | 시작하기 |
 | --- | --- | --- |
 | **코딩 및 터미널 에이전트** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
-| **Meta Muse** | 휴대폰에서 쓰는 마케팅 Space (신규, Muse에서 아직 테스트 전) | [Muse 튜토리얼 따라 하기](tutorials.md#muse) |
+| **Meta Muse** | 휴대폰에서 쓰는 마케팅 Space (신규, Muse에서 아직 테스트 전) | [Muse 튜토리얼 따라 하기](tutorials.ko.md#muse) |
 | **스킬 파일을 받는 앱** | 안에 있는 `skills/marketing-pipeline` 폴더를 사용하세요 | [zip 내려받기](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **직접 설치** | `skills/marketing-pipeline`을 스킬 폴더에 복사하거나 링크하세요 | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 
@@ -107,14 +107,14 @@ marketing-pipeline 스킬(https://github.com/ketherchau/marketing-pipeline-skill
 
 ## 튜토리얼
 
-무엇을 말하고 무엇을 얻는지 짧게 안내합니다(영어).
+무엇을 말하고 무엇을 얻는지 짧게 안내합니다.
 
-1. [브랜드 설정하기](tutorials.md#brand)
-2. [잘된 게시물로 내 대본 만들기](tutorials.md#research)
-3. [긴 녹음 하나를 일주일 치 게시물로 만들기](tutorials.md#week)
-4. [짧은 영상 만들고 점검하기](tutorials.md#video)
-5. [발행하고 결과에서 배우기](tutorials.md#publish)
-6. [Meta Muse에서 쓰기](tutorials.md#muse)
+1. [브랜드 설정하기](tutorials.ko.md#brand)
+2. [잘된 게시물로 내 대본 만들기](tutorials.ko.md#research)
+3. [긴 녹음 하나를 일주일 치 게시물로 만들기](tutorials.ko.md#week)
+4. [짧은 영상 만들고 점검하기](tutorials.ko.md#video)
+5. [발행하고 결과에서 배우기](tutorials.ko.md#publish)
+6. [Meta Muse에서 쓰기](tutorials.ko.md#muse)
 
 ## 결정은 당신이 합니다
 

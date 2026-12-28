@@ -22,7 +22,7 @@
 <p align="center">
   <a href="#quick-start">Inicio rápido</a> ·
   <a href="#see-it-work">Míralo en acción</a> ·
-  <a href="tutorials.md">Tutoriales</a> ·
+  <a href="tutorials.es.md">Tutoriales</a> ·
   <a href="../skills/marketing-pipeline/SKILL.md">La skill</a> ·
   <a href="#limits">Límites reales</a>
 </p>
@@ -58,7 +58,7 @@ Empieza en cualquier etapa. Si ya tienes un vídeo, ve directamente a las public
 | Opción | Ideal para | Cómo empezar |
 | --- | --- | --- |
 | **Agentes de programación y terminal** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
-| **Meta Muse** | Un Space de marketing en tu móvil (nuevo, aún sin probar en Muse) | [Sigue el tutorial de Muse](tutorials.md#muse) |
+| **Meta Muse** | Un Space de marketing en tu móvil (nuevo, aún sin probar en Muse) | [Sigue el tutorial de Muse](tutorials.es.md#muse) |
 | **Apps que aceptan un archivo de skill** | Usa la carpeta `skills/marketing-pipeline` que hay dentro | [Descarga el zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **A mano** | Copia o enlaza `skills/marketing-pipeline` en tu carpeta de skills | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 
@@ -107,14 +107,14 @@ Configura mi marketing con la skill marketing-pipeline (https://github.com/kethe
 
 ## Tutoriales
 
-Guías cortas (en inglés) con lo que debes decir y lo que obtienes:
+Guías cortas con lo que debes decir y lo que obtienes:
 
-1. [Define tu marca](tutorials.md#brand)
-2. [Convierte un éxito en tu propio guion](tutorials.md#research)
-3. [Convierte una grabación larga en una semana de publicaciones](tutorials.md#week)
-4. [Crea un vídeo corto y revísalo](tutorials.md#video)
-5. [Publica y aprende del resultado](tutorials.md#publish)
-6. [Úsala en Meta Muse](tutorials.md#muse)
+1. [Define tu marca](tutorials.es.md#brand)
+2. [Convierte un éxito en tu propio guion](tutorials.es.md#research)
+3. [Convierte una grabación larga en una semana de publicaciones](tutorials.es.md#week)
+4. [Crea un vídeo corto y revísalo](tutorials.es.md#video)
+5. [Publica y aprende del resultado](tutorials.es.md#publish)
+6. [Úsala en Meta Muse](tutorials.es.md#muse)
 
 ## Tú mandas
 

@@ -22,7 +22,7 @@
 <p align="center">
   <a href="#quick-start">Schnellstart</a> ·
   <a href="#see-it-work">So sieht es aus</a> ·
-  <a href="tutorials.md">Anleitungen</a> ·
+  <a href="tutorials.de.md">Anleitungen</a> ·
   <a href="../skills/marketing-pipeline/SKILL.md">Der Skill</a> ·
   <a href="#limits">Ehrliche Grenzen</a>
 </p>
@@ -58,7 +58,7 @@ Du kannst bei jedem Schritt einsteigen. Hast du schon ein Video, geh direkt zu d
 | Weg | Geeignet für | So geht es los |
 | --- | --- | --- |
 | **Coding- und Terminal-Agenten** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
-| **Meta Muse** | Ein Marketing-Space auf dem Handy (neu, in Muse noch nicht getestet) | [Zur Muse-Anleitung](tutorials.md#muse) |
+| **Meta Muse** | Ein Marketing-Space auf dem Handy (neu, in Muse noch nicht getestet) | [Zur Muse-Anleitung](tutorials.de.md#muse) |
 | **Apps, die eine Skill-Datei annehmen** | Nutze den Ordner `skills/marketing-pipeline` darin | [Zip herunterladen](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **Von Hand** | Kopiere oder verlinke `skills/marketing-pipeline` in deinen Skill-Ordner | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 
@@ -107,14 +107,14 @@ Richte mein Marketing mit dem Skill marketing-pipeline (https://github.com/kethe
 
 ## Anleitungen
 
-Kurze Anleitungen (auf Englisch): was du sagst und was du bekommst.
+Kurze Anleitungen: was du sagst und was du bekommst.
 
-1. [Deine Marke einrichten](tutorials.md#brand)
-2. [Aus einem Erfolg dein eigenes Skript machen](tutorials.md#research)
-3. [Aus einer langen Aufnahme eine Woche Beiträge machen](tutorials.md#week)
-4. [Ein kurzes Video erstellen und prüfen](tutorials.md#video)
-5. [Veröffentlichen und daraus lernen](tutorials.md#publish)
-6. [In Meta Muse nutzen](tutorials.md#muse)
+1. [Deine Marke einrichten](tutorials.de.md#brand)
+2. [Aus einem Erfolg dein eigenes Skript machen](tutorials.de.md#research)
+3. [Aus einer langen Aufnahme eine Woche Beiträge machen](tutorials.de.md#week)
+4. [Ein kurzes Video erstellen und prüfen](tutorials.de.md#video)
+5. [Veröffentlichen und daraus lernen](tutorials.de.md#publish)
+6. [In Meta Muse nutzen](tutorials.de.md#muse)
 
 ## Du entscheidest
 

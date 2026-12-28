@@ -22,7 +22,7 @@
 <p align="center">
   <a href="#quick-start">Bắt đầu nhanh</a> ·
   <a href="#see-it-work">Xem thực tế</a> ·
-  <a href="tutorials.md">Hướng dẫn</a> ·
+  <a href="tutorials.vi.md">Hướng dẫn</a> ·
   <a href="../skills/marketing-pipeline/SKILL.md">File skill</a> ·
   <a href="#limits">Giới hạn</a>
 </p>
@@ -58,7 +58,7 @@ Bắt đầu từ bước nào cũng được. Nếu đã có video, hãy đi th
 | Cách | Phù hợp với | Bắt đầu thế nào |
 | --- | --- | --- |
 | **Tác nhân lập trình và terminal** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
-| **Meta Muse** | Một Space marketing trên điện thoại (mới, chưa thử trong Muse) | [Làm theo hướng dẫn Muse](tutorials.md#muse) |
+| **Meta Muse** | Một Space marketing trên điện thoại (mới, chưa thử trong Muse) | [Làm theo hướng dẫn Muse](tutorials.vi.md#muse) |
 | **Ứng dụng nhận file skill** | Dùng thư mục `skills/marketing-pipeline` bên trong | [Tải file zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **Tự cài** | Sao chép hoặc liên kết `skills/marketing-pipeline` vào thư mục skill của bạn | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 
@@ -107,14 +107,14 @@ Thiết lập marketing cho tôi bằng skill marketing-pipeline (https://github
 
 ## Hướng dẫn
 
-Các bài ngắn (tiếng Anh) cho biết nên nói gì và nhận được gì:
+Các bài ngắn cho biết nên nói gì và nhận được gì:
 
-1. [Thiết lập thương hiệu](tutorials.md#brand)
-2. [Biến một bài thành công thành kịch bản của bạn](tutorials.md#research)
-3. [Biến một bản ghi dài thành một tuần bài đăng](tutorials.md#week)
-4. [Làm một video ngắn và kiểm tra](tutorials.md#video)
-5. [Đăng bài, rồi rút kinh nghiệm](tutorials.md#publish)
-6. [Dùng trong Meta Muse](tutorials.md#muse)
+1. [Thiết lập thương hiệu](tutorials.vi.md#brand)
+2. [Biến một bài thành công thành kịch bản của bạn](tutorials.vi.md#research)
+3. [Biến một bản ghi dài thành một tuần bài đăng](tutorials.vi.md#week)
+4. [Làm một video ngắn và kiểm tra](tutorials.vi.md#video)
+5. [Đăng bài, rồi rút kinh nghiệm](tutorials.vi.md#publish)
+6. [Dùng trong Meta Muse](tutorials.vi.md#muse)
 
 ## Bạn là người quyết định
 

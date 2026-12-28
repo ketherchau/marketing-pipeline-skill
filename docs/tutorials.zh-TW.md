@@ -1,6 +1,8 @@
 # 教學
 
-[English](tutorials.md) · **繁體中文** · [返回 README](README.zh-TW.md)
+[English](tutorials.md) · **繁體中文** · [简体中文](tutorials.zh-CN.md) · [日本語](tutorials.ja.md) · [한국어](tutorials.ko.md) · [Español](tutorials.es.md) · [Français](tutorials.fr.md) · [Deutsch](tutorials.de.md) · [Português (Brasil)](tutorials.pt-BR.md) · [Tiếng Việt](tutorials.vi.md)
+
+[返回 README](README.zh-TW.md)
 
 六個簡短教學。請先完成第一個，之後次序隨意。「Kettle & Fog」是虛構的茶店，數字只是示範。
 

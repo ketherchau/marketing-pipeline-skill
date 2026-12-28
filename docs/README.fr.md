@@ -22,7 +22,7 @@
 <p align="center">
   <a href="#quick-start">Démarrage rapide</a> ·
   <a href="#see-it-work">Voir le résultat</a> ·
-  <a href="tutorials.md">Tutoriels</a> ·
+  <a href="tutorials.fr.md">Tutoriels</a> ·
   <a href="../skills/marketing-pipeline/SKILL.md">Le skill</a> ·
   <a href="#limits">Limites</a>
 </p>
@@ -58,7 +58,7 @@ Commencez à l'étape de votre choix. Vous avez déjà une vidéo ? Passez direc
 | Méthode | Idéal pour | Comment commencer |
 | --- | --- | --- |
 | **Agents de code et de terminal** | Claude Code, Codex, Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
-| **Meta Muse** | Un Space marketing sur votre téléphone (nouveau, pas encore testé dans Muse) | [Suivre le tutoriel Muse](tutorials.md#muse) |
+| **Meta Muse** | Un Space marketing sur votre téléphone (nouveau, pas encore testé dans Muse) | [Suivre le tutoriel Muse](tutorials.fr.md#muse) |
 | **Applications qui acceptent un fichier de skill** | Utilisez le dossier `skills/marketing-pipeline` qu'il contient | [Télécharger le zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **À la main** | Copiez ou liez `skills/marketing-pipeline` dans votre dossier de skills | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 
@@ -107,14 +107,14 @@ Mets en place mon marketing avec le skill marketing-pipeline (https://github.com
 
 ## Tutoriels
 
-De courts guides (en anglais) : quoi dire et ce que vous obtenez.
+De courts guides : quoi dire et ce que vous obtenez.
 
-1. [Définir votre marque](tutorials.md#brand)
-2. [Transformer un succès en votre propre script](tutorials.md#research)
-3. [Transformer un long enregistrement en une semaine de posts](tutorials.md#week)
-4. [Créer une courte vidéo et la vérifier](tutorials.md#video)
-5. [Publier, puis en tirer des leçons](tutorials.md#publish)
-6. [L'utiliser dans Meta Muse](tutorials.md#muse)
+1. [Définir votre marque](tutorials.fr.md#brand)
+2. [Transformer un succès en votre propre script](tutorials.fr.md#research)
+3. [Transformer un long enregistrement en une semaine de posts](tutorials.fr.md#week)
+4. [Créer une courte vidéo et la vérifier](tutorials.fr.md#video)
+5. [Publier, puis en tirer des leçons](tutorials.fr.md#publish)
+6. [L'utiliser dans Meta Muse](tutorials.fr.md#muse)
 
 ## Vous gardez la main
 

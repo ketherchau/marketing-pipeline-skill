@@ -22,7 +22,7 @@
 <p align="center">
   <a href="#quick-start">快速开始</a> ·
   <a href="#see-it-work">实际效果</a> ·
-  <a href="tutorials.md">教程</a> ·
+  <a href="tutorials.zh-CN.md">教程</a> ·
   <a href="../skills/marketing-pipeline/SKILL.md">技能文件</a> ·
   <a href="#limits">坦白说限制</a>
 </p>
@@ -58,7 +58,7 @@
 | 方式 | 适合 | 如何开始 |
 | --- | --- | --- |
 | **编程与终端代理** | Claude Code、Codex、Cursor | `npx skills add ketherchau/marketing-pipeline-skill` |
-| **Meta Muse** | 手机上的营销 Space（新功能，尚未在 Muse 测试） | [跟着 Muse 教程做](tutorials.md#muse) |
+| **Meta Muse** | 手机上的营销 Space（新功能，尚未在 Muse 测试） | [跟着 Muse 教程做](tutorials.zh-CN.md#muse) |
 | **可上传技能文件的 App** | 使用里面的 `skills/marketing-pipeline` 文件夹 | [下载 zip](https://github.com/ketherchau/marketing-pipeline-skill/archive/refs/heads/main.zip) |
 | **手动安装** | 把 `skills/marketing-pipeline` 复制或链接到你的技能文件夹 | `git clone https://github.com/ketherchau/marketing-pipeline-skill.git` |
 
@@ -107,14 +107,14 @@
 
 ## 教程
 
-简短教程（英文），告诉你该说什么、会得到什么：
+简短教程，告诉你该说什么、会得到什么：
 
-1. [设置你的品牌](tutorials.md#brand)
-2. [把爆款变成自己的脚本](tutorials.md#research)
-3. [把一段长录音变成一周帖子](tutorials.md#week)
-4. [制作并检查短视频](tutorials.md#video)
-5. [发布，然后从中学习](tutorials.md#publish)
-6. [在 Meta Muse 使用](tutorials.md#muse)
+1. [设置你的品牌](tutorials.zh-CN.md#brand)
+2. [把爆款变成自己的脚本](tutorials.zh-CN.md#research)
+3. [把一段长录音变成一周帖子](tutorials.zh-CN.md#week)
+4. [制作并检查短视频](tutorials.zh-CN.md#video)
+5. [发布，然后从中学习](tutorials.zh-CN.md#publish)
+6. [在 Meta Muse 使用](tutorials.zh-CN.md#muse)
 
 ## 主动权在你手上
 
