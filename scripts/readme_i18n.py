@@ -18,6 +18,7 @@ from readme_strings import T
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "ketherchau/marketing-pipeline-skill"
+WATCH = "https://ketherchau.github.io/marketing-pipeline-skill/"  # index.html; GitHub's own file page does not play these films
 LANGS = [("en", "English"), ("zh-TW", "繁體中文"), ("zh-CN", "简体中文"), ("ja", "日本語"), ("ko", "한국어"),
          ("es", "Español"), ("fr", "Français"), ("de", "Deutsch"), ("pt-BR", "Português (Brasil)"), ("vi", "Tiếng Việt")]
 REFS = [("Aaron Chew, Ai Made Simple", "https://www.facebook.com/reel/2817508855312720"),
@@ -92,7 +93,7 @@ def build(code: str, t: dict) -> str:
   {nav}
 </p>
 
-<p align="center"><a href="{docs}hero.mp4"><img src="{docs}hero.gif" alt="{t["alt_film"]}" width="720"></a></p>
+<p align="center"><a href="{WATCH}#stages"><img src="{docs}hero.gif" alt="{t["alt_film"]}" width="720"></a></p>
 
 ## {t["h_why"]}
 
@@ -136,7 +137,7 @@ def build(code: str, t: dict) -> str:
   {run}
 </p>
 
-<p align="center"><a href="{example}content/burnt-green-tea/final{film}.mp4"><img src="{docs}sample{film}.gif" alt="{t["alt_sample"]}" width="300"></a></p>
+<p align="center"><a href="{WATCH}#tea{film.replace(".", "-")}"><img src="{docs}sample{film}.gif" alt="{t["alt_sample"]}" width="300"></a></p>
 <p align="center"><sub>{t["cap_sample"]}</sub></p>
 
 <p align="center"><img src="{example}content/burnt-green-tea/edit/sheet{film}.jpg" alt="{t["alt_check"]}" width="620"></p>
@@ -148,7 +149,7 @@ def build(code: str, t: dict) -> str:
   {real_run}
 </p>
 
-<p align="center"><a href="{real}final.mp4"><img src="{docs}matcha.gif" alt="{t["alt_real"]}" width="300"></a></p>
+<p align="center"><a href="{WATCH}#matcha"><img src="{docs}matcha.gif" alt="{t["alt_real"]}" width="300"></a></p>
 <p align="center"><sub>{t["cap_real"]}</sub></p>
 
 {t["flow_note"]}
@@ -157,7 +158,7 @@ def build(code: str, t: dict) -> str:
   {flow_run}
 </p>
 
-<p align="center"><a href="{flow}final.mp4"><img src="{docs}matcha-flow.webp" alt="{t["alt_flow"]}" width="300"></a></p>
+<p align="center"><a href="{WATCH}#matcha-flow"><img src="{docs}matcha-flow.webp" alt="{t["alt_flow"]}" width="300"></a></p>
 <p align="center"><sub>{t["cap_flow"]}</sub></p>
 
 <p align="center"><img src="{docs}images/approval.png" alt="{t["alt_ok"]}" width="620"></p>
@@ -218,6 +219,11 @@ def main() -> int:
     if bad:
         return 1
     english = outline((ROOT / "docs/tutorials.md").read_text(encoding="utf-8"))
+    watch = (ROOT / "index.html").read_text(encoding="utf-8")
+    for film in re.findall(r'<video[^>]* src="([^"#]+)', watch):
+        if not (ROOT / film).exists():
+            print(f"index.html: missing {film}")
+            bad = True
     for code, _ in LANGS:
         page = ROOT / "docs" / tutorial_file(code)
         if not page.exists() or outline(page.read_text(encoding="utf-8")) != english:
@@ -229,6 +235,10 @@ def main() -> int:
             target = next(x for x in link if x)
             if not (path.parent / target).exists() and not target.startswith(("README.", "../README.")) and "docs/README." not in target:
                 print(f"{path.name}: missing {target}")
+                bad = True
+        for anchor in re.findall(re.escape(WATCH) + r"#([\w-]+)", text + page.read_text(encoding="utf-8")):
+            if f'id="{anchor}"' not in watch:
+                print(f"index.html: no film called {anchor}")
                 bad = True
         if "--check" in sys.argv:
             if not path.exists() or path.read_text(encoding="utf-8") != text:

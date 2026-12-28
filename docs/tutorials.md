@@ -87,7 +87,7 @@ Three ways in:
 - **Your assistant writes it as code,** best with [HyperFrames](https://github.com/heygen-com/hyperframes).
 - **Text and pictures only.** The skill includes a small backup tool. It needs `ffmpeg` and the Python package Pillow.
 
-[Watch the example video](example-video.mp4) (11 seconds, no sound). It came from the backup tool with these four lines:
+[Watch the example video](https://ketherchau.github.io/marketing-pipeline-skill/#backup) (11 seconds, no sound). It came from the backup tool with these four lines:
 
 ```python
 SHOTS = [                         # seconds, headline, smaller line, picture or None

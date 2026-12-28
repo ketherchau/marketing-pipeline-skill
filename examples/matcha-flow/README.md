@@ -15,4 +15,4 @@ The same question as the [animated Matcha video](../matcha/README.md), told with
 
 **Labels:** the film says 「人物及場景由 AI 生成」 (people and places are AI-generated) at the start and end, and so does every caption. Drawn message screens say 「示意畫面」 (illustration). Each platform's AI label goes on as well.
 
-[final.mp4](final.mp4) is a smaller copy of the finished film. The source needs the four clips, Matcha's wordmark and [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC), which are not included, so it will not render as it is.
+[Watch it](https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow). [final.mp4](final.mp4) is a smaller copy of the finished film. The source needs the four clips, Matcha's wordmark and [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC), which are not included, so it will not render as it is.

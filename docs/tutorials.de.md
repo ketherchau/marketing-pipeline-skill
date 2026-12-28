@@ -87,7 +87,7 @@ Es gibt drei Wege:
 - **Dein Assistent erstellt es mit Code,** am besten mit [HyperFrames](https://github.com/heygen-com/hyperframes).
 - **Nur Text und Bilder.** Der Skill enthält ein kleines Ersatzwerkzeug. Es braucht `ffmpeg` und das Python-Paket Pillow.
 
-[Beispielvideo ansehen](example-video.mp4) (11 Sekunden, ohne Ton). Es stammt aus dem Ersatzwerkzeug, mit diesen vier Zeilen:
+[Beispielvideo ansehen](https://ketherchau.github.io/marketing-pipeline-skill/#backup) (11 Sekunden, ohne Ton). Es stammt aus dem Ersatzwerkzeug, mit diesen vier Zeilen:
 
 ```python
 SHOTS = [                         # Sekunden, Überschrift, kleine Zeile, Bild oder None

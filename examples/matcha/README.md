@@ -9,7 +9,7 @@ The video asks: **if AI finds you a date, which step would you never hand over?*
 | 1 Brand | Colours came from the site's CSS, and the voice from the owner's own drafts. The file stays private |
 | 2 Research | No view numbers from other accounts were available. The run said so and made none up |
 | 3 Script | Three were offered, and the owner chose [this one](script.md) |
-| 4 Video | [final.mp4](final.mp4), its [source](edit/index.html), [sound](edit/sound.py) and [frame check](edit/sheet.jpg) |
+| 4 Video | [Watch it](https://ketherchau.github.io/marketing-pipeline-skill/#matcha), [final.mp4](final.mp4), its [source](edit/index.html), [sound](edit/sound.py) and [frame check](edit/sheet.jpg) |
 | 5 Posts | [YouTube Shorts](posts/youtube.md), [TikTok](posts/tiktok.md), [Instagram](posts/instagram.md) |
 | 6 Publish | The owner posts by hand. Each platform needs its own yes |
 

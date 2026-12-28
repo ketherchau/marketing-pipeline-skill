@@ -87,7 +87,7 @@
 - **助理用程式碼製作，** 最好配合 [HyperFrames](https://github.com/heygen-com/hyperframes)。
 - **只有文字和圖片。** 技能附有一個後備小工具，需要 `ffmpeg` 和 Python 套件 Pillow。
 
-[觀看示範短片](example-video.mp4)（11 秒，無聲）。它由後備工具製作，內容只有四行：
+[觀看示範短片](https://ketherchau.github.io/marketing-pipeline-skill/#backup)（11 秒，無聲）。它由後備工具製作，內容只有四行：
 
 ```python
 SHOTS = [                         # 秒數、標題、小字、圖片或 None

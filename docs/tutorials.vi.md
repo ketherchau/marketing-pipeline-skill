@@ -87,7 +87,7 @@ Có ba cách:
 - **Trợ lý làm bằng mã,** tốt nhất là với [HyperFrames](https://github.com/heygen-com/hyperframes).
 - **Chỉ có chữ và ảnh.** Skill có sẵn một công cụ dự phòng nhỏ. Công cụ này cần `ffmpeg` và gói Python Pillow.
 
-[Xem video ví dụ](example-video.mp4) (11 giây, không có tiếng). Video được làm bằng công cụ dự phòng với bốn dòng này:
+[Xem video ví dụ](https://ketherchau.github.io/marketing-pipeline-skill/#backup) (11 giây, không có tiếng). Video được làm bằng công cụ dự phòng với bốn dòng này:
 
 ```python
 SHOTS = [                         # số giây, tiêu đề, dòng nhỏ, ảnh hoặc None

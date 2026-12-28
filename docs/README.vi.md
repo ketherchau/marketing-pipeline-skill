@@ -27,7 +27,7 @@
   <a href="#limits">Giới hạn</a>
 </p>
 
-<p align="center"><a href="hero.mp4"><img src="hero.gif" alt="Phim ngắn: yêu cầu biến buổi thử trà thành một tuần bài đăng đi qua bảy bước và được đóng dấu cho phép đăng" width="720"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#stages"><img src="hero.gif" alt="Phim ngắn: yêu cầu biến buổi thử trà thành một tuần bài đăng đi qua bảy bước và được đóng dấu cho phép đăng" width="720"></a></p>
 
 ## Vì sao nên dùng?
 
@@ -105,7 +105,7 @@ Thiết lập marketing cho tôi bằng skill marketing-pipeline (https://github
   <a href="../examples/kettle-and-fog/README.md">Toàn bộ quá trình</a>
 </p>
 
-<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="sample.gif" alt="Video mẫu: nước sôi làm hỏng tách trà xanh, ấm được tắt, đồng hồ đếm ngược ba phút, rồi rót một tách trà ngon" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#tea"><img src="sample.gif" alt="Video mẫu: nước sôi làm hỏng tách trà xanh, ấm được tắt, đồng hồ đếm ngược ba phút, rồi rót một tách trà ngon" width="300"></a></p>
 <p align="center"><sub>Nhấn để xem toàn bộ video, có âm thanh.</sub></p>
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Tám khung hình của một video trà xanh ngắn trong một ảnh" width="620"></p>
@@ -120,7 +120,7 @@ Và một sản phẩm thật: [Matcha](https://github.com/ketherchau/matcha-ski
   <a href="../examples/matcha/README.md">Toàn bộ quá trình</a>
 </p>
 
-<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha"><img src="matcha.gif" alt="Video Matcha: một bát matcha, bốn lựa chọn từ A đến D và một tin nhắn nháp chỉ được gửi sau khi chạm Duyệt" width="300"></a></p>
 <p align="center"><sub>Bằng tiếng Trung phồn thể: "Nếu AI tìm người yêu cho bạn, bước nào bạn sẽ không bao giờ giao cho nó?" Nhấn để xem có âm thanh.</sub></p>
 
 Vẫn câu hỏi đó, lần này với hình ảnh như thật từ Google Flow. Cần năm clip và 120 tín dụng, trong đó một clip phải làm lại vì hơi nước trông như khói. Người và bối cảnh đều do AI tạo, và video có ghi rõ điều đó.
@@ -132,7 +132,7 @@ Vẫn câu hỏi đó, lần này với hình ảnh như thật từ Google Flow
   <a href="../examples/matcha-flow/README.md">Toàn bộ quá trình</a>
 </p>
 
-<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="Video Matcha như thật: một phụ nữ ngập ngừng trước điện thoại ở bàn ăn, bốn lựa chọn từ A đến D hiện ra, rồi một người đàn ông ngồi xuống chiếc ghế trống trước hai tách trà" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow"><img src="matcha-flow.webp" alt="Video Matcha như thật: một phụ nữ ngập ngừng trước điện thoại ở bàn ăn, bốn lựa chọn từ A đến D hiện ra, rồi một người đàn ông ngồi xuống chiếc ghế trống trước hai tách trà" width="300"></a></p>
 <p align="center"><sub>27 giây, tiếng Trung phồn thể. Chữ được thêm khi dựng nên không bị méo. Nhấp để nghe tiếng.</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="Cuộc trò chuyện: trợ lý cho xem bài đã xong cùng tài khoản, giờ đăng, nhãn AI và chờ đồng ý" width="620"></p>

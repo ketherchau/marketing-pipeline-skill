@@ -87,7 +87,7 @@ Hay tres formas:
 - **Tu asistente lo crea con código,** mejor con [HyperFrames](https://github.com/heygen-com/hyperframes).
 - **Solo texto e imágenes.** La skill incluye una pequeña herramienta de reserva. Necesita `ffmpeg` y el paquete de Python Pillow.
 
-[Mira el vídeo de ejemplo](example-video.mp4) (11 segundos, sin sonido). Salió de la herramienta de reserva con estas cuatro líneas:
+[Mira el vídeo de ejemplo](https://ketherchau.github.io/marketing-pipeline-skill/#backup) (11 segundos, sin sonido). Salió de la herramienta de reserva con estas cuatro líneas:
 
 ```python
 SHOTS = [                         # segundos, titular, línea pequeña, imagen o None

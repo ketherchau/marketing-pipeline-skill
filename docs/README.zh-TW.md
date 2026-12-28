@@ -27,7 +27,7 @@
   <a href="#limits">坦白說限制</a>
 </p>
 
-<p align="center"><a href="hero.mp4"><img src="hero.gif" alt="短片：把品茶會變成一週貼文的要求，走過七個階段，最後蓋上可以發佈的印章" width="720"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#stages"><img src="hero.gif" alt="短片：把品茶會變成一週貼文的要求，走過七個階段，最後蓋上可以發佈的印章" width="720"></a></p>
 
 ## 為什麼用它？
 
@@ -105,7 +105,7 @@
   <a href="../examples/kettle-and-fog/README.md">整個過程</a>
 </p>
 
-<p align="center"><a href="../examples/kettle-and-fog/content/burnt-green-tea/final.zh-TW.mp4"><img src="sample.zh-TW.gif" alt="示範短片：滾水毀了一杯綠茶，然後關掉水壺，倒數三分鐘，再沖出一杯好茶" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#tea-zh-TW"><img src="sample.zh-TW.gif" alt="示範短片：滾水毀了一杯綠茶，然後關掉水壺，倒數三分鐘，再沖出一杯好茶" width="300"></a></p>
 <p align="center"><sub>點一下可觀看有聲的完整短片。</sub></p>
 
 <p align="center"><img src="../examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.zh-TW.jpg" alt="一條綠茶短片的八格畫面合成一張圖" width="620"></p>
@@ -120,7 +120,7 @@
   <a href="../examples/matcha/README.md">整個過程</a>
 </p>
 
-<p align="center"><a href="../examples/matcha/final.mp4"><img src="matcha.gif" alt="Matcha 短片：一碗抹茶、A 至 D 四個選項，以及一則按下「批准」才會送出的訊息草稿" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha"><img src="matcha.gif" alt="Matcha 短片：一碗抹茶、A 至 D 四個選項，以及一則按下「批准」才會送出的訊息草稿" width="300"></a></p>
 <p align="center"><sub>「AI 幫你找對象，哪一步你不會交給它？」點一下可觀看有聲版本。</sub></p>
 
 同一個問題，這次改用 Google Flow 生成的寫實畫面：共生成五段，用了 120 點，其中一段是重做，因為第一次的蒸氣像煙。人物及場景都由 AI 生成，片中也有註明。
@@ -132,7 +132,7 @@
   <a href="../examples/matcha-flow/README.md">整個過程</a>
 </p>
 
-<p align="center"><a href="../examples/matcha-flow/final.mp4"><img src="matcha-flow.webp" alt="寫實版 Matcha 短片：一位女士在餐桌前看著手機猶豫，出現 A 至 D 四個選項，最後一位男士在兩杯茶前的空椅坐下" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow"><img src="matcha-flow.webp" alt="寫實版 Matcha 短片：一位女士在餐桌前看著手機猶豫，出現 A 至 D 四個選項，最後一位男士在兩杯茶前的空椅坐下" width="300"></a></p>
 <p align="center"><sub>27 秒，繁體中文。文字是剪接時才加上的，所以沒有亂碼。點一下可聽聲音。</sub></p>
 
 <p align="center"><img src="images/approval.png" alt="對話：助理展示完成的貼文、帳號、時間和 AI 標籤，等待同意" width="620"></p>

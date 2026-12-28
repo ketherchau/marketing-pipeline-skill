@@ -27,7 +27,7 @@
   <a href="#limits">Honest limits</a>
 </p>
 
-<p align="center"><a href="docs/hero.mp4"><img src="docs/hero.gif" alt="Short film: a request to turn a tea tasting into a week of posts travels through the seven stages and is stamped OK to post" width="720"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#stages"><img src="docs/hero.gif" alt="Short film: a request to turn a tea tasting into a week of posts travels through the seven stages and is stamped OK to post" width="720"></a></p>
 
 ## Why use it?
 
@@ -105,7 +105,7 @@ Set up my marketing with the marketing-pipeline skill (https://github.com/kether
   <a href="examples/kettle-and-fog/README.md">The whole run</a>
 </p>
 
-<p align="center"><a href="examples/kettle-and-fog/content/burnt-green-tea/final.mp4"><img src="docs/sample.gif" alt="Sample video: boiling water ruins a cup of green tea, the kettle is switched off, a three-minute timer runs and a good cup is poured" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#tea"><img src="docs/sample.gif" alt="Sample video: boiling water ruins a cup of green tea, the kettle is switched off, a three-minute timer runs and a good cup is poured" width="300"></a></p>
 <p align="center"><sub>Select it to watch the full video, with sound.</sub></p>
 
 <p align="center"><img src="examples/kettle-and-fog/content/burnt-green-tea/edit/sheet.jpg" alt="Eight frames of a short green tea video in one picture" width="620"></p>
@@ -120,7 +120,7 @@ And a real product: [Matcha](https://github.com/ketherchau/matcha-skill), a dati
   <a href="examples/matcha/README.md">The whole run</a>
 </p>
 
-<p align="center"><a href="examples/matcha/final.mp4"><img src="docs/matcha.gif" alt="Matcha video: a bowl of matcha, four choices A to D, and a drafted message that is sent only after a tap on Approve" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha"><img src="docs/matcha.gif" alt="Matcha video: a bowl of matcha, four choices A to D, and a drafted message that is sent only after a tap on Approve" width="300"></a></p>
 <p align="center"><sub>In Traditional Chinese: "If AI finds you a date, which step would you never hand over?" Select it to watch with sound.</sub></p>
 
 The same question again, this time with realistic footage from Google Flow. It took five clips and 120 credits, one of them a retake because the steam looked like smoke. The people and places are AI-generated, and the film says so.
@@ -132,7 +132,7 @@ The same question again, this time with realistic footage from Google Flow. It t
   <a href="examples/matcha-flow/README.md">The whole run</a>
 </p>
 
-<p align="center"><a href="examples/matcha-flow/final.mp4"><img src="docs/matcha-flow.webp" alt="Realistic Matcha video: a woman hesitates over her phone at a kitchen table, four choices A to D appear, and a man sits down in the empty chair opposite two cups" width="300"></a></p>
+<p align="center"><a href="https://ketherchau.github.io/marketing-pipeline-skill/#matcha-flow"><img src="docs/matcha-flow.webp" alt="Realistic Matcha video: a woman hesitates over her phone at a kitchen table, four choices A to D appear, and a man sits down in the empty chair opposite two cups" width="300"></a></p>
 <p align="center"><sub>27 seconds, in Traditional Chinese. The words were added in the edit, so none are garbled. Click for sound.</sub></p>
 
 <p align="center"><img src="docs/images/approval.png" alt="A chat: the assistant shows a finished post with its account, time and AI label, and waits for a yes" width="620"></p>
